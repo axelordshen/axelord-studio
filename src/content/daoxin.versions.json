@@ -1,0 +1,258 @@
+[
+ {
+  "id": "design",
+  "date": "2026-12-25",
+  "label": null,
+  "img": "ink",
+  "title": {
+   "en": "The design foundation",
+   "zh": "定下设计基础"
+  },
+  "summary": {
+   "en": "The project began with a design discussion about combining an open world with a sect to run, and about how real-time fights connect to a world that moves in years.",
+   "zh": "项目从设计讨论开始：怎样把开放世界闯荡和宗门经营放在一起，按秒进行的战斗又怎样接上按年流逝的世界。"
+  },
+  "points": [
+   {
+    "en": "Chose a 2.5D look: 3D characters and ground, with painted far backgrounds",
+    "zh": "确定 2.5D 画面：人物和地面用 3D，远景用手绘图"
+   },
+   {
+    "en": "Set three speeds of time: real time in an area, days on the map, months or years in seclusion",
+    "zh": "时间分三档：区域内实时，大地图按天，闭关按月按年"
+   },
+   {
+    "en": "Planned the sect as a place you walk through, defended on the same map",
+    "zh": "宗门是可以走进去的地方，敌人攻山也在同一张图上打"
+   },
+   {
+    "en": "Decided that a character can die, with several ways to be saved first",
+    "zh": "人物会死，但死前有多种办法救回来"
+   }
+  ]
+ },
+ {
+  "id": "hero-model",
+  "date": "2026-12-25",
+  "label": null,
+  "img": "motion",
+  "title": {
+   "en": "The hero moves",
+   "zh": "主角动起来了"
+  },
+  "summary": {
+   "en": "One concept drawing became a rigged 3D hero who can lunge, cast and run. This settled the choice of 3D characters.",
+   "zh": "一张设定图变成了能挥剑、施法、奔跑的 3D 主角，用 3D 人物的方案就此定下。"
+  },
+  "points": [
+   {
+    "en": "About four minutes of processing from drawing to motion",
+    "zh": "从设定图到会动，处理用时约四分钟"
+   },
+   {
+    "en": "40,000 triangles and 52 bones, fingers included",
+    "zh": "4 万三角面，52 根骨骼，手指也有"
+   },
+   {
+    "en": "Still open at this point: stiff robe, empty hands, soft face detail",
+    "zh": "当时还没解决的：衣摆僵硬、手里没有剑、脸部细节偏糊"
+   }
+  ]
+ },
+ {
+  "id": "move-data",
+  "date": "2026-12-25",
+  "label": null,
+  "img": "hero",
+  "title": {
+   "en": "Moves and people become data",
+   "zh": "招式与人物变成数据"
+  },
+  "summary": {
+   "en": "Before building the first fight, the studio fixed how moves, techniques, relationships and encounters are described.",
+   "zh": "动手做第一场战斗之前，先定好招式、功法、人物关系和奇遇分别怎么描述。"
+  },
+  "points": [
+   {
+    "en": "Every move is a timeline: wind-up, hit, recovery, damage and opening",
+    "zh": "每一招都是一条时间线：前摇、判定、收招、伤害、破绽"
+   },
+   {
+    "en": "Player and enemies use the same move table",
+    "zh": "玩家和敌人用同一张招式表"
+   },
+   {
+    "en": "Relationships record favours, grudges, affection and fear, each tied to an event",
+    "zh": "人物关系记录恩、怨、情、惧，每一笔都连着具体的事"
+   },
+   {
+    "en": "Encounters pick their cast from people who already live in the world",
+    "zh": "奇遇从世界里已有的人物中挑选角色"
+   }
+  ]
+ },
+ {
+  "id": "action-1",
+  "date": "2026-12-25",
+  "label": null,
+  "img": "thunder",
+  "title": {
+   "en": "Action prototype 1",
+   "zh": "动作原型第一版"
+  },
+  "summary": {
+   "en": "The first playable build: a duel with the Black Wind bandit chief on a stone taiji platform.",
+   "zh": "第一个可以玩的版本：在太极石台上与黑风寨主单挑。"
+  },
+  "points": [
+   {
+    "en": "A three-strike sword art, parry, dodge, a flying sword you send and recall, and a lightning spell",
+    "zh": "三式剑诀、招架、身法、可放可收的飞剑，以及引雷诀"
+   },
+   {
+    "en": "Opponents of the same realm, one minor realm higher, or one major realm higher",
+    "zh": "对手可选同境界、高一小境界、高一大境界"
+   },
+   {
+    "en": "In 60 computer-played bouts per setup, a competent player won about 95% at the same realm; an expert won about a quarter against a major realm higher",
+    "zh": "电脑自动对打每组 60 场：会打的同境界约赢 95%，高手越一个大境界约赢四分之一"
+   },
+   {
+    "en": "No sound and no near-death system yet",
+    "zh": "还没有声音和濒死缓冲"
+   }
+  ]
+ },
+ {
+  "id": "action-2",
+  "date": "2026-12-25",
+  "label": null,
+  "img": "heavy",
+  "title": {
+   "en": "Action prototype 2: smoother movement",
+   "zh": "动作原型第二版：动作更顺"
+  },
+  "summary": {
+   "en": "Playtesting found the movement stiff, so every transition was measured frame by frame and rebuilt.",
+   "zh": "试玩发现动作偏僵硬，于是逐帧测量、重做了动作之间的衔接。"
+  },
+  "points": [
+   {
+    "en": "The largest average body turn in a single frame fell from 106 to 35 degrees",
+    "zh": "单帧内全身平均转动最大从 106 度降到 35 度"
+   },
+   {
+    "en": "The dodge changed from a roll to a low dash",
+    "zh": "闪避从翻滚改为低身掠出"
+   },
+   {
+    "en": "The robe swings, and characters lean as they speed up and stop",
+    "zh": "衣摆会甩动，起跑和急停时身体会倾斜"
+   },
+   {
+    "en": "The enemy circles, backs off and flinches when hit",
+    "zh": "敌人会绕步、后退，挨打时上身会晃"
+   }
+  ]
+ },
+ {
+  "id": "action-3",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "duel-b",
+  "title": {
+   "en": "Action prototype 3: aim and turning",
+   "zh": "动作原型第三版：瞄准与转身"
+  },
+  "summary": {
+   "en": "A second playtest found that the hero often faced the wrong way. This build fixed aiming and shortened every turn.",
+   "zh": "第二次试玩发现主角经常转不过身。这一版修正了瞄准，也缩短了各种转身的时间。"
+  },
+  "points": [
+   {
+    "en": "Aiming error fell from as much as 51 degrees to zero in all eight tested directions",
+    "zh": "瞄准偏差最多曾达 51 度，现在测试的八个方向都是 0 度"
+   },
+   {
+    "en": "Turning after the third strike went from 0.68 to 0.28 seconds",
+    "zh": "第三式之后转身从 0.68 秒缩短到 0.28 秒"
+   },
+   {
+    "en": "You can change direction until the blade swings",
+    "zh": "剑挥出去之前都能改方向"
+   },
+   {
+    "en": "Dodging without a direction now leaps back while facing the cursor",
+    "zh": "不按方向闪避时，会面朝鼠标向后跃开"
+   }
+  ]
+ },
+ {
+  "id": "tactics-1",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "war",
+  "title": {
+   "en": "Tactics prototype",
+   "zh": "战术原型"
+  },
+  "summary": {
+   "en": "To test sect wars, a second build moved to real-time tactics. One set of controls covers a duel, a squad battle and a sect war.",
+   "zh": "为了验证宗门战，第二个原型改用即时战术，单挑、带队、宗门战共用一套操作。"
+  },
+  "points": [
+   {
+    "en": "The sect war puts 95 characters on the field, 51 against 44",
+    "zh": "宗门战同场 95 人，51 对 44"
+   },
+   {
+    "en": "Eight or more sword disciples can lock into a formation that fights as one unit",
+    "zh": "八名以上剑堂弟子可以结成剑阵，作为一个整体作战"
+   },
+   {
+    "en": "Red circles must be avoided; purple casts can be interrupted with the flying sword",
+    "zh": "红圈只能躲，紫圈可以用飞剑打断"
+   },
+   {
+    "en": "You can pause to give orders",
+    "zh": "可以暂停下令"
+   },
+   {
+    "en": "Disciples are recoloured stand-ins until their own models are made",
+    "zh": "弟子暂用换色模型，专属模型还没做"
+   }
+  ]
+ },
+ {
+  "id": "direction-review",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "formation",
+  "title": {
+   "en": "Rethinking the sect war",
+   "zh": "重新思考宗门战"
+  },
+  "summary": {
+   "en": "After playing both prototypes, the studio paused coding. Four concept paintings now explore how a large battle could look with the camera low and close behind the hero. No direction has been chosen yet.",
+   "zh": "两个原型都试玩过之后，工作室暂停写代码。四张概念图用来探索：镜头放低、贴在主角身后时，大战会是什么样子。目前还没有选定方向。"
+  },
+  "points": [
+   {
+    "en": "Charge: cut through the crowd with disciples at your side",
+    "zh": "冲阵：与弟子并肩杀入人群"
+   },
+   {
+    "en": "Champion duel: the armies make room for two leaders",
+    "zh": "阵中斗将：两军让出空地，双方高手对决"
+   },
+   {
+    "en": "Sword formation: your disciples' swords join into one strike",
+    "zh": "剑阵合击：众弟子的剑合成一击"
+   },
+   {
+    "en": "Sky duel: fight on a flying sword above the battlefield",
+    "zh": "天上斗法：踏着飞剑，在战场上空交手"
+   }
+  ]
+ }
+]

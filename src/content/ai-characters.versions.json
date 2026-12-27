@@ -1,0 +1,146 @@
+[
+ {
+  "id": "brief",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "sheet",
+  "title": {
+   "en": "Character sheets and the brief",
+   "zh": "设定图与制作要求"
+  },
+  "summary": {
+   "en": "The project began with eight illustrated character sheets and one goal: turn them into 3D models light enough to share a web page.",
+   "zh": "项目从八张角色设定图开始，目标是把它们做成 3D 模型，并且轻到能在同一个网页里同场运行。"
+  },
+  "points": [
+   {
+    "en": "Keep the proportions of the drawings",
+    "zh": "保持设定图的原有比例"
+   },
+   {
+    "en": "Stay under 150,000 triangles per character",
+    "zh": "单个角色不超过 15 万三角面"
+   },
+   {
+    "en": "Give each model a humanoid skeleton for walking and typing",
+    "zh": "配好人形骨骼，能走路、能敲键盘"
+   }
+  ]
+ },
+ {
+  "id": "first-eight",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "eight",
+  "title": {
+   "en": "The first eight characters",
+   "zh": "首批八个角色"
+  },
+  "summary": {
+   "en": "Claude, GPT, Gemini, Grok, Doubao, Hunyuan, Manus and Muse walked and typed together in a browser.",
+   "zh": "Claude、GPT、Gemini、Grok、豆包、混元、Manus 和 Muse 在浏览器里同场走路、敲键盘。"
+  },
+  "points": [
+   {
+    "en": "103,000 to 110,000 triangles each",
+    "zh": "每人 10.3 万到 11 万三角面"
+   },
+   {
+    "en": "One shared 22-bone skeleton",
+    "zh": "共用一套 22 根骨头的骨架"
+   },
+   {
+    "en": "Four looping animations: stand, walk, sit and type",
+    "zh": "四个循环动作：站立、走路、坐下、敲键盘"
+   },
+   {
+    "en": "Fingers have no bones yet, so typing comes from the wrists and forearms",
+    "zh": "手指还没有骨骼，敲键盘靠手腕和前臂带动"
+   }
+  ]
+ },
+ {
+  "id": "full-cast",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "walk",
+  "title": {
+   "en": "The cast grows to thirteen",
+   "zh": "角色增至十三人"
+  },
+  "summary": {
+   "en": "Qwen, MiniMax, DeepSeek, Kimi and GLM joined, built to the same standard.",
+   "zh": "千问、MiniMax、DeepSeek、Kimi 和 GLM 加入，制作标准与首批相同。"
+  },
+  "points": [
+   {
+    "en": "All 13 run together at 1.33 million triangles",
+    "zh": "十三人同场，共 133 万三角面"
+   },
+   {
+    "en": "Fixed skirts that tore at the knee when a character sat down",
+    "zh": "修好了坐下时裙子在膝盖处破开的问题"
+   },
+   {
+    "en": "Rebuilt Hunyuan and Grok with the same fix",
+    "zh": "混元和 Grok 也用同样的方法更新"
+   }
+  ]
+ },
+ {
+  "id": "campus-plan",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "furniture",
+  "title": {
+   "en": "The campus plan",
+   "zh": "园区规划"
+  },
+  "summary": {
+   "en": "The furniture list for the campus was settled: 55 items, matched to a new room layout.",
+   "zh": "园区的家具清单确定下来，共 55 项，数量按新的房间布局核对。"
+  },
+  "points": [
+   {
+    "en": "Separate rooms joined by corridors, with lawn outside",
+    "zh": "独立房间由走廊相连，房间外是草地"
+   },
+   {
+    "en": "Work areas, canteen, gym, game corner, lounge and 13 dorm rooms",
+    "zh": "办公区、食堂、健身区、游戏区、休息区和十三间宿舍"
+   },
+   {
+    "en": "A single style: oak, white and small touches of colour",
+    "zh": "统一风格：暖木色、白色，加少量彩色点缀"
+   }
+  ]
+ },
+ {
+  "id": "furniture",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "garden",
+  "title": {
+   "en": "Fifty-five pieces of furniture",
+   "zh": "五十五件家具全部完成"
+  },
+  "summary": {
+   "en": "Every item on the list was modelled, then tested with the characters in a sample room.",
+   "zh": "清单上的家具全部建好，并在样板间里和人物一起试摆。"
+  },
+  "points": [
+   {
+    "en": "Built with modelling scripts: tests with image-to-3D gave crooked legs, while scripts gave exact sizes and one consistent style",
+    "zh": "改用脚本建模：图生 3D 的试作桌腿会歪，脚本做的尺寸准确、风格统一"
+   },
+   {
+    "en": "Most pieces use one to two thousand triangles; the largest uses 15,000",
+    "zh": "多数家具只有一两千个三角面，最多的一件 1.5 万"
+   },
+   {
+    "en": "Eleven characters sit, stand, walk and type in the sample room",
+    "zh": "样板间里有十一个角色，或坐或站，或走路或敲键盘"
+   }
+  ]
+ }
+]

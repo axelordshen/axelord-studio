@@ -1,0 +1,394 @@
+[
+ {
+  "id": "m01",
+  "date": "2026-12-22",
+  "label": null,
+  "img": null,
+  "title": {
+   "en": "A simulation core that repeats exactly",
+   "zh": "能够精确重现的模拟核心"
+  },
+  "summary": {
+   "en": "The project starts with a rules engine that runs without graphics and gives the same result every time for the same seed.",
+   "zh": "项目从一个不带画面的规则核心开始，同一个种子每次跑出来的结果都一样。"
+  },
+  "points": [
+   {
+    "en": "Rules and interface are separate: the interface can only read the state and send orders",
+    "zh": "规则和界面分开，界面只能读状态、下命令"
+   },
+   {
+    "en": "Computer-run countries use the same orders as the player",
+    "zh": "电脑控制的国家和玩家用同一套命令"
+   },
+   {
+    "en": "A 365-day run repeated with the same seed ends in the same state",
+    "zh": "同一个种子跑 365 天，两次结束时的状态完全一致"
+   }
+  ]
+ },
+ {
+  "id": "m02",
+  "date": "2026-12-22",
+  "label": null,
+  "img": "economy",
+  "title": {
+   "en": "A working world economy",
+   "zh": "运转起来的世界经济"
+  },
+  "summary": {
+   "en": "Countries and economies around the world begin to produce, trade, store and consume 63 goods plus electricity, week by week.",
+   "zh": "世界各地的国家和经济体开始按周生产、贸易、储存和消费 63 种商品，外加电力。"
+  },
+  "points": [
+   {
+    "en": "Opens on real 2024 trade between countries",
+    "zh": "用 2024 年各国之间的真实贸易开局"
+   },
+   {
+    "en": "Runs ten years without intervention, with every good accounted for each week",
+    "zh": "无人干预能跑完十年，每周每种商品的收支都对得上"
+   },
+   {
+    "en": "Shortages draw down stocks before factories slow",
+    "zh": "缺货先消耗库存，之后工厂才减产"
+   },
+   {
+    "en": "Price changes are labelled as rough estimates",
+    "zh": "价格变化在界面上标明是粗估"
+   }
+  ]
+ },
+ {
+  "id": "m03",
+  "date": "2026-12-22",
+  "label": null,
+  "img": "v-m03",
+  "title": {
+   "en": "The first map",
+   "zh": "第一张地图"
+  },
+  "summary": {
+   "en": "The simulation gets a face: a world map where you click a country to see what it makes and how busy its industries are.",
+   "zh": "模拟有了画面：在世界地图上点一个国家，就能看到它生产什么、各行业开工多少。"
+  },
+  "points": [
+   {
+    "en": "Pan and zoom across the world map",
+    "zh": "世界地图可以拖动、缩放"
+   },
+   {
+    "en": "Pause at any time, or run at five speeds from 1 to 90 days a second",
+    "zh": "随时暂停，也可以用五档速度推进，每秒 1 到 90 天"
+   },
+   {
+    "en": "Output, activity, stocks and price change for each main industry",
+    "zh": "列出主要产业的产量、开工率、库存和价格变化"
+   }
+  ]
+ },
+ {
+  "id": "m04",
+  "date": "2026-12-22",
+  "label": null,
+  "img": "v-m04",
+  "title": {
+   "en": "Arms orders and research projects",
+   "zh": "军购订单和研发项目"
+  },
+  "summary": {
+   "en": "You can order equipment at home or abroad and follow it from quote to delivery, while new designs move through seven stages of development.",
+   "zh": "可以向本国或外国订购装备，从询价一路跟到交付；新装备则要走完七个研发阶段。"
+  },
+  "points": [
+   {
+    "en": "Orders pass through quote, export licence, contract, scheduling, production, delivery and support",
+    "zh": "订单依次经过询价、出口许可、签约、排产、生产、交付和后续保障"
+   },
+   {
+    "en": "A producer's own needs and other customers decide your place in the queue",
+    "zh": "排在第几，要看生产国自己的需要和其他客户"
+   },
+   {
+    "en": "See which foreign parts each production line relies on",
+    "zh": "能查到每条生产线用了哪些外国部件"
+   },
+   {
+    "en": "Test what would happen if a country stopped exporting, with dates given as ranges",
+    "zh": "可以推演某国停止出口会影响谁，日期用区间表示"
+   }
+  ]
+ },
+ {
+  "id": "m05",
+  "date": "2026-12-22",
+  "label": null,
+  "img": "v-m05",
+  "title": {
+   "en": "Budgets that overrun",
+   "zh": "会超支的国防预算"
+  },
+  "summary": {
+   "en": "Defence programmes now draw on a yearly budget. When costs climb, something has to give.",
+   "zh": "军购项目从每年的国防预算里拿钱。成本涨上去，就得有所取舍。"
+  },
+  "points": [
+   {
+    "en": "Delay a programme, cut the number, simplify the design or cancel it",
+    "zh": "可以延期、减少数量、砍配置，或者取消项目"
+   },
+   {
+    "en": "Fixed costs are spread over fewer units when you cut, so each one costs more",
+    "zh": "数量减少，每件分摊的固定开支变多，单价会上涨"
+   },
+   {
+    "en": "Handle overruns yourself or leave them to the computer",
+    "zh": "超支可以自己处理，也可以交给程序"
+   },
+   {
+    "en": "Stock on paper and equipment ready for use are shown separately",
+    "zh": "账面数量和真正能用的数量分开显示"
+   }
+  ]
+ },
+ {
+  "id": "m06",
+  "date": "2026-12-23",
+  "label": null,
+  "img": null,
+  "title": {
+   "en": "Distance, bases and supply",
+   "zh": "距离、基地和补给"
+  },
+  "summary": {
+   "en": "Forces gain a location. Moving them shows how much can actually reach a region each day and what holds it back.",
+   "zh": "部队有了所在位置。调动之后，能看到每天真正送到一个地区的力量有多少，又卡在哪里。"
+  },
+  "points": [
+   {
+    "en": "Range, refuelling, parking space, ammunition and supply ships all set limits",
+    "zh": "航程、空中加油、停机位、弹药和补给舰都会形成限制"
+   },
+   {
+    "en": "See how many days current stocks would last at the present rate of use",
+    "zh": "能看到按现在的用量，库存还够用几天"
+   },
+   {
+    "en": "Get suggestions for where reinforcements would help most",
+    "zh": "可以让程序建议增援放在哪里最有用"
+   },
+   {
+    "en": "The page measures what can arrive, not who would win",
+    "zh": "这一页只算能送到多少，不判断谁会赢"
+   }
+  ]
+ },
+ {
+  "id": "m07",
+  "date": "2026-12-23",
+  "label": null,
+  "img": "steps",
+  "title": {
+   "en": "Diplomacy built on trust",
+   "zh": "以信任为基础的外交"
+  },
+  "summary": {
+   "en": "Countries now judge each other by trust, dependence and threat. Two powers can work through eight steps towards a joint council.",
+   "zh": "各国按信任、依赖和威胁感来看待彼此。两个大国可以经过八个步骤，走到共同议事。"
+  },
+  "points": [
+   {
+    "en": "Dependence is tracked for trade, energy, arms and technology",
+    "zh": "依赖分贸易、能源、军购和技术四项来算"
+   },
+   {
+    "en": "Propose openly or in private, and see an estimate of the likely answer",
+    "zh": "可以公开提议或保密提议，并看到对方多半会怎么答复"
+   },
+   {
+    "en": "Bundle several issues into one deal when each side cares about different things",
+    "zh": "双方在意的事情不同时，可以把几个议题打包谈"
+   },
+   {
+    "en": "Tariffs and sanctions change real trade flows in the economy",
+    "zh": "关税和制裁会改变经济里真实的贸易量"
+   },
+   {
+    "en": "Save and load a game",
+    "zh": "可以存档和读档"
+   }
+  ]
+ },
+ {
+  "id": "m08",
+  "date": "2026-12-25",
+  "label": null,
+  "img": "event",
+  "title": {
+   "en": "Choices with consequences",
+   "zh": "选择会带来后果"
+  },
+  "summary": {
+   "en": "A refusal is no longer the end of a negotiation, and decisions abroad now have to survive at home.",
+   "zh": "被拒绝不再意味着谈判结束，对外的决定也要先过国内这一关。"
+  },
+  "points": [
+   {
+    "en": "Five ways to try again: narrow the scope, tighten checks, add an offer, ask a third country to pass a message, or go first yourself",
+    "zh": "被拒后有五种办法：缩小范围、加强核查、加筹码、请第三国传话，或者自己先做"
+   },
+   {
+    "en": "Public support, treaty approval and changes of leadership",
+    "zh": "加入民意、条约批准和领导层更替"
+   },
+   {
+    "en": "Allies bring their own requests",
+    "zh": "盟友会主动提出要求"
+   },
+   {
+    "en": "The game pauses at major events; a review at the end reveals each side's real intentions",
+    "zh": "遇到大事自动暂停；结束后的复盘会公开双方的真实意图"
+   },
+   {
+    "en": "A start guide, four save slots and a yearly autosave",
+    "zh": "加入开局引导、四个存档位和每年一次的自动存档"
+   }
+  ]
+ },
+ {
+  "id": "m09",
+  "date": "2026-12-25",
+  "label": null,
+  "img": "order",
+  "title": {
+   "en": "A standalone build and a new interface",
+   "zh": "独立程序和全新界面"
+  },
+  "summary": {
+   "en": "The game becomes a Windows program that opens on its own, and every page is redesigned so it can be read at a glance.",
+   "zh": "游戏打包成可以直接打开的 Windows 程序，所有页面也重新设计，一眼就能看清。"
+  },
+  "points": [
+   {
+    "en": "Eight sections on the left, sub-pages along the top",
+    "zh": "左边八个分区，上方是子页"
+   },
+   {
+    "en": "Cards and tables replace long blocks of text",
+    "zh": "用卡片和表格代替大段文字"
+   },
+   {
+    "en": "Decisions waiting for you always come first",
+    "zh": "等你决定的事始终排在最前面"
+   },
+   {
+    "en": "The interface scales with the window, up to 250%",
+    "zh": "界面随窗口放大，最高 250%"
+   },
+   {
+    "en": "A start screen, an icon and country names on the map",
+    "zh": "新增开局画面、游戏图标和地图上的国名"
+   }
+  ]
+ },
+ {
+  "id": "m10",
+  "date": "2026-12-25",
+  "label": null,
+  "img": null,
+  "title": {
+   "en": "Pressure and protection",
+   "zh": "施压与保护"
+  },
+  "summary": {
+   "en": "A major power can put pressure behind a demand, and a smaller country can look for someone to stand beside it.",
+   "zh": "大国可以在要求背后施加压力，较小的国家也可以找别人来撑腰。"
+  },
+  "points": [
+   {
+    "en": "Accept, refuse or ask another power for protection within three months",
+    "zh": "三个月内可以接受、拒绝，或者请另一个大国保护"
+   },
+   {
+    "en": "Offer market access or diplomatic support in return",
+    "zh": "用开放市场或外交上的支持来换取保护"
+   },
+   {
+    "en": "Protecting someone carries the risk of a standoff",
+    "zh": "答应保护别人，就要承担对峙的风险"
+   },
+   {
+    "en": "Pressure pushes other countries away from the one applying it",
+    "zh": "施压会让其他国家疏远施压的一方"
+   }
+  ]
+ },
+ {
+  "id": "m11",
+  "date": "2026-12-26",
+  "label": null,
+  "img": null,
+  "title": {
+   "en": "Mobilization and its cost at home",
+   "zh": "动员，以及国内付出的代价"
+  },
+  "summary": {
+   "en": "Four levels of mobilization speed up production and take workers, goods and patience from everyone else.",
+   "zh": "四级动员能加快生产，也会从其他地方抽走工人、物资和耐心。"
+  },
+  "points": [
+   {
+    "en": "Overtime rises from 15% to 31% across the three higher levels",
+    "zh": "从加急到总动员，加班产量从 15% 提高到 31%"
+   },
+   {
+    "en": "Recruitment takes workers out of other industries, and household spending shrinks",
+    "zh": "征兵会抽走其他行业的工人，居民消费也会收缩"
+   },
+   {
+    "en": "War weariness builds until the country is forced to step down a level",
+    "zh": "厌战情绪不断累积，到头就被迫降一级"
+   },
+   {
+    "en": "New equipment stays in production after the first batch, because countries now place follow-on orders",
+    "zh": "各国会自己续订，新装备造完首批后不再停产"
+   }
+  ]
+ },
+ {
+  "id": "m12",
+  "date": "2026-12-26",
+  "label": null,
+  "img": "stock",
+  "title": {
+   "en": "Sea routes, reserves and a review pass",
+   "zh": "海上航线、战略储备和一轮审查"
+  },
+  "summary": {
+   "en": "Conflict now reaches the economy through shipping. You can see how long key supplies would last, and when to open the reserves.",
+   "zh": "冲突开始通过海运影响经济。你能看到要紧物资还能撑多久，再决定什么时候动用储备。"
+  },
+  "points": [
+   {
+    "en": "Countries at war can intercept an opponent's shipping; pipelines and railways keep running but can only grow so fast",
+    "zh": "交战国可以拦截对方的海运；管道和铁路照常运行，但运量增长有上限"
+   },
+   {
+    "en": "Weeks of stock, reserves and reliance on sea transport for eight key supplies",
+    "zh": "列出八种要紧物资的库存周数、储备和对海运的依赖"
+   },
+   {
+    "en": "Release strategic reserves automatically, at full rate or not at all",
+    "zh": "战略储备可以自动投放、全力投放或者不动用"
+   },
+   {
+    "en": "Third countries whose cargo is stopped lose trust in the country stopping it",
+    "zh": "货物被拦的第三国会降低对拦截方的信任"
+   },
+   {
+    "en": "A code review of the newest systems led to 39 fixes; 673 automated tests pass",
+    "zh": "对新系统做了一轮代码审查，改了 39 处；673 项自动测试全部通过"
+   }
+  ]
+ }
+]

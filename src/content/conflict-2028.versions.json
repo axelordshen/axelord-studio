@@ -1,0 +1,392 @@
+[
+ {
+  "id": "prototype",
+  "date": "2026-12-23",
+  "label": null,
+  "img": "v-prototype",
+  "title": {
+   "en": "First playable prototype",
+   "zh": "第一版可玩原型"
+  },
+  "summary": {
+   "en": "One river town, two factions and 37 units, playable in a browser window.",
+   "zh": "一座河边小镇、两个势力、37 种单位，在浏览器里就能玩。"
+  },
+  "points": [
+   {
+    "en": "Fight for five points on an 8.2 by 6.1 km map with three bridges",
+    "zh": "在 8.2 × 6.1 公里的地图上争夺五个据点、三座桥"
+   },
+   {
+    "en": "Resupply, repair, buildings, woods and carried infantry work from the start",
+    "zh": "补给维修、房屋和树林掩体、步兵搭载从第一版就有"
+   },
+   {
+    "en": "WASD camera and a wider supply radius added after the first playtest",
+    "zh": "第一次试玩后加上 WASD 镜头，补给范围也加大"
+   }
+  ]
+ },
+ {
+  "id": "air-and-decks",
+  "date": "2026-12-23",
+  "label": null,
+  "img": "v-air",
+  "title": {
+   "en": "Aircraft and the battle group editor",
+   "zh": "固定翼和卡组编辑器"
+  },
+  "summary": {
+   "en": "Jets, radar and air defence arrive, and you can build battle groups for all four factions.",
+   "zh": "加入战机、雷达和防空，四个势力都能自己编卡组。"
+  },
+  "points": [
+   {
+    "en": "Aircraft wait off the map and are called in from cards on the right",
+    "zh": "飞机在场外待命，从右侧图标下命令"
+   },
+   {
+    "en": "Radar can be switched off to throw off anti-radiation missiles",
+    "zh": "雷达可以关机，躲开反辐射导弹"
+   },
+   {
+    "en": "Any two of a faction’s five formations can be combined",
+    "zh": "同一势力的五个专精可以任选两个搭配"
+   },
+   {
+    "en": "Troops land by helicopter, rope or parachute; tanks can hide behind a rise with only the turret showing",
+    "zh": "步兵能机降、索降、伞降；坦克能躲在坡后只露炮塔"
+   }
+  ]
+ },
+ {
+  "id": "war2028",
+  "date": "2026-12-23",
+  "label": null,
+  "img": "v-blackrock",
+  "title": {
+   "en": "Named war2028, with a second map",
+   "zh": "定名 war2028，第二张地图"
+  },
+  "summary": {
+   "en": "The game gets its first name, a desert map, sound and 40 ready-made battle groups.",
+   "zh": "游戏有了第一个名字，加入荒漠地图、声音和 40 套预设卡组。"
+  },
+  "points": [
+   {
+    "en": "Black Rock Oilfield: open desert, few trees, burning wells",
+    "zh": "黑石油田：视野开阔、树少，还有着火的油井"
+   },
+   {
+    "en": "Ten ready-made battle groups per faction and an emblem for each of the 20 formations",
+    "zh": "每个势力 10 套预设卡组，20 个专精各有徽标"
+   },
+   {
+    "en": "Strike drones circle a target and fire one weapon each time you authorise it",
+    "zh": "察打无人机盯住目标盘旋，你授权一次打一发"
+   }
+  ]
+ },
+ {
+  "id": "unit-art",
+  "date": "2026-12-24",
+  "label": null,
+  "img": "v-unitart",
+  "title": {
+   "en": "334 units redrawn, first Windows build",
+   "zh": "334 个单位重画，第一个 Windows 版本"
+  },
+  "summary": {
+   "en": "Every unit gets a new top-down image and card portrait, and the game becomes a Windows program.",
+   "zh": "所有单位换上新的俯视图和卡片立绘，游戏也打包成了 Windows 程序。"
+  },
+  "points": [
+   {
+    "en": "Turrets turn separately from hulls",
+    "zh": "炮塔和车体分开转动"
+   },
+   {
+    "en": "Destroyed vehicles stay on the field as burnt wrecks",
+    "zh": "被击毁的车会留下烧黑的残骸"
+   },
+   {
+    "en": "Runs offline from a single file of about 16 MB",
+    "zh": "一个约 16 MB 的文件，不联网也能玩"
+   }
+  ]
+ },
+ {
+  "id": "godot",
+  "date": "2026-12-24",
+  "label": null,
+  "img": "v-godot",
+  "title": {
+   "en": "Rebuilt in Godot",
+   "zh": "用 Godot 重做"
+  },
+  "summary": {
+   "en": "The whole game moves from the browser engine to Godot 4.8 and C# to leave room to grow.",
+   "zh": "为了长期开发，整个游戏从网页引擎搬到 Godot 4.8 和 C#。"
+  },
+  "points": [
+   {
+    "en": "Rules checked against the old version: 938 unit variants and six 12-minute AI battles matched",
+    "zh": "和旧版逐项对照：938 种改装组合、6 局 12 分钟的 AI 对战结果一致"
+   },
+   {
+    "en": "Both maps, all units, sound and the editor carried over",
+    "zh": "两张地图、全部单位、声音和编辑器都搬了过来"
+   },
+   {
+    "en": "About 150 frames per second with roughly 490 units at 2560 × 1440 on the development PC",
+    "zh": "开发用电脑上，2560 × 1440、约 490 个单位时约 150 帧"
+   }
+  ]
+ },
+ {
+  "id": "five-maps",
+  "date": "2026-12-24",
+  "label": null,
+  "img": "v-harbor",
+  "title": {
+   "en": "Harbor, city and airport maps",
+   "zh": "港口、城市、机场三张新地图"
+  },
+  "summary": {
+   "en": "Three new maps bring the total to five, and the AI learns to fight street by street.",
+   "zh": "新增三张地图，总数到五张，AI 也学会了巷战。"
+  },
+  "points": [
+   {
+    "en": "East Bay Harbor, Jiangbei City and Yunling Airport",
+    "zh": "东湾港、江北城、云岭机场"
+   },
+   {
+    "en": "68 kinds of buildings, ships and aircraft, which collapse into ruins",
+    "zh": "68 种建筑、船和飞机，炸塌后变成废墟"
+   },
+   {
+    "en": "A strip under the score shows who holds each point; click to jump there",
+    "zh": "比分下面显示每个据点归谁，点一下镜头就跳过去"
+   },
+   {
+    "en": "AI infantry advance building by building and vehicles use them as cover",
+    "zh": "AI 步兵逐楼推进，车辆借楼房掩护"
+   }
+  ]
+ },
+ {
+  "id": "infantry",
+  "date": "2026-12-24",
+  "label": null,
+  "img": "v-station",
+  "title": {
+   "en": "Infantry overhaul and fights inside buildings",
+   "zh": "步兵改版和楼内近战"
+  },
+  "summary": {
+   "en": "Infantry split into recon, line and specialist squads, and buildings are now fought over from the inside.",
+   "zh": "步兵分成侦察、常规和专职三类，楼房要进去争夺。"
+  },
+  "points": [
+   {
+    "en": "Three-man recon teams carry a sniper rifle and tighten friendly artillery",
+    "zh": "三人侦察组带狙击枪，还能让己方炮火打得更准"
+   },
+   {
+    "en": "Send a squad into an occupied building and close combat starts at the door",
+    "zh": "派步兵进有敌人的楼，进门就打近战"
+   },
+   {
+    "en": "Order a tank to fire on a building until it falls",
+    "zh": "可以命令坦克一直轰一栋楼，直到它塌"
+   },
+   {
+    "en": "Buildings smoke, burn and then collapse; tanks leave tracks and flatten cars",
+    "zh": "楼房先冒烟、再起火、最后塌；坦克会留履带印、压扁汽车"
+   },
+   {
+    "en": "Battles save automatically every minute",
+    "zh": "战斗每分钟自动存档"
+   }
+  ]
+ },
+ {
+  "id": "campaign",
+  "date": "2026-12-24",
+  "label": null,
+  "img": "v-engineers",
+  "title": {
+   "en": "Campaign, missions and engineers",
+   "zh": "战役、任务和工兵"
+  },
+  "summary": {
+   "en": "A twelve-zone campaign, ten missions and four new modes, plus engineers who reshape the map.",
+   "zh": "十二个战区的动态战役、十个任务、四种新玩法，还有能改变地形的工兵。"
+  },
+  "points": [
+   {
+    "en": "Losses and experience carry over between campaign battles",
+    "zh": "战役里的损失和经验会一直带着"
+   },
+   {
+    "en": "Attack, convoy, hold and raid join the original capture mode",
+    "zh": "占点之外加入攻防、护送、坚守、突袭"
+   },
+   {
+    "en": "Engineers lay mines, dig trenches, blow bridges and build new ones",
+    "zh": "工兵能布雷、挖战壕、炸桥、架桥"
+   },
+   {
+    "en": "Smoke, suppression and counter-battery orders for artillery; morale, veterans and wounded for squads",
+    "zh": "火炮有烟幕、压制和反炮兵任务；步兵有士气、老兵和伤员"
+   },
+   {
+    "en": "The AI now earns the same income as the player and acts only on what it has scouted",
+    "zh": "AI 的收入改成和玩家一样，只凭侦察到的情报行动"
+   }
+  ]
+ },
+ {
+  "id": "command",
+  "date": "2026-12-24",
+  "label": null,
+  "img": "v-plan",
+  "title": {
+   "en": "Battle plans, jamming and the firing range",
+   "zh": "画计划、电磁战和靶场"
+  },
+  "summary": {
+   "en": "More ways to command, a review after each battle, and a new name: Conflict 2028.",
+   "zh": "指挥手段更多，打完能复盘，游戏也正式改名“冲突2028”。"
+  },
+  "points": [
+   {
+    "en": "Draw routes while paused, then start together or arrive together",
+    "zh": "暂停时画好路线，可以一起出发，也可以同时到达"
+   },
+   {
+    "en": "Hand a group to a deputy who holds the point you choose",
+    "zh": "把一队交给副官，守住你指定的据点"
+   },
+   {
+    "en": "Jam drones, radio or satellite guidance; call cruise missiles, rockets or naval guns a limited number of times",
+    "zh": "干扰无人机、通信或卫星导航；巡航导弹、火箭炮、舰炮每局限次呼叫"
+   },
+   {
+    "en": "Review strength over time, where units were lost and what destroyed them",
+    "zh": "复盘兵力变化、阵亡位置和谁打掉了谁"
+   },
+   {
+    "en": "Set up any duel on the firing range and see the result of 200 repeats",
+    "zh": "靶场里任意摆一场对射，看连打 200 局的结果"
+   }
+  ]
+ },
+ {
+  "id": "squads",
+  "date": "2026-12-25",
+  "label": null,
+  "img": "v-squads",
+  "title": {
+   "en": "Soldiers drawn one by one, fire and smoke",
+   "zh": "逐个画出的士兵，火和浓烟"
+  },
+  "summary": {
+   "en": "Squads show every remaining soldier, fires spread, and the whole map opens as a sand table.",
+   "zh": "班里剩几个人就画几个人，火会蔓延，整张地图能铺开成沙盘。"
+  },
+  "points": [
+   {
+    "en": "Soldiers run, go prone, take cover and fall individually; the label shows 5/8",
+    "zh": "士兵各自奔跑、卧倒、抱头、倒下，名牌写着 5/8"
+   },
+   {
+    "en": "Oil tanks explode, woods burn, and black smoke blocks sight and laser guidance",
+    "zh": "油罐会爆、树林会着，黑烟挡视线也挡激光制导"
+   },
+   {
+    "en": "Damaged units pop smoke and pull back by themselves unless told to stay",
+    "zh": "受重伤的单位会自己放烟后撤，也可以命令它死守"
+   },
+   {
+    "en": "Trial runs play a battle group through 160 AI battles in about ten seconds",
+    "zh": "“试打”用十来秒跑完 160 局 AI 对战，看卡组顺不顺"
+   }
+  ]
+ },
+ {
+  "id": "build-38",
+  "date": "2026-12-25",
+  "label": {
+   "en": "Builds 38 and 39",
+   "zh": "第 38、39 版"
+  },
+  "img": "v-build38",
+  "title": {
+   "en": "New battlefield art and sound",
+   "zh": "战场画面和声音重做"
+  },
+  "summary": {
+   "en": "Buildings gain height, light follows the sun, and explosions, smoke and sound are remade.",
+   "zh": "楼房有了高度，明暗跟着阳光走，爆炸、烟雾和声音全部重做。"
+  },
+  "points": [
+   {
+    "en": "Rooftops and walls shift as the camera moves; vehicles, trees and ground are lit from one direction",
+    "zh": "镜头一动，屋顶和外墙会错开；车、树、地面按同一个阳光方向打光"
+   },
+   {
+    "en": "Fire, smoke, craters, wrecks and fog of war redrawn",
+    "zh": "火、烟、弹坑、残骸和战争迷雾重画"
+   },
+   {
+    "en": "Recorded battle sounds and unit replies in eight languages",
+    "zh": "战场音效换成实录，单位应答有八国语言"
+   },
+   {
+    "en": "A front line on the campaign map and a heat map of losses in the review",
+    "zh": "战役地图有了前线，复盘多了阵亡热度图"
+   },
+   {
+    "en": "Build 39 cleans up shrubs, roads, shadows and airliner colours, and keeps build 38 saves working",
+    "zh": "第三十九版修整灌木、公路、楼影和客机颜色，第三十八版的存档还能接着打"
+   }
+  ]
+ },
+ {
+  "id": "build-40",
+  "date": "2026-12-25",
+  "label": {
+   "en": "Build 40",
+   "zh": "第 40 版"
+  },
+  "img": "v-build40",
+  "title": {
+   "en": "A new interface",
+   "zh": "全新界面"
+  },
+  "summary": {
+   "en": "Every screen is rebuilt in brushed steel and brass. This is the current build.",
+   "zh": "所有页面换成拉丝钢板和黄铜的新界面，这是目前的最新版本。"
+  },
+  "points": [
+   {
+    "en": "New title, main menu and a face-off panel for the two sides",
+    "zh": "新标题、新主菜单，开战前有双方对阵图"
+   },
+   {
+    "en": "Each formation lists its strengths, weak point and sample equipment",
+    "zh": "每个专精都列出长处、短板和代表装备"
+   },
+   {
+    "en": "Map and unit cards tilt with the mouse; tooltips are readable at 4K",
+    "zh": "地图卡和单位卡跟着鼠标倾斜，4K 下的提示字也看得清"
+   },
+   {
+    "en": "Command buttons act on the right unit type when a mixed group is selected",
+    "zh": "混选不同兵种时，命令按钮只对对应的兵种生效"
+   }
+  ]
+ }
+]

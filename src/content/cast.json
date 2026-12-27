@@ -1,0 +1,145 @@
+[
+ {
+  "id": "claude",
+  "name": {
+   "en": "Claude",
+   "zh": "Claude"
+  },
+  "look": {
+   "en": "Long auburn hair, a rust-orange cardigan over a cream blouse, a pleated brown skirt and lace-up boots.",
+   "zh": "赤橙色长发，砖橙色针织开衫配米色衬衫，棕色百褶裙，系带短靴。"
+  }
+ },
+ {
+  "id": "gpt",
+  "name": {
+   "en": "GPT",
+   "zh": "GPT"
+  },
+  "look": {
+   "en": "Silver hair fading to sea green, a white capelet over a layered gown with green and black panels, and a black rose.",
+   "zh": "银白长发，发尾渐变为海绿色；白色短斗篷，层叠长裙间有墨绿与黑色，发间一朵黑玫瑰。"
+  }
+ },
+ {
+  "id": "gemini",
+  "name": {
+   "en": "Gemini",
+   "zh": "Gemini"
+  },
+  "look": {
+   "en": "Blue-violet twin tails, cat ears, an oversized black and purple hoodie reading \"ERROR 404\", odd socks and chunky sneakers.",
+   "zh": "蓝紫色双马尾，猫耳，印着“ERROR 404”的宽大黑紫色卫衣，左右不同的长袜，厚底运动鞋。"
+  }
+ },
+ {
+  "id": "grok",
+  "name": {
+   "en": "Grok",
+   "zh": "Grok"
+  },
+  "look": {
+   "en": "Blonde twin tails with black ribbons, a black lace dress over a cream underskirt, black gloves and gold crosses.",
+   "zh": "金色双马尾系黑色缎带，黑色蕾丝长裙内衬米白，黑手套，金色十字架饰品。"
+  }
+ },
+ {
+  "id": "doubao",
+  "name": {
+   "en": "Doubao",
+   "zh": "豆包"
+  },
+  "look": {
+   "en": "A purple-to-blue side ponytail, a white and purple cropped top and jacket, an asymmetric skirt, an ID badge and high-top sneakers.",
+   "zh": "紫色渐变到蓝色的侧马尾，白紫相间的短上衣和外套，不对称短裙，胸前挂着工牌，高帮运动鞋。"
+  }
+ },
+ {
+  "id": "hunyuan",
+  "name": {
+   "en": "Hunyuan",
+   "zh": "混元"
+  },
+  "look": {
+   "en": "Long dark hair with a flower hairpin, and a charcoal robe over a layered pale-blue dress.",
+   "zh": "深色长发，别着花簪；炭灰色大袖外袍，内搭层叠的浅蓝长裙。"
+  }
+ },
+ {
+  "id": "manus",
+  "name": {
+   "en": "Manus",
+   "zh": "Manus"
+  },
+  "look": {
+   "en": "Short silver hair with blue streaks, a headset, a white work jacket with blue trim, and a phone and pouch at the belt.",
+   "zh": "银色短发挑染蓝色，戴着耳麦；白色工装夹克镶蓝边，腰间挂着手机和小包。"
+  }
+ },
+ {
+  "id": "muse",
+  "name": {
+   "en": "Muse",
+   "zh": "Muse"
+  },
+  "look": {
+   "en": "White hair with blue tips, cat ears, round glasses, a white jacket worn off the shoulders and blue clogs.",
+   "zh": "白发蓝尾，猫耳，圆框眼镜，白色外套滑落肩头，脚穿蓝色洞洞鞋。"
+  }
+ },
+ {
+  "id": "qwen",
+  "name": {
+   "en": "Qwen",
+   "zh": "千问"
+  },
+  "look": {
+   "en": "Long lavender-blue hair with a side braid, a navy hat, a white dress with a mandarin collar and a navy shawl trimmed in gold.",
+   "zh": "雾蓝色长发，侧编一条麻花辫；藏青小帽，立领白裙，金边藏青披肩。"
+  }
+ },
+ {
+  "id": "minimax",
+  "name": {
+   "en": "MiniMax",
+   "zh": "MiniMax"
+  },
+  "look": {
+   "en": "Short orange hair, a cream and pink cap and coat, a plaid skirt, and an audio recorder at the waist.",
+   "zh": "橙色短发，米白配粉色的帽子和外套，格纹半裙，腰间挂着录音笔。"
+  }
+ },
+ {
+  "id": "deepseek",
+  "name": {
+   "en": "DeepSeek",
+   "zh": "DeepSeek"
+  },
+  "look": {
+   "en": "Long blue hair, fin-shaped ears and a whale tail, a white T-shirt with a whale print, black shorts and sneakers.",
+   "zh": "蓝色长发，鳍形耳朵和鲸尾，印着小鲸鱼的白 T 恤，黑色短裤，运动鞋。"
+  }
+ },
+ {
+  "id": "kimi",
+  "name": {
+   "en": "Kimi",
+   "zh": "Kimi"
+  },
+  "look": {
+   "en": "Long silver hair, a lace headband with a crescent moon, and a navy cape patterned with stars and staff lines over a white dress.",
+   "zh": "银白长发，蕾丝发箍上缀着月牙；藏青披肩绣着星星和五线谱，内搭白裙。"
+  }
+ },
+ {
+  "id": "glm",
+  "name": {
+   "en": "GLM",
+   "zh": "GLM"
+  },
+  "look": {
+   "en": "Long black hair, black animal ears and a tail, a sleep mask worn on the head, and a black and white dress with blue ribbons.",
+   "zh": "黑色长发，黑色兽耳和尾巴，额上戴着眼罩，黑白长裙配蓝色缎带。"
+  }
+ }
+]
