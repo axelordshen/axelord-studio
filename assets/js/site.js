@@ -53,7 +53,7 @@ if (!calm.matches) {
   const tick = now => {
     const live = deep.filter(d => d.on && d.ready && !d.off), gap = now - last; last = now; odd = !odd
     if (live.length && !(touch && odd)) live.forEach(d => d.draw(now))
-    if (live.length && gap < 500 && !document.hidden) { slow += gap; if (++count === 24) { if (slow / 24 > 42) { if (quality > .5) { quality = .45; deep.forEach(d => d.ready && d.size()) } else { deep.forEach(d => { d.ready = false; d.c?.remove() }); return } } slow = count = 0 } }
+    if (live.length && gap < 500 && !document.hidden) { slow += gap; if (++count === 24) { if (slow / 24 > 42) { if (quality > .5) { quality = .45; deep.forEach(d => { if (d.ready) { d.size(); d.draw(now) } }) } else { deep.forEach(d => { d.ready = false; d.c?.remove() }); return } } slow = count = 0 } }
     requestAnimationFrame(tick)
   }
   requestAnimationFrame(tick)
@@ -78,7 +78,7 @@ if (stage && !calm.matches && innerHeight > 420) {
     W = pin.clientWidth; H = pin.clientHeight
     // where the cut in the hero picture sits on this screen, at mid height
     const tall = innerWidth / innerHeight <= .8, iw = tall ? 1088 : 2048, ih = tall ? 2200 : 1262, s = Math.max(W / iw, H / ih), [px, py] = getComputedStyle(heroImg).objectPosition.split(' ').map(q => parseFloat(q) / 100), ox = (W - iw * s) * px, oy = (H - ih * s) * py
-    const [lx, ly] = tall ? [742, 822] : [1474, 559]; X = [ox + lx * s - TAN * (H / 2 - (oy + ly * s)), W * .64, W * .34, W * .6, W * .42]
+    const [lx, ly] = tall ? [742, 822] : [1474, 559]; X = [ox + lx * s - TAN * (H / 2 - (oy + ly * s)), W * .64, W * .34, W * .6, W * .42, W * .3]
   }
   const at = i => stage.offsetTop + (LEAD + (i - 1) * STEP + OPEN + STAY * .3) * H
   const ease = p => p < .5 ? 4 * p ** 3 : 1 - (-2 * p + 2) ** 3 / 2

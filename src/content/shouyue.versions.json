@@ -1,0 +1,133 @@
+[
+ {
+  "id": "first-order",
+  "date": "2026-12-27",
+  "label": null,
+  "img": "orders",
+  "title": {
+   "en": "One question, one order",
+   "zh": "一个问题，第一道军令"
+  },
+  "summary": {
+   "en": "The game began with a question: would you really put Jing Province in Guan Yu’s hands? A first screen lets you answer it.",
+   "zh": "游戏从一个问题开始：你敢不敢把荆州的兵符，真正交到关羽手里？第一个样机让你亲手回答。"
+  },
+  "points": [
+   {
+    "en": "Three orders for the siege of Fancheng: send three thousand men, send one thousand, or withdraw",
+    "zh": "樊城之围的三道军令：调三千、调一千，或者撤围"
+   },
+   {
+    "en": "Before you commit, you see the days, the garrison left behind and the grain",
+    "zh": "发令之前，就能看到行程天数、留守兵力和余粮"
+   },
+   {
+    "en": "Two possible moves by the state of Wu, so six outcomes to compare",
+    "zh": "吴军有两种动向，合起来是六种可以对照的结果"
+   },
+   {
+    "en": "Planned on lessons from the studio’s other games: troops and grain are counted once, and the computer knows only what it has scouted",
+    "zh": "吸取了工作室其他游戏的经验：兵和粮只记一本账，电脑只知道自己侦察到的事"
+   }
+  ]
+ },
+ {
+  "id": "ferry",
+  "date": "2026-12-27",
+  "label": null,
+  "img": "dock",
+  "title": {
+   "en": "Down at the ferry",
+   "zh": "走近渡口"
+  },
+  "summary": {
+   "en": "A close view of the same battle, used to test one rule: moving the camera must never move the clock.",
+   "zh": "同一场仗的近景，用来验证一条规则：换镜头，不能让时间跟着变。"
+  },
+  "points": [
+   {
+    "en": "Switch between the campaign map and the ferry, and the unloading stays where it was",
+    "zh": "在战区地图和渡口之间切换，卸粮进度保持不变"
+   },
+   {
+    "en": "Ride out after the enemy and unloading stops until you return to the dock",
+    "zh": "出阵追击，卸粮就停下，回到渡口才继续"
+   },
+   {
+    "en": "The soldiers are still a painting; the test covers the clock and the orders",
+    "zh": "士兵还是一张画，这次只验证时间和军令"
+   }
+  ]
+ },
+ {
+  "id": "people",
+  "date": "2026-12-28",
+  "label": null,
+  "img": "portraits",
+  "title": {
+   "en": "People before armies",
+   "zh": "先有人，再有兵"
+  },
+  "summary": {
+   "en": "The design settles on people as its foundation. Rulers, generals, scholars and envoys all keep the same kind of life record.",
+   "zh": "设计定下了根基：先把人写好。君主、武将、学者和使者，用的是同一种人生档案。"
+  },
+  "points": [
+   {
+    "en": "Nine abilities, ten kinds of desire, and no lower ceiling for people who are not famous",
+    "zh": "九项才干，十种欲望；无名之辈的上限不比名将低"
+   },
+   {
+    "en": "Ten schools of thought that shape what a person asks first and what they propose",
+    "zh": "十种思想倾向，决定一个人先问什么、提出什么办法"
+   },
+   {
+    "en": "No final year: after unification you go on governing, raise an heir and deal with the peoples beyond the border",
+    "zh": "没有结束年份：统一之后继续治理、培养继承人，也要和边地各部打交道"
+   },
+   {
+    "en": "Sixteen portraits painted for the first cast",
+    "zh": "为第一批人物画了十六张肖像"
+   }
+  ]
+ },
+ {
+  "id": "v0-1",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.1",
+   "zh": "V0.1"
+  },
+  "img": "court",
+  "title": {
+   "en": "The first day at court",
+   "zh": "第一次上朝"
+  },
+  "summary": {
+   "en": "The first playable version for Windows. Read a life, hear the council, issue an edict and see what comes of it.",
+   "zh": "第一个能玩的 Windows 版本：读一个人的生平，听群臣议事，下一道诏令，再看它带来什么。"
+  },
+  "points": [
+   {
+    "en": "126 named people in three realms, with relatives, teachers, histories and temperaments",
+    "zh": "三方势力共 126 位人物，各有亲属、师承、经历和性情"
+   },
+   {
+    "en": "The first case: two inquiries, seven possible edicts, and a report that arrives three years later",
+    "zh": "第一件案子：可以查证两次，有七道诏令可选，三年后收到回报"
+   },
+   {
+    "en": "Advance a year, a decade or a century, and follow heirs, books and family lines in the chronicle",
+    "zh": "可以推演一年、十年或百年，在编年里追看继承、著述和家世"
+   },
+   {
+    "en": "109 test histories passed: 100 of a century, eight of 300 years and one of a thousand",
+    "zh": "109 局推演测试全部通过：100 局百年，8 局三百年，1 局一千年"
+   },
+   {
+    "en": "Battles, conquest and moving grain between cities come later",
+    "zh": "战斗、领土争夺和跨城运粮以后再加"
+   }
+  ]
+ }
+]

@@ -6,7 +6,7 @@ The site at [www.axelordshen.com](https://www.axelordshen.com): English at `/`, 
 
 1. Edit the text in `src/content/`:
    - `site.mjs`: home page, contact, footer
-   - `games.mjs`: the five game pages
+   - `games.mjs`: the six game pages
    - `<game>.versions.json`: version histories. Add new entries at the end. The home page build log updates itself.
 2. Put new pictures in `assets/img/<game>/` as `name.webp`, plus an 800 px wide `name-s.webp`.
 3. Build with Node 18 or later. No packages are needed.
@@ -26,7 +26,7 @@ Do not edit `index.html` or the pages in the game folders by hand. The build ove
 
 ## Brand
 
-The mark is a downward axe blade that reads as an A, split by one 20 degree cut. Files are in `assets/brand/`. The five accent colours are the colours steel turns as it is heated.
+The mark is a downward axe blade that reads as an A, split by one 20 degree cut. Files are in `assets/brand/`. The six accent colours, one per game, are the colours steel turns as it is heated.
 
 ## Third-party work
 

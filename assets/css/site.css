@@ -11,7 +11,7 @@
 :root {
   --steel: #dfe4e5; --steel-2: #cbd3d5; --ink: #16242b; --ink-2: #3a4c54;
   /* temper colours: what steel turns as it is heated, one per game */
-  --t1: #c6963a; --t2: #a9603a; --t3: #7c4672; --t4: #44589f; --t5: #6c9fb6;
+  --t1: #c6963a; --t2: #a9603a; --t3: #7c4672; --t4: #44589f; --t5: #6c9fb6; --t6: #7ba38b;
   --light: #ffe9b8;
   --bg: var(--steel); --fg: var(--ink); --mut: var(--ink-2); --ac: #7a3f1f; --panel: var(--steel-2);
   --display: Grenze, "Song Cut", "Grenze Fallback", "Songti SC", "Noto Serif SC", serif;
@@ -27,6 +27,7 @@
 .w-daoxin { --bg: #ece8db; --fg: #20282b; --mut: #50564f; --ac: #9a2d25; --panel: #dfdac9 }
 .w-cast { --bg: #eff3f5; --fg: #20283a; --mut: #4f5a72; --ac: #3f4bb8; --panel: #dfe6ea }
 .w-assault { --bg: #0d1723; --fg: #e9eff3; --mut: #a5b6c2; --ac: #ffa24a; --panel: #172636 }
+.w-shouyue { --bg: #0f2020; --fg: #f0ecdc; --mut: #a9bbb0; --ac: #ee8f73; --panel: #1a3130 }
 
 *, ::before, ::after { box-sizing: border-box }
 html { scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; scrollbar-color: var(--mut) var(--bg) }
@@ -98,6 +99,10 @@ html:lang(zh) .world-line { font-size: clamp(1.02rem, 1.2vw, 1.2rem); line-heigh
 .world.w-cast .world-media::after { background: linear-gradient(90deg, var(--bg) 39%, transparent 56%) }
 .world.w-assault .world-media::after { background: linear-gradient(290deg, var(--bg) 4%, color-mix(in srgb, var(--bg) 84%, transparent) 30%, transparent 60%) }
 .world.w-assault .world-text { left: auto; right: var(--pad); width: min(38.5rem, calc(100% - 2 * var(--pad))) }
+.world.w-shouyue .world-media::after { background: radial-gradient(115% 92% at 84% 100%, var(--bg) 24%, color-mix(in srgb, var(--bg) 80%, transparent) 52%, transparent 80%) }
+.world.w-shouyue .world-text { left: auto; right: var(--pad); width: min(43rem, calc(100% - 2 * var(--pad))) }
+html:lang(en) .world.w-shouyue h2 { font-size: clamp(3.1rem, 7.2vw, 6.6rem) }
+.world.w-shouyue .world-line { max-width: 27em }
 .world.w-daoxin .world-text, .world.w-cast .world-text { bottom: auto; top: clamp(6.5rem, 20svh, 12rem) }
 .world.w-cast .world-media video { left: 38%; width: 62%; object-position: 45% 50% }
 .world.w-g2 .world-media img { object-position: 50% 22% }
@@ -126,10 +131,10 @@ html:lang(zh) .world-line { font-size: clamp(1.02rem, 1.2vw, 1.2rem); line-heigh
 .strip a[aria-current]::before { height: 100% }
 .strip a[aria-current] { color: #fff }
 .strip .t1[aria-current] { color: var(--ink) }
-.strip .t5[aria-current] { color: var(--ink) }
+.strip :is(.t5, .t6)[aria-current] { color: var(--ink) }
 .strip a:focus-visible { outline-offset: -5px; outline-color: var(--ink) }
 .hint { display: none }
-.t1 { --c: var(--t1) } .t2 { --c: var(--t2) } .t3 { --c: var(--t3) } .t4 { --c: var(--t4) } .t5 { --c: var(--t5) }
+.t1 { --c: var(--t1) } .t2 { --c: var(--t2) } .t3 { --c: var(--t3) } .t4 { --c: var(--t4) } .t5 { --c: var(--t5) } .t6 { --c: var(--t6) }
 
 @media (prefers-reduced-motion: no-preference) {
   .hero h1 { animation: open 1.1s var(--out) both .1s }
@@ -237,8 +242,8 @@ html:lang(zh) .pillar h2 { font-size: clamp(1.7rem, 2.9vw, 2.7rem) }
 .p3 > div { grid-column: 8 / -1; align-self: center }
 .p4 figure { grid-column: 6 / -1; grid-row: 1; margin-right: calc(-1 * var(--pad)) }
 .p4 > div { grid-column: 1 / 6; grid-row: 1; align-self: center }
-.w-g2 .pillar figure { clip-path: none }
-.w-g2 .p1 > div { margin-left: 0 }
+:is(.w-g2, .w-shouyue) .pillar figure, .pillar.whole figure { clip-path: none }
+:is(.w-g2, .w-shouyue) .p1 > div, .p1.whole > div { margin-left: 0 }
 
 /* slanted panels that open */
 .slices-wrap { margin-bottom: var(--room) }
@@ -259,7 +264,9 @@ html:lang(zh) .slice-text b { font-weight: 900; font-size: clamp(1.3rem, 1.9vw, 
 .slice:not([aria-expanded=true]) .slice-text { width: 8.6rem }
 .slice:not([aria-expanded=true]) .slice-text b { font-size: clamp(1.15rem, 1.6vw, 1.5rem); white-space: normal }
 .slice:not([aria-expanded=true]) .slice-text span { position: absolute; visibility: hidden }
+.w-shouyue .slice-img::after { background: linear-gradient(0deg, rgb(8 18 18 / .96) 12%, rgb(8 18 18 / .78) 26%, transparent 48%) }
 .slice:hover .slice-img::after { opacity: .75 }
+.w-shouyue .slice:hover .slice-img::after { opacity: 1 }
 .slice:focus-visible { outline: none }
 .slice:focus-visible .slice-text b { outline: 3px solid var(--light); outline-offset: 5px }
 
@@ -300,7 +307,7 @@ input[type=range]::-moz-range-thumb { width: 1.7rem; height: 1.7rem; border: 0; 
 .people > div { display: grid; grid-template-columns: 6fr 5fr; gap: 1rem var(--gap); align-items: end }
 .people > div p { color: var(--mut); max-width: 34em }
 .people ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); margin-top: 2rem }
-.people img { mix-blend-mode: multiply }
+.is-light .people img { mix-blend-mode: multiply }
 .people figcaption { margin-top: .8rem; text-align: center; line-height: 1.35 }
 .clip { margin: 0 0 var(--room) }
 .clip-frame { position: relative }
@@ -410,12 +417,14 @@ html:lang(zh) .next-text b { font-size: clamp(2.6rem, 5.8vw, 5.6rem); line-heigh
   html:lang(zh) .hero-text p { font-size: 1rem; line-height: 1.7 }
   .world h2 { font-size: clamp(3.1rem, 15vw, 6rem); text-wrap: balance }
   .world-text { bottom: 6.4rem }
-  .world-media::after, .world.w-assault .world-media::after { background: linear-gradient(0deg, var(--bg) 24%, color-mix(in srgb, var(--bg) 84%, transparent) 48%, transparent 74%) }
+  .world-media::after, .world:is(.w-assault, .w-shouyue) .world-media::after { background: linear-gradient(0deg, var(--bg) 24%, color-mix(in srgb, var(--bg) 84%, transparent) 48%, transparent 74%) }
   .world.w-daoxin .world-media::after, .world.w-cast .world-media::after { background: linear-gradient(180deg, var(--bg) 26%, color-mix(in srgb, var(--bg) 84%, transparent) 50%, transparent 72%) }
   .world.w-daoxin .world-text, .world.w-cast .world-text { top: 5.4rem }
   .world.w-daoxin .world-media img { object-position: 50% 100% }
   .world.w-cast .world-media video { left: 0; width: 100%; top: 32%; height: 68%; object-position: 56% 50% }
-  .world.w-assault .world-text { right: auto; left: var(--pad) }
+  .world:is(.w-assault, .w-shouyue) .world-text { right: auto; left: var(--pad) }
+  .world.w-shouyue .world-media img { object-position: 15% 50% }
+  .world.w-shouyue .world-note { bottom: auto; top: 5.2rem }
   .strip a { padding: 1rem .25rem .9rem; text-align: center; font-size: .95rem }
   .strip a:first-child { padding-left: .25rem }
   .strip a span { display: none }

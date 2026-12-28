@@ -479,5 +479,118 @@
     "zh": "军火库用条形图逐项对比两件装备"
    }
   ]
+ },
+ {
+  "id": "v8-0",
+  "date": "2026-12-27",
+  "label": {
+   "en": "V8.0",
+   "zh": "V8.0"
+  },
+  "img": "v-v8",
+  "title": {
+   "en": "The sea, the lights and the supply lines",
+   "zh": "海面、灯火和补给线"
+  },
+  "summary": {
+   "en": "Warships join coastal battles, key buildings change the fight when they fall, and the conquest map starts to hit back.",
+   "zh": "军舰加入近海战斗，重要设施被毁会改变战局，战区沙盘上的对手开始反击。"
+  },
+  "points": [
+   {
+    "en": "A destroyer or frigate for each of the four sides, with naval guns, air defence and close-in guns against missiles",
+    "zh": "四个阵营各有一型驱逐舰或护卫舰，带舰炮、防空和拦截导弹的近防炮"
+   },
+   {
+    "en": "Power stations, oil depots and radar towers that change sight and movement when destroyed",
+    "zh": "变电站、储油罐区和雷达塔，被毁后会改变视野和道路"
+   },
+   {
+    "en": "Conquest nodes cut off from supply start weaker, and the other side reinforces and counterattacks",
+    "zh": "沙盘上被切断补给的节点开局更弱，对方会增兵，也会反攻"
+   },
+   {
+    "en": "Turrets turn separately on tanks, fighting vehicles and howitzers of all four sides",
+    "zh": "四国的坦克、步战车和自行火炮，炮塔都能单独转动"
+   },
+   {
+    "en": "Dense fog, one-button defence and smoke retreat, and an AI that adapts to the units it has seen",
+    "zh": "新增浓雾天气、一键布防和烟幕撤退；AI 会根据见过的部队调整兵种"
+   }
+  ]
+ },
+ {
+  "id": "v9-0",
+  "date": "2026-12-27",
+  "label": {
+   "en": "V9.0",
+   "zh": "V9.0"
+  },
+  "img": "v-v9",
+  "title": {
+   "en": "The AI gets the full arsenal",
+   "zh": "AI 也用上了全部装备"
+  },
+  "summary": {
+   "en": "The computer now calls in the same bombers, jammers and warships as you, on the same budget and with the same view.",
+   "zh": "电脑现在会呼叫和你一样的轰炸机、电子战机和军舰，点数和视野也与你相同。"
+  },
+  "points": [
+   {
+    "en": "Army pieces to move on the conquest map, and a bonus for attacking one node from two sides",
+    "zh": "战区沙盘上有了可以调动的集团军，从两个方向夹攻同一节点有加成"
+   },
+   {
+    "en": "Destroyed tanks can throw their turrets into the air",
+    "zh": "坦克殉爆时，炮塔会被炸飞"
+   },
+   {
+    "en": "Distant explosions are heard late and low, and jets change pitch as they pass",
+    "zh": "远处的爆炸声来得更晚、更低沉，战机掠过时音调会变"
+   },
+   {
+    "en": "Five camouflage schemes, and a frame-rate limit you can choose or switch off",
+    "zh": "五套迷彩涂装；帧率上限可以自选，也可以不设"
+   },
+   {
+    "en": "The first standalone Windows version",
+    "zh": "第一个可以独立运行的 Windows 版本"
+   }
+  ]
+ },
+ {
+  "id": "v10-0",
+  "date": "2026-12-27",
+  "label": {
+   "en": "V10.0",
+   "zh": "V10.0"
+  },
+  "img": "v-v10",
+  "title": {
+   "en": "New ground and a quieter screen",
+   "zh": "新的大地，更清爽的画面"
+  },
+  "summary": {
+   "en": "Three rounds of visual work rebuilt the ground, the towns and the battle interface. This is the current version.",
+   "zh": "连续三轮美术改造，重做了地表、城镇和战斗界面。这是目前的版本。"
+  },
+  "points": [
+   {
+    "en": "The bar across the top shrinks from about 280 pixels to 42, and the support buttons move into a drawer that stays closed until you need it",
+    "zh": "顶部界面从约 280 像素收窄到 42 像素，各种支援收进一个平时合上的抽屉"
+   },
+   {
+    "en": "Ground textures made from aerial photographs, with lighting, shorelines and moving water",
+    "zh": "地表改用航拍照片制作的贴图，有光照、岸线和流动的水面"
+   },
+   {
+    "en": "Sixteen new top-down drawings of buildings, trees and ruins, set out in city blocks",
+    "zh": "新画了 16 种俯视的建筑、树木和废墟，按街区排布"
+   },
+   {
+    "en": "A rebuilt harbour with container yards, and denser forests",
+    "zh": "重做港口和集装箱堆场，树林也更有层次"
+   }
+  ]
  }
 ]

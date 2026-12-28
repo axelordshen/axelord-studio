@@ -367,8 +367,8 @@
    "zh": "全新界面"
   },
   "summary": {
-   "en": "Every screen is rebuilt in brushed steel and brass. This is the current build.",
-   "zh": "所有页面换成拉丝钢板和黄铜的新界面，这是目前的最新版本。"
+   "en": "Every screen is rebuilt in brushed steel and brass.",
+   "zh": "所有页面换成拉丝钢板和黄铜的新界面。"
   },
   "points": [
    {
@@ -386,6 +386,70 @@
    {
     "en": "Command buttons act on the right unit type when a mixed group is selected",
     "zh": "混选不同兵种时，命令按钮只对对应的兵种生效"
+   }
+  ]
+ },
+ {
+  "id": "installer",
+  "date": "2026-12-27",
+  "label": null,
+  "img": null,
+  "title": {
+   "en": "An installer for other computers",
+   "zh": "能装到别的电脑上了"
+  },
+  "summary": {
+   "en": "The game can now be installed on another Windows PC without an internet connection or administrator rights.",
+   "zh": "现在可以装到另一台 Windows 电脑上，不用联网，也不用管理员权限。"
+  },
+  "points": [
+   {
+    "en": "For 64-bit Windows 10 and 11",
+    "zh": "适用于 64 位的 Windows 10 和 11"
+   },
+   {
+    "en": "Every file is checked as it is installed, and removing the game leaves your saves alone",
+    "zh": "安装时逐个核对文件；卸载不会删除存档"
+   },
+   {
+    "en": "In a city battle at 1920 × 1080, AMD integrated graphics averaged 30 frames per second in our test",
+    "zh": "我们用 1920×1080 的城市战斗实测，AMD 处理器自带的集成显卡平均 30 帧"
+   },
+   {
+    "en": "A second way to start the game for PCs with display trouble",
+    "zh": "另备一种启动方式，给画面显示不正常的电脑用"
+   }
+  ]
+ },
+ {
+  "id": "models-3d",
+  "date": "2026-12-27",
+  "label": null,
+  "img": "stand-fighter",
+  "title": {
+   "en": "Units you can turn around",
+   "zh": "能转着看的单位"
+  },
+  "summary": {
+   "en": "All 61 Chinese vehicles and aircraft now have 3D models in the unit database and the deck editor.",
+   "zh": "中国的 61 种车辆和飞机全部有了 3D 模型，在单位百科和卡组编辑器里都能看。"
+  },
+  "points": [
+   {
+    "en": "Drag to rotate, scroll to zoom, double-click to return to the painted angle",
+    "zh": "左键拖着转，滚轮拉远近，双击回到立绘的角度"
+   },
+   {
+    "en": "A full-screen display stand, where you can also look at an aircraft from below",
+    "zh": "整屏展台，飞机还能从下面看机腹"
+   },
+   {
+    "en": "Each model is built from the unit’s own painting, so sides the painting never showed are a best guess",
+    "zh": "模型照着单位自己的立绘做成，立绘上看不到的那几面是推测出来的"
+   },
+   {
+    "en": "A Boxer carrier and an Apache from the first trial are in too. The United States is next",
+    "zh": "先前试做的拳击手和阿帕奇也放了进去，接下来做美国"
    }
   ]
  }

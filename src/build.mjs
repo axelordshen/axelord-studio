@@ -112,11 +112,11 @@ ${h.concept ? `<p class="world-note">${s(site.concept)}</p>` : ''}
 </article>`
   }
   const all = games.flatMap((g, gi) => g.versions.map((v, i) => ({ g, v, k: `${v.date}-${String(i).padStart(2, '0')}-${9 - gi}` }))).sort((a, b) => a.k < b.k ? 1 : -1)
-  const LOG_ORDER = ['daoxin', 'conflict-2028', 'ai-characters', 'assault-2028', 'g2']
+  const LOG_ORDER = ['shouyue', 'daoxin', 'conflict-2028', 'ai-characters', 'assault-2028', 'g2']
   // interleave: newest day first, and within a day newest version of each game first
   const seen = {}; all.forEach(e => { const n = `${e.v.date}${e.g.slug}`; e.r = seen[n] = (seen[n] ?? 0) + 1 }); all.sort((a, b) => a.v.date === b.v.date ? a.r - b.r || LOG_ORDER.indexOf(a.g.slug) - LOG_ORDER.indexOf(b.g.slug) : a.v.date < b.v.date ? 1 : -1)
   const entry = ({ g, v }, i) => `<li class="entry t${g.temper}${i >= 10 ? ' more' : ''}" data-game="${g.slug}"${v.img ? ` data-img="${ver(`assets/img/${g.slug}/${v.img}${has(`assets/img/${g.slug}/${v.img}-s.webp`) ? '-s' : ''}.webp`)}"` : ''}>
-<a href="${base}${g.slug}/#${v.id}"><span class="entry-game">${s(g.name)}</span><span class="entry-title">${s(v.title)}</span><span class="entry-sum">${s(v.summary)}</span><span class="entry-date">${v.label ? `${s(v.label)}<br>` : ''}${time(v.date, lang)}</span></a></li>`
+<a href="${base}${g.slug}/#${v.id}"><span class="entry-game">${s(g.name)}</span><span class="entry-title">${s(v.title)}</span><span class="entry-sum">${s(v.summary)}</span><span class="entry-date">${v.label ? `${s(v.label)} <br>` : ''}${time(v.date, lang)}</span></a></li>`
   const body = `<section class="stage" id="games" style="--n:${games.length}">
 <div class="pin">
 <div class="hero" data-tone="light" data-i="0">
@@ -155,7 +155,7 @@ ${all.map(entry).join('\n')}
 function game(g, lang) {
   const s = o => o[lang], base = lang === 'zh' ? '/zh/' : '/', P = site.page, sep = lang === 'zh' ? '：' : ': ', next = games[(games.indexOf(g) + 1) % games.length]
   const zoom = (n, alt, sizes) => `<a class="zoom" href="${ver(`assets/img/${g.slug}/${n}.webp`)}" aria-label="${esc(s(P.enlarge) + sep + alt)}">${img(`${g.slug}/${n}`, alt, { sizes })}</a>`
-  const pillars = g.pillars.map((p, i) => `<section class="pillar p${i % 5}">${`<figure>${zoom(p.img, s(p.alt), i % 5 === 0 ? '100vw' : '(max-width: 900px) 100vw, 60vw')}</figure>`}<div><h2>${s(p.title)}</h2><p>${s(p.body)}</p></div></section>`)
+  const pillars = g.pillars.map((p, i) => `<section class="pillar p${i % 5}${p.whole ? ' whole' : ''}">${`<figure>${zoom(p.img, s(p.alt), i % 5 === 0 ? '100vw' : '(max-width: 900px) 100vw, 60vw')}</figure>`}<div><h2>${s(p.title)}</h2><p>${s(p.body)}</p></div></section>`)
   const viewer = g.viewer && `<section class="viewer" data-kind="${g.viewer.kind}"><div class="viewer-text"><h2>${s(g.viewer.title)}</h2><p>${s(g.viewer.body)}</p>
 <div class="picks" role="group" aria-label="${s(g.viewer.title)}">${g.viewer.models.map((m, i) => `<button type="button" data-model="${ver(`assets/models/${m.id}.glb`)}" aria-pressed="${!i}">${s(m.name)}</button>`).join('')}</div>
 ${g.viewer.clips ? `<div class="picks clips" role="group" aria-label="${lang === 'zh' ? '动作' : 'Movement'}">${g.viewer.clips.map(([c, n], i) => `<button type="button" data-clip="${c}" aria-pressed="${!i}">${s(n)}</button>`).join('')}</div>` : ''}</div>

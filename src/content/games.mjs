@@ -1,4 +1,4 @@
-// All page copy for the five games. Every number comes from the projects' own logs, docs or data files.
+// All page copy for the six games. Every number comes from the projects' own logs, docs or data files.
 // en is the default language, zh is Simplified Chinese. Version histories live next to this file as *.versions.json.
 import fs from 'node:fs'
 const read = n => JSON.parse(fs.readFileSync(new URL(n, import.meta.url), 'utf8'))
@@ -12,7 +12,7 @@ export const games = [
     name: t('Conflict 2028', '冲突2028'),
     genre: t('Real-time tactics with pause', '可暂停的即时战术'),
     line: t('Combine two formations, fill 28 card slots, and out-think an AI commander that earns and sees no more than you do.', '选两个专精，编满 28 张卡，和一个收入、视野都与你相同的 AI 指挥官斗智。'),
-    now: t('Build 40 is playable on Windows', '第 40 版已可在 Windows 上游玩'),
+    now: t('Playable on Windows, with an installer', '已可在 Windows 上安装游玩'),
     home: { video: 'conflict-river' },
     hero: { img: 'keyart', depth: true, alt: t('An armoured column drives down to a river town at dusk while helicopters pass overhead', '黄昏时分，装甲纵队驶向河边小镇，直升机从上空掠过') },
     intro: t('A fictional war in 2028, seen from straight above. You bring the forces you chose, call them in when you can afford them, and pause whenever you need to think.', '架空的 2028 年，从正上方俯视的战场。部队由你亲手挑选，点数够了就呼叫进场，需要思考时随时暂停。'),
@@ -26,6 +26,7 @@ export const games = [
     ],
     pillars: [
       { img: 'station', title: t('Being seen and being hit are separate', '看得见和打得到是两回事'), body: t('How far away a unit is spotted depends on who is looking, what the target is doing and the ground it stands on. Woods halve that distance. Firing gives a position away for eight seconds. Hold V and the map shows what any point can see.', '多远能被发现，取决于谁在看、目标在做什么、站在什么地方。树林让距离减半，开火后会暴露 8 秒。按住 V，就能看到地图上任何一点的视野。'), alt: t('Tanks fire into a railway station while infantry fight inside', '坦克向火车站开火，步兵在站内交战') },
+      { img: 'database', whole: true, title: t('Know what you are bringing', '带什么上场，先看明白'), body: t('The unit database covers all 342 units: armour on each side, weak points, ammunition, and which formations field them, next to figures from the real world. Vehicles and aircraft that have a 3D model turn with the mouse.', '单位百科收了全部 342 种单位：各面装甲、要害、弹药、哪些专精里有，旁边列着现实中的数据。做好 3D 模型的车辆和飞机，可以用鼠标转着看。'), alt: t('The database page for a tank, with its 3D model, weapons and armour diagram', '一款坦克的百科页，有 3D 模型、武器数据和装甲图') },
       { img: 'crossing', title: t('Ground you can use and change', '能利用、也能改变的地形'), body: t('Park a tank behind a rise and only its turret shows. Keep a helicopter at 12 metres and a tree line hides it. Engineers dig trenches, lay mines, blow bridges and float new ones, and squads can still hold the ruins after a building falls.', '坦克停在坡后只露炮塔，直升机贴地 12 米能躲在树林后面。工兵可以挖战壕、布雷、炸桥、架浮桥；楼塌了，步兵还能守废墟。'), alt: t('Amphibious vehicles swim toward a beach, leaving wakes', '两栖车辆泅渡驶向滩头，身后拖着尾迹') },
       { img: 'plan', title: t('Pause, plan, go', '暂停，画计划，出发'), body: t('Pause and draw a route for each group, with smoke, dismount points and fire missions along the way. Start them together, or have them arrive together and let the game work out who leaves first.', '暂停下来，给每队画好路线，在哪放烟、哪里下车、炮打哪里都能写进去。可以一起出发，也可以同时到达，谁先走由游戏来算。'), alt: t('A paused battle with planned routes drawn as dashed lines', '暂停的战场上，用虚线画出的各队行进路线') },
       { img: 'editor', title: t('Two formations, one battle group', '两个专精，一套卡组'), body: t('Every formation has a stated weak point. You combine two and fill 28 slots, choosing the variant, the transport and the weapons on every hardpoint. Leave out medium-range air defence if you like. The editor warns you, but it will not stop you.', '每个专精都写明了短板。选两个拼成一套，填满 28 个卡槽，型号、运兵车和每个挂点的弹药都自己定。缺中程防空也能上场，编辑器只提醒，不拦你。'), alt: t('The screen for choosing two of five formations', '五个专精任选两个的编组界面') },
@@ -33,8 +34,8 @@ export const games = [
     ],
     viewer: {
       title: t('Turn them around', '转着看'),
-      body: t('We tested turning the painted unit cards into 3D models for the in-game database. These are the three trial models. Drag to rotate.', '我们试着把单位立绘做成 3D 模型，准备放进游戏里的百科。这是试做的三个模型，拖动即可旋转。'),
-      models: [{ id: 'tank', name: t('Type 99 tank', '99 式主战坦克'), zoom: 1 }, { id: 'carrier', name: t('Boxer carrier', '拳击手装甲车'), zoom: 1 }, { id: 'helicopter', name: t('Apache helicopter', '阿帕奇直升机'), zoom: 1 }], kind: 'vehicle',
+      body: t('Painted unit cards are becoming 3D models you can turn in the game’s database and deck editor. All 61 Chinese vehicles and aircraft are in, plus two from other sides. Here are six of them, made lighter for this page. Drag to rotate.', '游戏里的单位立绘正在变成 3D 模型，在百科和卡组编辑器里都能转着看。中国的 61 种车辆和飞机已经全部做完，另有两种来自其他势力。这里放了其中六种，为网页做了瘦身，拖动即可旋转。'),
+      models: [{ id: 'tank', name: t('Type 99 tank', '99 式主战坦克') }, { id: 'fighter', name: t('J-20 fighter', '歼-20 战斗机') }, { id: 'rockets', name: t('Type 191 rocket launcher', '191 式远程火箭炮') }, { id: 'gunship', name: t('Z-10 helicopter', '直-10 武装直升机') }, { id: 'carrier', name: t('Boxer carrier', '拳击手装甲车') }, { id: 'helicopter', name: t('Apache helicopter', '阿帕奇直升机') }], kind: 'vehicle',
     },
     slices: {
       title: t('Five places to fight over', '五处战场'),
@@ -155,24 +156,25 @@ export const games = [
     slug: 'assault-2028', theme: 'assault', temper: 5, tone: 'dark',
     name: t('Assault 2028', '突袭2028'),
     genre: t('Real-time tactics on 27 maps', '27 张地图的即时战术'),
-    line: t('Rain slows your wheels, shellfire breaks the river ice, and support ranges from a satellite pass to a hovercraft landing.', '暴雨拖慢车轮，炮火炸开河冰。从侦察卫星到气垫艇登陆，支援等你呼叫。'),
-    now: t('Version 7.0 is playable in the studio', '7.0 版可在工作室内部游玩'),
+    line: t('Rain slows your wheels, shellfire breaks the river ice, and support ranges from a satellite pass to a destroyer off the coast.', '暴雨拖慢车轮，炮火炸开河冰。从侦察卫星到近海驱逐舰，支援等你呼叫。'),
+    now: t('Version 10.0 runs on Windows', '10.0 版已可在 Windows 上运行'),
     home: { img: 'keyart', depth: true },
     hero: { img: 'storm', depth: true, alt: t('A tank fires on a wet riverside road under storm clouds', '乌云之下，坦克在湿滑的沿河公路上开火') },
-    intro: t('The sibling of Conflict 2028. Where that game goes deep on five battlefields, this one goes wide: 27 maps, four terrains, eight kinds of weather and light, and a workshop for drawing your own.', '冲突2028 的姊妹作。那一款把五处战场做深，这一款把战场做广：27 张地图、四种地貌、八种天气与时段，还能在工坊里自己画地图。'),
+    intro: t('The sibling of Conflict 2028. Where that game goes deep on five battlefields, this one goes wide: 27 maps, four terrains, nine kinds of weather and light, and a workshop for drawing your own.', '冲突2028 的姊妹作。那一款把五处战场做深，这一款把战场做广：27 张地图、四种地貌、九种天气与时段，还能在工坊里自己画地图。'),
     facts: [
       [t('Sides', '阵营'), t('Four, with five specializations each', '四个，每个有五个专精')],
       [t('Units', '单位'), t('257', '257 种')],
       [t('Maps', '地图'), t('27, plus your own from the map workshop', '27 张，另可在地图工坊自制')],
       [t('Battle sizes', '对战规模'), t('1v1, 2v2 and 1v2, against and alongside AI', '1v1、2v2、1v2，对手和友军都由 AI 指挥')],
       [t('Made with', '开发环境'), t('Godot 4.8', 'Godot 4.8')],
-      [t('State', '进度'), t('In development. The interface is in Chinese for now.', '开发中，目前为中文界面。')],
+      [t('State', '进度'), t('In development. Version 10.0 is a single Windows file. The interface is in Chinese for now.', '开发中。10.0 版是一个单独的 Windows 程序，目前为中文界面。')],
     ],
     pillars: [
-      { img: 'snow', title: t('Maps that change with terrain and weather', '随地貌和天气变化的地图'), body: t('Each map can be played as temperate, arctic, desert or jungle, in eight weather and time settings. Heavy rain slows wheeled vehicles. On arctic maps vehicles cross frozen rivers until heavy fire breaks the ice.', '每张图都能换成温带、极地、荒漠或热带雨林，再选八种天气与时段。暴雨会拖慢轮式车辆；极地的河面结冰后车辆可以直接通过，直到重炮把冰炸开。'), alt: t('An arctic map with shell holes broken through the river ice', '极地地图，河冰被炮火炸出缺口') },
-      { img: 'armory', title: t('Compare before you commit', '先比清楚，再派上场'), body: t('Put any two units side by side in the armory, then let them shoot it out on the firing range, one against one or three against three.', '在军火库里把任意两件装备并排对比，再拉到靶场实弹对射，可以一对一，也可以三对三。'), alt: t('Two tanks face each other on the firing range', '两辆坦克在靶场上对峙') },
-      { img: 'hud', title: t('Check the shot before you move', '先看清射界再行动'), body: t('Hold C and the game draws what can be seen from the cursor, with buildings blocking the view, plus range and distance. Drag to place a formation and set its facing. Tab switches between line, wedge and dispersed.', '按住 C，画面会画出光标所在位置能看到的范围，楼房会挡住视线，同时标出射程和距离。拖动可以摆出队形和朝向，按 Tab 在横队、楔形和疏散队形之间切换。'), alt: t('Sight lines fan out from a point, blocked by buildings', '视线从一点散开，被楼房挡住') },
-      { img: 'v-v7', title: t('A conquest map with crews that carry over', '老兵随军的战区沙盘'), body: t('Twelve linked nodes lead from your headquarters to the other side’s. Units that earn at least one star and survive join your next attack at no cost, with their rank and title intact.', '十二个相连的节点从你的司令部通向对方司令部。拿到一星以上并活下来的单位，会带着军衔和称号免费参加下一场进攻。'), alt: t('The conquest map with twelve linked nodes', '由十二个相连节点组成的战区沙盘') },
+      { img: 'snow', title: t('Maps that change with terrain and weather', '随地貌和天气变化的地图'), body: t('Each map can be played as temperate, arctic, desert or jungle, in nine weather and time settings. Heavy rain slows wheeled vehicles. On arctic maps vehicles cross frozen rivers until heavy fire breaks the ice.', '每张图都能换成温带、极地、荒漠或热带雨林，再选九种天气与时段。暴雨会拖慢轮式车辆；极地的河面结冰后车辆可以直接通过，直到重炮把冰炸开。'), alt: t('An arctic map with shell holes broken through the river ice', '极地地图，河冰被炮火炸出缺口') },
+      { img: 'armory', whole: true, title: t('Compare before you commit', '先比清楚，再派上场'), body: t('Put any two units side by side in the armory, then let them shoot it out on the firing range, one against one or three against three.', '在军火库里把任意两件装备并排对比，再拉到靶场实弹对射，可以一对一，也可以三对三。'), alt: t('Two tanks face each other on the firing range', '两辆坦克在靶场上对峙') },
+      { img: 'warship', title: t('Fight for the coast and the grid', '海岸和电网，也是战场'), body: t('On coastal maps you can call in a destroyer with its own guns and air defence. Inland, blow up a power station and the city goes dark; hit an oil depot and smoke closes the road. In dense fog ordinary sight drops by 45%, so radar and thermal sights matter more.', '近海地图上可以呼叫驱逐舰，舰炮和防空都自带。在陆上，炸掉变电站，全城停电；打爆储油罐，浓烟会封住道路。遇上浓雾，普通视野缩短 45%，雷达和热成像就更要紧。'), alt: t('A destroyer fires from open water near a dock', '驱逐舰在码头外的水面上开火') },
+      { img: 'sight', title: t('Check the shot before you move', '先看清射界再行动'), body: t('Hold C and the game draws what can be seen from the cursor, with buildings and woods blocking the view, plus range and distance. Drag to place a formation and set its facing. Tab switches between line, wedge and dispersed.', '按住 C，画面会画出光标所在位置能看到的范围，楼房和树林会挡住视线，同时标出射程和距离。拖动可以摆出队形和朝向，按 Tab 在横队、楔形和疏散队形之间切换。'), alt: t('A green area shows what a tank can see from a forest road', '绿色区域标出坦克在林间公路上能看到的范围') },
+      { img: 'v-v8', title: t('A conquest map that fights back', '会反击的战区沙盘'), body: t('Twelve linked nodes lead from your headquarters to the other side’s. Cut a node off from its supply line and it starts the battle weaker. The other side reinforces its front and attacks yours. Surviving crews with at least one star carry their rank into your next attack.', '十二个相连的节点从你的司令部通向对方司令部。切断补给线，被孤立的节点开战时就更弱；对方也会增兵、反攻。拿到一星以上并活下来的单位，会带着军衔参加你的下一场进攻。'), alt: t('The conquest map, with attack routes and a node under counterattack', '战区沙盘，标出进攻路线和正被反攻的节点') },
     ],
     slices: {
       title: t('Four sides', '四个阵营'),
@@ -183,8 +185,48 @@ export const games = [
         { img: 'side-eu', name: t('European Union', '欧盟'), text: t('57 units in five specializations', '五个专精，57 种单位') },
       ],
     },
-    video: { src: 'assault-day', cap: t('Recorded from version 7.0. The AI commands both sides.', '7.0 版实机录像，双方都由 AI 指挥。') },
-    compare: { a: 'v-m0', b: 'day', la: t('First prototype, December 23', '第一个原型，12 月 23 日'), lb: t('Version 7.0, December 25', '7.0 版，12 月 25 日'), title: t('From coloured blocks to a battlefield', '从色块到战场') },
+    video: { src: 'assault-town', cap: t('Recorded from version 10.0. The AI commands both sides.', '10.0 版实机录像，双方都由 AI 指挥。') },
+    compare: { a: 'v-m0', b: 'battle', la: t('First prototype, December 23', '第一个原型，12 月 23 日'), lb: t('Version 10.0, December 27', '10.0 版，12 月 27 日'), title: t('From coloured blocks to a battlefield', '从色块到战场') },
+  },
+  {
+    slug: 'shouyue', theme: 'shouyue', temper: 6, tone: 'dark',
+    name: t('Axe of Command', '汉末·授钺'),
+    genre: t('Three Kingdoms strategy', '三国策略与治国'),
+    line: t('Rule from Chengdu in the year 219. Decide who gets an army and how far to trust them, then live with what people remember.', '公元 219 年，你在成都主政。兵权交给谁，信他几分，由你来定；旁人会记得你说过的话。'),
+    now: t('Version 0.1: people and the court are playable', '0.1 版：人物与朝议已经能玩'),
+    home: { img: 'guan-yu', depth: true, concept: true },
+    hero: { img: 'ferry', depth: true, concept: true, alt: t('Concept painting: spearmen in green hold a river dock against a cavalry charge while grain is unloaded behind them', '概念图：绿衣长枪兵在渡口列阵，挡住冲来的骑兵，身后的粮船正在卸粮') },
+    intro: t('A single-player strategy game about handing over power. You are the ruler. The commanders, scholars and officials around you each have a family, a history and a view of what you promised last month.', '一款关于“把权力交出去”的单机策略游戏。你是君主。身边的将领、谋士和官吏，每个人都有家人、有过往，也都记着你上个月答应过什么。'),
+    facts: [
+      [t('Playable now', '现在能玩的'), t('People and the court, version 0.1', '人物与朝议，0.1 版')],
+      [t('Opening cast', '开局人物'), t('126 named people in three realms', '三方势力，126 位有名有姓的人')],
+      [t('Abilities', '才干'), t('Nine, on one scale for everyone', '九项，所有人共用同一把尺子')],
+      [t('Longest test run', '最长的一次推演'), t('1,000 years, 38 generations', '一千年，延续 38 代')],
+      [t('Made with', '开发环境'), t('Godot 4.8 and C#', 'Godot 4.8 与 C#')],
+      [t('State', '进度'), t('Early. Battles, conquest and moving grain between cities are not in the playable version yet. The interface is in Chinese for now.', '早期阶段。战斗、领土争夺和跨城运粮还没有放进试玩版，目前为中文界面。')],
+    ],
+    pillars: [
+      { img: 'court', title: t('Hear them out, then decide', '先听众人说，再下诏'), body: t('Every petition has a person behind it. Advisers speak from what they know and what they owe. Spend grain to check the facts, and a new fact can change their minds. Then choose one of seven edicts. The answer comes back three years later.', '每份奏请背后都有一个人。群臣说话，各凭所知，也各有人情。你可以花粮草去查证，查到的事会让人改口。然后从七道诏令里选一道，三年后才知道结果。'), alt: t('The court screen: a petition on the left, three advisers in the middle, seven edicts on the right', '朝议界面：左边是奏请，中间是三位臣子的意见，右边是七道诏令') },
+      { img: 'life', title: t('A life behind the numbers', '数值背后，是一个人的一生'), body: t('Each person has nine abilities, and also parents, teachers, favours owed and a record of what happened to them. Famous names and newcomers share one scale, so a stranger can grow up to outmatch a legend. In one test game a strategist named Hao Luan, born during play, was rated 98 for cunning at the age of 69.', '每个人除了九项才干，还有父母、师承、欠下的人情和一路走来的经历。名将和新人共用同一把尺子，无名之辈也可能长成盖过名将的人物。有一局里，游戏中途才出生的谋士郝鸾，到 69 岁时智谋练到了 98。'), alt: t('The page of a commander, with portrait, nine abilities and the events of his life', '一位统帅的人物页，有肖像、九项才干和生平') },
+      { img: 'orders', title: t('The axe is the right to act', '授钺，就是把号令交给他'), body: t('In old China a ruler handed a commander an axe to show he could act in the ruler’s name. That moment is the heart of this game: who receives it, how much they may do, and which line they must not cross. This order screen was our first prototype and is not part of version 0.1.', '古时君主把斧钺授给大将，意思是准他代行号令。这一刻就是整个游戏的核心：交给谁，许他做多少，哪条底线不能碰。这一屏是我们最早的军令样机，没有放进 0.1 版。'), alt: t('A painted map of a river siege with troop labels, a route and three possible orders', '绘制的围城地图，标着各军位置、行军路线和三道可选的军令') },
+      { img: 'annals', title: t('A thousand years in one chronicle', '一部写得下千年的编年'), body: t('Move ahead a year, a decade or a century. Rulers die and heirs take over. Teachers leave books, and later students read them. Our longest test ran a thousand years: 38 generations, 141 changes of ruler and 1,536 books.', '可以推演一年、十年或百年。君主会老去，继任者接手；先生留下著述，后人拿来研读。我们最长的一次测试推演了一千年：延续 38 代，君主更替 141 次，留下 1,536 部书。'), alt: t('A chronicle page listing events from the year 315 to 319', '编年页，列出公元 315 到 319 年的大事') },
+      { img: 'dock', title: t('The battle we are aiming for', '我们想做的战场'), body: t('A line of spears holds a ferry while grain comes ashore. Zoom in or out and the same clock keeps running. Leave the dock to chase the enemy and unloading stops. For now the soldiers are a painting and only the clock and the orders are real. Moving troops come later.', '长枪兵守住渡口，粮船在身后卸粮。镜头拉近拉远，走的是同一只钟；离开渡口去追敌，卸粮就停下来。眼下士兵还是一张画，真正在运行的只有时间和军令，会动的军队以后再做。'), alt: t('The ferry battle with a progress bar for unloading and buttons for two orders', '渡口之战，上方是卸粮进度，下方是可下的军令') },
+    ],
+    people: {
+      title: t('One petition, four people', '一份奏请，四个人'),
+      body: t('Shen Jun has held the river town of Jiangling for twelve years, and his seven officers are all old comrades. Now he asks to bring his family to his post. Does he miss his mother, or is he getting ready to break away? All four people are invented for the game.', '沈峻驻守江陵十二年，七名主将都是旧部。如今他请求把家人接到驻地。是挂念母亲，还是准备自立？这四位都是为游戏虚构的人物。'),
+      items: [['p-commander', t('Shen Jun, the commander who asks', '沈峻，上书的统帅')], ['p-mother', t('Xu Su, his mother, aged 70', '许素，他七十岁的母亲')], ['p-magistrate', t('Lu Yun, his wife, who keeps the capital’s granary', '陆芸，他的妻子，掌管京城粮仓')], ['p-elder', t('Shen Heng, a scholar who owes him a favour', '沈衡，受过他恩情的名士')]],
+    },
+    slices: {
+      title: t('One request, three answers', '一次请兵，三种答复'),
+      note: t('The siege of Fancheng. Guan Yu wants three thousand men from Jiangling to stop a relief army. You had promised to leave seven thousand there. From the order prototype.', '樊城之围。关羽要从江陵调三千人去截援军，而你答应过那里至少留七千守军。画面来自军令样机。'),
+      items: [
+        { img: 'plan-3000', name: t('Send three thousand', '许调三千'), text: t('The relief army is held for a day. Jiangling is down to five thousand, and no grain comes ashore.', '援军被拦下一日，江陵只剩五千人，粮船也没能靠岸。') },
+        { img: 'plan-1000', name: t('Send one thousand', '限调一千'), text: t('The ferry holds and four days of grain are landed. The relief army enters the city.', '渡口守住了，卸下四日口粮，援军却进了城。') },
+        { img: 'plan-lift', name: t('Withdraw south', '撤围南归'), text: t('Everyone is across the river by the third day. The siege is over and the army is safe.', '第三日全军渡河。樊城不打了，主力保住了。') },
+      ],
+    },
+    legal: t('Working title. Letters, numbers and events in the game are invented for its story and are not a historical record.', '名称暂定。游戏里的书信、数字和事件都是为剧情虚构的，并非史实记录。'),
   },
 ]
 for (const g of games) g.versions = read(`./${g.slug}.versions.json`)
