@@ -186,7 +186,7 @@ ${hist}
 ${g.legal ? `<p class="legal">${s(g.legal)}</p>` : ''}
 <a class="next w-${next.theme}" href="${base}${next.slug}/" data-tone="${next.tone}"><span class="next-img">${img(next.home.video ? `${next.slug}/${next.hero.img}` : `${next.slug}/${next.home.img}`, '', { sizes: '100vw' })}</span><span class="next-text"><span>${s(P.next)}</span><b>${s(next.name)}</b></span></a>
 <dialog class="light" aria-label="${s(P.enlarge)}"><img alt=""><button type="button" aria-label="${s(P.close)}">${icon.close}</button></dialog>`
-  const title = lang === 'zh' ? `${s(g.name)}：${s(g.genre)} | ${site.name}` : `${s(g.name)}: ${s(g.genre).toLowerCase().replace('xianxia', 'xianxia')} | ${site.name}`
+  const title = lang === 'zh' ? `${s(g.name)}：${s(g.genre)} | ${site.name}` : `${s(g.name)}: ${s(g.genre).toLowerCase().replace('three kingdoms', 'Three Kingdoms')} | ${site.name}`
   return page(lang, `/${g.slug}/`, { title, desc: s(g.line), body, cls: `game w-${g.theme} is-${g.tone}`, tone: g.tone, og: g.slug, ld: { '@context': 'https://schema.org', '@type': 'VideoGame', name: s(g.name), description: s(g.line), genre: s(g.genre), url: `${site.url}${lang === 'zh' ? '/zh' : ''}/${g.slug}/`, image: `${site.url}/assets/img/og/${g.slug}.jpg`, author: { '@type': 'Organization', name: site.name, url: site.url + '/' } } })
 }
 
