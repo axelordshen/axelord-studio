@@ -32,7 +32,7 @@ class Depth {
       gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const a = gl.getAttribLocation(pr, 'a'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0)
       ;[img, d].forEach((p, i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, p); for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v) })
       gl.uniform1i(this.u('img'), 0); gl.uniform1i(this.u('dep'), 1); gl.uniform1f(this.u('mist'), this.hero ? 1 : 0)
-      gl.uniform4f(this.u('cut'), ...(this.hero ? (tall ? [.589, .736, .375, 0] : [.6779, .2243, .11, 0]) : [0, 0, 0, 0]))
+      gl.uniform4f(this.u('cut'), ...(this.hero ? (tall ? [.589, .736, .375, 0] : [.7056, .2243, .11, 0]) : [0, 0, 0, 0]))
       this.iw = img.naturalWidth; this.ih = img.naturalHeight; this.size(); this.t0 = performance.now(); this.ready = true; this.draw(performance.now()); (img.closest('picture') ?? img).after(c); new ResizeObserver(() => { this.size(); this.draw(performance.now()) }).observe(c)
     } catch (e) { this.c?.remove(); this.ready = false }
   }
@@ -48,12 +48,12 @@ if (!calm.matches) {
   const seen = new IntersectionObserver(es => es.forEach(e => { let d = e.target._depth; if (e.isIntersecting && !d) deep.push(d = e.target._depth = new Depth(e.target)); if (d) d.on = e.isIntersecting }), { rootMargin: '10%' })
   const begin = () => (window.requestIdleCallback ?? setTimeout)(() => $$('img[data-depth]').forEach(i => seen.observe(i))); document.readyState === 'complete' ? begin() : addEventListener('load', begin)
   addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; const x = e.clientX / innerWidth * 2 - 1, y = e.clientY / innerHeight * 2 - 1; for (const d of deep) { d.tx = x; d.ty = y } }, { passive: true })
-  // draw only while a picture is on screen; on a slow device drop the resolution once, then give up and keep the still picture
+  // draw only while a picture is on screen; on a slow device lower the resolution a little once, then stop and keep the sharp still picture
   let last = 0, odd = false, slow = 0, count = 0
   const tick = now => {
     const live = deep.filter(d => d.on && d.ready && !d.off), gap = now - last; last = now; odd = !odd
     if (live.length && !(touch && odd)) live.forEach(d => d.draw(now))
-    if (live.length && gap < 500 && !document.hidden) { slow += gap; if (++count === 24) { if (slow / 24 > 42) { if (quality > .5) { quality = .45; deep.forEach(d => { if (d.ready) { d.size(); d.draw(now) } }) } else { deep.forEach(d => { d.ready = false; d.c?.remove() }); return } } slow = count = 0 } }
+    if (live.length && gap < 500 && !document.hidden) { slow += gap; if (++count === 24) { if (slow / 24 > 42) { if (quality > .8) { quality = .75; deep.forEach(d => { if (d.ready) { d.size(); d.draw(now) } }) } else { deep.forEach(d => { d.ready = false; d.c?.remove() }); return } } slow = count = 0 } }
     requestAnimationFrame(tick)
   }
   requestAnimationFrame(tick)

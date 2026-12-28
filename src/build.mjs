@@ -191,7 +191,12 @@ ${g.legal ? `<p class="legal">${s(g.legal)}</p>` : ''}
 }
 
 /* ---------------- write ---------------- */
-const out = (p, s) => { fs.mkdirSync(path.dirname(file(p)), { recursive: true }); fs.writeFileSync(file(p), s) }
+// skip pages that did not change; on Windows a scanner can hold a file for a moment, so try again
+const out = (p, s) => {
+  if (has(p) && fs.readFileSync(file(p), 'utf8') === s) return
+  fs.mkdirSync(path.dirname(file(p)), { recursive: true })
+  for (let i = 0; ; i++) try { return fs.writeFileSync(file(p), s) } catch (e) { if (i === 9) throw e; Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 300) }
+}
 for (const lang of LANGS) { const d = lang === 'zh' ? 'zh/' : ''; out(`${d}index.html`, home(lang)); for (const g of games) out(`${d}${g.slug}/index.html`, game(g, lang)) }
 const nf = site.notFound; out('404.html', page('en', '/', { title: `${nf.h.en} | ${site.name}`, desc: nf.p.en, cls: 'lost', robots: '<meta name="robots" content="noindex">', body: `<section class="lost-in" data-tone="light">${mark('big')}<h1>${nf.h.en}</h1><p>${nf.p.en}</p><p lang="zh-Hans">${nf.p.zh}</p><p><a class="go" href="/">${nf.a.en}${icon.open}</a> <a class="go" href="/zh/" lang="zh-Hans">${nf.a.zh}${icon.open}</a></p></section>` }))
 const routes = ['/', ...games.map(g => `/${g.slug}/`)], last = games.flatMap(g => g.versions.map(v => v.date)).sort().at(-1)
