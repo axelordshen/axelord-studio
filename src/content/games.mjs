@@ -52,8 +52,8 @@ export const games = [
   },
   {
     slug: 'g2', theme: 'g2', temper: 2, tone: 'dark',
-    log: { h: t('Cabinet briefings', '内阁简报'), p: t('Every update to G2, filed by date. Select a picture to enlarge it.', 'G2 博弈历次更新，按日期归档。点按图片可以放大。') },
-    name: t('G2', 'G2 博弈'),
+    log: { h: t('Cabinet briefings', '内阁简报'), p: t('Every update to Sputnik Moment, filed by date. Select a picture to enlarge it.', '斯普特尼克时刻历次更新，按日期归档。点按图片可以放大。') },
+    name: t('Sputnik Moment', '斯普特尼克时刻'), broken: { zh: '斯普特尼克<wbr>时刻' },
     genre: t('Grand strategy simulation', '大战略模拟'),
     line: t('Take charge of a country on January 1, 2026, and live with what its factories, partners and voters will allow.', '从 2026 年 1 月 1 日起接管一个国家。能走多远，要看你的工厂、伙伴和国内民意。'),
     now: t('The economy, arms orders and diplomacy are playable', '经济、军购和外交已经能玩'),

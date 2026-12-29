@@ -97,6 +97,7 @@ html:lang(zh) .world-line { font-size: clamp(1.02rem, 1.2vw, 1.2rem); line-heigh
 .world-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(70deg, var(--bg) 6%, color-mix(in srgb, var(--bg) 82%, transparent) 30%, transparent 62%) }
 .world.w-daoxin .world-media::after { background: linear-gradient(250deg, transparent 40%, color-mix(in srgb, var(--bg) 88%, transparent) 64%, var(--bg) 84%) }
 .world.w-cast .world-media::after { background: linear-gradient(90deg, var(--bg) 39%, transparent 56%) }
+html:lang(zh) .w-g2 h1, html:lang(zh) #t-g2, html:lang(zh) .next.w-g2 b { word-break: keep-all }
 html:lang(en) .world.w-cast h2 { max-width: 5em; text-wrap: balance }
 .world.w-assault .world-media::after { background: linear-gradient(290deg, var(--bg) 4%, color-mix(in srgb, var(--bg) 84%, transparent) 30%, transparent 60%) }
 .world.w-assault .world-text { left: auto; right: var(--pad); width: min(38.5rem, calc(100% - 2 * var(--pad))) }

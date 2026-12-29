@@ -94,6 +94,9 @@ const day = (d, lang) => { const [y, m, n] = d.split('-').map(Number); return la
 const time = (d, lang) => `<time datetime="${d}">${day(d, lang)}</time>`
 const video = (src, lang, { cls = '', label } = {}) => `<video class="${cls}" muted loop playsinline preload="none" poster="${ver(`assets/video/${src}.webp`)}" data-src="${ver(`assets/video/${src}.mp4`)}" aria-hidden="${label ? 'false' : 'true'}"${label ? ` aria-label="${esc(label)}"` : ''} tabindex="-1" disablepictureinpicture></video>`
 
+// large titles may carry a marked line break
+const title = (g, lang) => g.broken?.[lang] || g.name[lang]
+
 /* ---------------- home ---------------- */
 function home(lang) {
   const s = o => o[lang], base = lang === 'zh' ? '/zh/' : '/'
@@ -102,7 +105,7 @@ function home(lang) {
     return `<article class="world w-${g.theme}" id="${g.slug}" data-tone="${g.tone}" data-i="${i + 1}" aria-labelledby="t-${g.slug}">
 <div class="world-media">${media}</div>
 <div class="world-text">
-<h2 id="t-${g.slug}">${s(g.name)}</h2>
+<h2 id="t-${g.slug}">${title(g, lang)}</h2>
 <p class="world-genre">${s(g.genre)}</p>
 <p class="world-line">${s(g.line)}</p>
 <p class="world-latest"><b>${s(site.latest)}</b> ${last.label ? `${s(last.label)}${lang === 'zh' ? '：' : ': '}` : ''}${s(last.title)}${lang === 'zh' ? '，' : ', '}${time(last.date, lang)}</p>
@@ -176,7 +179,7 @@ ${g.viewer.clips ? `<div class="picks clips" role="group" aria-label="${lang ===
   pillars.forEach((p, i) => { flow.push(p); if (i % 2 === 1 && mid.length) flow.push(mid.shift()) }); flow.push(...mid)
   const body = `<section class="g-hero" data-tone="${g.tone}">
 <div class="g-media" role="img" aria-label="${esc(s(g.hero.alt))}">${img(`${g.slug}/${g.hero.img}`, '', { eager: true, attrs: g.hero.depth ? depth(g.slug, g.hero.img) : '' })}</div>
-<div class="g-title"><h1>${s(g.name)}</h1><p>${s(g.line)}</p></div>
+<div class="g-title"><h1>${title(g, lang)}</h1><p>${s(g.line)}</p></div>
 ${g.hero.concept ? `<p class="world-note">${s(site.concept)}</p>` : ''}
 </section>
 <section class="g-intro" data-tone="${g.tone}"><p class="g-lead">${s(g.intro)}</p>
@@ -186,10 +189,10 @@ ${names || ''}
 ${compare || ''}
 ${hist}
 ${g.legal ? `<p class="legal">${s(g.legal)}</p>` : ''}
-<a class="next w-${next.theme}" href="${base}${next.slug}/" data-tone="${next.tone}"><span class="next-img">${img(next.home.video ? `${next.slug}/${next.hero.img}` : `${next.slug}/${next.home.img}`, '', { sizes: '100vw' })}</span><span class="next-text"><span>${s(P.next)}</span><b>${s(next.name)}</b></span></a>
+<a class="next w-${next.theme}" href="${base}${next.slug}/" data-tone="${next.tone}"><span class="next-img">${img(next.home.video ? `${next.slug}/${next.hero.img}` : `${next.slug}/${next.home.img}`, '', { sizes: '100vw' })}</span><span class="next-text"><span>${s(P.next)}</span><b>${title(next, lang)}</b></span></a>
 <dialog class="light" aria-label="${s(P.enlarge)}"><img alt=""><button type="button" aria-label="${s(P.close)}">${icon.close}</button></dialog>`
-  const title = lang === 'zh' ? `${s(g.name)}：${s(g.genre)} | ${site.name}` : `${s(g.name)}: ${s(g.genre).toLowerCase().replace('three kingdoms', 'Three Kingdoms')} | ${site.name}`
-  return page(lang, `/${g.slug}/`, { title, desc: s(g.line), body, cls: `game w-${g.theme} is-${g.tone}`, tone: g.tone, og: g.slug, ld: { '@context': 'https://schema.org', '@type': 'VideoGame', name: s(g.name), description: s(g.line), genre: s(g.genre), url: `${site.url}${lang === 'zh' ? '/zh' : ''}/${g.slug}/`, image: `${site.url}/assets/img/og/${g.slug}.jpg`, author: { '@type': 'Organization', name: site.name, url: site.url + '/' } } })
+  const pageTitle = lang === 'zh' ? `${s(g.name)}：${s(g.genre)} | ${site.name}` : `${s(g.name)}: ${s(g.genre).toLowerCase().replace('three kingdoms', 'Three Kingdoms')} | ${site.name}`
+  return page(lang, `/${g.slug}/`, { title: pageTitle, desc: s(g.line), body, cls: `game w-${g.theme} is-${g.tone}`, tone: g.tone, og: g.slug, ld: { '@context': 'https://schema.org', '@type': 'VideoGame', name: s(g.name), description: s(g.line), genre: s(g.genre), url: `${site.url}${lang === 'zh' ? '/zh' : ''}/${g.slug}/`, image: `${site.url}/assets/img/og/${g.slug}.jpg`, author: { '@type': 'Organization', name: site.name, url: site.url + '/' } } })
 }
 
 /* ---------------- write ---------------- */
