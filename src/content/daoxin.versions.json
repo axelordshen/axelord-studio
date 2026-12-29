@@ -5,29 +5,33 @@
   "label": null,
   "img": "ink",
   "title": {
-   "en": "The design foundation",
-   "zh": "定下设计基础"
+   "en": "Opening the mountain",
+   "zh": "开山"
   },
   "summary": {
-   "en": "The project began with a design discussion about combining an open world with a sect to run, and about how real-time fights connect to a world that moves in years.",
-   "zh": "项目从设计讨论开始：怎样把开放世界闯荡和宗门经营放在一起，按秒进行的战斗又怎样接上按年流逝的世界。"
+   "en": "The mountain gate is not yet built, but its foundations are laid. One path leads down into the world, the other back up to the sect.",
+   "zh": "山门未立，根基先定：一条路通往江湖，一条路回到宗门。"
   },
   "points": [
    {
-    "en": "Chose a 2.5D look: 3D characters and ground, with painted far backgrounds",
-    "zh": "确定 2.5D 画面：人物和地面用 3D，远景用手绘图"
+    "k": "p",
+    "en": "A 2.5D world of 3D characters and hand-painted distances",
+    "zh": "2.5D 画面，人物与地面为 3D，远景以手绘铺陈"
    },
    {
-    "en": "Set three speeds of time: real time in an area, days on the map, months or years in seclusion",
-    "zh": "时间分三档：区域内实时，大地图按天，闭关按月按年"
+    "k": "p",
+    "en": "Three speeds of time: moment by moment in an area, day by day on the map, months or years in seclusion",
+    "zh": "时间分三档：区域内即时，大地图按日，闭关按月按年"
    },
    {
-    "en": "Planned the sect as a place you walk through, defended on the same map",
-    "zh": "宗门是可以走进去的地方，敌人攻山也在同一张图上打"
+    "k": "p",
+    "en": "A sect you can walk through, and defend on the same ground",
+    "zh": "宗门可以亲自走进，敌人来犯就在原地迎战"
    },
    {
-    "en": "Decided that a character can die, with several ways to be saved first",
-    "zh": "人物会死，但死前有多种办法救回来"
+    "k": "p",
+    "en": "Death is real, but there are several ways to be pulled back first",
+    "zh": "人会身死道消，但在那之前有数种救命之法"
    }
   ]
  },
@@ -37,25 +41,23 @@
   "label": null,
   "img": "motion",
   "title": {
-   "en": "The hero moves",
-   "zh": "主角动起来了"
+   "en": "The hero takes form",
+   "zh": "主角塑形"
   },
   "summary": {
-   "en": "One concept drawing became a rigged 3D hero who can lunge, cast and run. This settled the choice of 3D characters.",
-   "zh": "一张设定图变成了能挥剑、施法、奔跑的 3D 主角，用 3D 人物的方案就此定下。"
+   "en": "A single painting gained bone and breath, and picked up a sword.",
+   "zh": "一张画像生出筋骨、有了气息，提剑而起。"
   },
   "points": [
    {
-    "en": "About four minutes of processing from drawing to motion",
-    "zh": "从设定图到会动，处理用时约四分钟"
+    "k": "n",
+    "en": "A fully 3D hero who can lunge, cast and run",
+    "zh": "3D 主角登场，能挥剑、施法和奔行"
    },
    {
-    "en": "40,000 triangles and 52 bones, fingers included",
-    "zh": "4 万三角面，52 根骨骼，手指也有"
-   },
-   {
-    "en": "Still open at this point: stiff robe, empty hands, soft face detail",
-    "zh": "当时还没解决的：衣摆僵硬、手里没有剑、脸部细节偏糊"
+    "k": "n",
+    "en": "Movement down to the fingertips",
+    "zh": "动作细致到每一根手指"
    }
   ]
  },
@@ -65,29 +67,28 @@
   "label": null,
   "img": "hero",
   "title": {
-   "en": "Moves and people become data",
-   "zh": "招式与人物变成数据"
+   "en": "Every move has its measure",
+   "zh": "招式有度，恩怨有录"
   },
   "summary": {
-   "en": "Before building the first fight, the studio fixed how moves, techniques, relationships and encounters are described.",
-   "zh": "动手做第一场战斗之前，先定好招式、功法、人物关系和奇遇分别怎么描述。"
+   "en": "The first manual is written. It tells how a blade falls, and how a grudge begins.",
+   "zh": "第一部典籍写成，记下剑如何落下，也记下恩怨从何而起。"
   },
   "points": [
    {
-    "en": "Every move is a timeline: wind-up, hit, recovery, damage and opening",
-    "zh": "每一招都是一条时间线：前摇、判定、收招、伤害、破绽"
+    "k": "n",
+    "en": "Every move has a wind-up, a strike and a recovery, and opponents obey the same measure",
+    "zh": "每一招都有起手、落招和收势，敌我同守一套法度"
    },
    {
-    "en": "Player and enemies use the same move table",
-    "zh": "玩家和敌人用同一张招式表"
+    "k": "p",
+    "en": "Favours, grudges, affection and fear, each remembered with its cause",
+    "zh": "恩、怨、情、惧，每一笔都记着来由"
    },
    {
-    "en": "Relationships record favours, grudges, affection and fear, each tied to an event",
-    "zh": "人物关系记录恩、怨、情、惧，每一笔都连着具体的事"
-   },
-   {
-    "en": "Encounters pick their cast from people who already live in the world",
-    "zh": "奇遇从世界里已有的人物中挑选角色"
+    "k": "p",
+    "en": "Chance encounters with people who already live in the world",
+    "zh": "奇遇中的人物，都是世间本就活着的人"
    }
   ]
  },
@@ -97,29 +98,33 @@
   "label": null,
   "img": "thunder",
   "title": {
-   "en": "Action prototype 1",
-   "zh": "动作原型第一版"
+   "en": "First duel on the taiji platform",
+   "zh": "太极石台，初次斗法"
   },
   "summary": {
-   "en": "The first playable build: a duel with the Black Wind bandit chief on a stone taiji platform.",
-   "zh": "第一个可以玩的版本：在太极石台上与黑风寨主单挑。"
+   "en": "The chief of Black Wind Fort is waiting on the stone platform. This is the first fight you can play.",
+   "zh": "黑风寨主已在石台上等候。这是第一场可以亲自上手的斗法。"
   },
   "points": [
    {
-    "en": "A three-strike sword art, parry, dodge, a flying sword you send and recall, and a lightning spell",
-    "zh": "三式剑诀、招架、身法、可放可收的飞剑，以及引雷诀"
+    "k": "n",
+    "en": "A three-strike sword art, parry and dodge",
+    "zh": "三式剑诀、招架与身法"
    },
    {
-    "en": "Opponents of the same realm, one minor realm higher, or one major realm higher",
-    "zh": "对手可选同境界、高一小境界、高一大境界"
+    "k": "n",
+    "en": "A flying sword you can send out and recall",
+    "zh": "飞剑可放可收"
    },
    {
-    "en": "In 60 computer-played bouts per setup, a competent player won about 95% at the same realm; an expert won about a quarter against a major realm higher",
-    "zh": "电脑自动对打每组 60 场：会打的同境界约赢 95%，高手越一个大境界约赢四分之一"
+    "k": "n",
+    "en": "A spell that calls down lightning",
+    "zh": "引雷诀，召天雷而下"
    },
    {
-    "en": "No sound and no near-death system yet",
-    "zh": "还没有声音和濒死缓冲"
+    "k": "n",
+    "en": "Opponents of your own realm, one minor realm higher or one major realm higher",
+    "zh": "对手可选同境界、高一小境界或高一大境界"
    }
   ]
  },
@@ -129,29 +134,33 @@
   "label": null,
   "img": "heavy",
   "title": {
-   "en": "Action prototype 2: smoother movement",
-   "zh": "动作原型第二版：动作更顺"
+   "en": "Footwork refined",
+   "zh": "身法精进"
   },
   "summary": {
-   "en": "Playtesting found the movement stiff, so every transition was measured frame by frame and rebuilt.",
-   "zh": "试玩发现动作偏僵硬，于是逐帧测量、重做了动作之间的衔接。"
+   "en": "Tempered again and again until one movement flows into the next.",
+   "zh": "反复打磨之后，招与招之间行云流水。"
   },
   "points": [
    {
-    "en": "The largest average body turn in a single frame fell from 106 to 35 degrees",
-    "zh": "单帧内全身平均转动最大从 106 度降到 35 度"
+    "k": "i",
+    "en": "Smoother transitions between moves",
+    "zh": "招式衔接更加流畅"
    },
    {
-    "en": "The dodge changed from a roll to a low dash",
-    "zh": "闪避从翻滚改为低身掠出"
+    "k": "i",
+    "en": "The dodge is now a low, swift dash",
+    "zh": "闪避改为贴地疾掠"
    },
    {
-    "en": "The robe swings, and characters lean as they speed up and stop",
-    "zh": "衣摆会甩动，起跑和急停时身体会倾斜"
+    "k": "i",
+    "en": "The robe swings, and the body leans into a run or a sudden stop",
+    "zh": "衣摆随身而动，起步与急停时身形会倾斜"
    },
    {
-    "en": "The enemy circles, backs off and flinches when hit",
-    "zh": "敌人会绕步、后退，挨打时上身会晃"
+    "k": "i",
+    "en": "Opponents circle, give ground and flinch when struck",
+    "zh": "对手会绕步、后撤，中招时身形晃动"
    }
   ]
  },
@@ -161,29 +170,33 @@
   "label": null,
   "img": "duel-b",
   "title": {
-   "en": "Action prototype 3: aim and turning",
-   "zh": "动作原型第三版：瞄准与转身"
+   "en": "The sword follows the mind",
+   "zh": "剑随心转"
   },
   "summary": {
-   "en": "A second playtest found that the hero often faced the wrong way. This build fixed aiming and shortened every turn.",
-   "zh": "第二次试玩发现主角经常转不过身。这一版修正了瞄准，也缩短了各种转身的时间。"
+   "en": "Where the eye goes, the blade goes.",
+   "zh": "目光所至，剑锋即至。"
   },
   "points": [
    {
-    "en": "Aiming error fell from as much as 51 degrees to zero in all eight tested directions",
-    "zh": "瞄准偏差最多曾达 51 度，现在测试的八个方向都是 0 度"
+    "k": "i",
+    "en": "Strikes land exactly where you aim, in every direction",
+    "zh": "各个方向出剑，都准确落在所指之处"
    },
    {
-    "en": "Turning after the third strike went from 0.68 to 0.28 seconds",
-    "zh": "第三式之后转身从 0.68 秒缩短到 0.28 秒"
+    "k": "i",
+    "en": "Faster turns after each strike",
+    "zh": "出剑后转身更快"
    },
    {
+    "k": "i",
     "en": "You can change direction until the blade swings",
-    "zh": "剑挥出去之前都能改方向"
+    "zh": "剑未挥出之前，随时可以改变方向"
    },
    {
-    "en": "Dodging without a direction now leaps back while facing the cursor",
-    "zh": "不按方向闪避时，会面朝鼠标向后跃开"
+    "k": "i",
+    "en": "Dodging without a direction leaps back while you keep facing the cursor",
+    "zh": "不按方向闪避时，会面朝光标所指之处向后跃开"
    }
   ]
  },
@@ -193,33 +206,38 @@
   "label": null,
   "img": "war",
   "title": {
-   "en": "Tactics prototype",
-   "zh": "战术原型"
+   "en": "The sword formation",
+   "zh": "剑阵初成"
   },
   "summary": {
-   "en": "To test sect wars, a second build moved to real-time tactics. One set of controls covers a duel, a squad battle and a sect war.",
-   "zh": "为了验证宗门战，第二个原型改用即时战术，单挑、带队、宗门战共用一套操作。"
+   "en": "One sword guards one life. Eight swords guard a sect.",
+   "zh": "一剑护一人，八剑护一宗。"
   },
   "points": [
    {
-    "en": "The sect war puts 95 characters on the field, 51 against 44",
-    "zh": "宗门战同场 95 人，51 对 44"
+    "k": "n",
+    "en": "A second way to play: real-time tactics for a duel, a squad or a sect war",
+    "zh": "新增即时战术玩法，单挑、带队、宗门战共用一套操作"
    },
    {
-    "en": "Eight or more sword disciples can lock into a formation that fights as one unit",
-    "zh": "八名以上剑堂弟子可以结成剑阵，作为一个整体作战"
+    "k": "n",
+    "en": "A sect war with 95 fighters on the field",
+    "zh": "95 人同场的宗门大战"
    },
    {
-    "en": "Red circles must be avoided; purple casts can be interrupted with the flying sword",
-    "zh": "红圈只能躲，紫圈可以用飞剑打断"
+    "k": "n",
+    "en": "Eight or more sword disciples can join into one formation",
+    "zh": "八名以上剑堂弟子可以结成剑阵"
    },
    {
-    "en": "You can pause to give orders",
-    "zh": "可以暂停下令"
+    "k": "n",
+    "en": "Red circles must be avoided; purple casts can be broken with the flying sword",
+    "zh": "红圈须避，紫圈可用飞剑打断"
    },
    {
-    "en": "Disciples are recoloured stand-ins until their own models are made",
-    "zh": "弟子暂用换色模型，专属模型还没做"
+    "k": "n",
+    "en": "Pause at any time to give orders",
+    "zh": "可以随时暂停下令"
    }
   ]
  },
@@ -229,29 +247,23 @@
   "label": null,
   "img": "formation",
   "title": {
-   "en": "Rethinking the sect war",
-   "zh": "重新思考宗门战"
+   "en": "In seclusion",
+   "zh": "闭关推演"
   },
   "summary": {
-   "en": "After playing both prototypes, the studio paused coding. Four concept paintings now explore how a large battle could look with the camera low and close behind the hero. No direction has been chosen yet.",
-   "zh": "两个原型都试玩过之后，工作室暂停写代码。四张概念图用来探索：镜头放低、贴在主角身后时，大战会是什么样子。目前还没有选定方向。"
+   "en": "The swords are sheathed for now. Behind closed doors, the great battle between sects is being worked out anew.",
+   "zh": "暂且收剑入鞘。闭关之中，正在重新推演宗门大战。"
   },
   "points": [
    {
-    "en": "Charge: cut through the crowd with disciples at your side",
-    "zh": "冲阵：与弟子并肩杀入人群"
+    "k": "p",
+    "en": "The camera moves down behind the head of the sect, into the crowd",
+    "zh": "镜头放低，跟在掌门身后，置身千军之中"
    },
    {
-    "en": "Champion duel: the armies make room for two leaders",
-    "zh": "阵中斗将：两军让出空地，双方高手对决"
-   },
-   {
-    "en": "Sword formation: your disciples' swords join into one strike",
-    "zh": "剑阵合击：众弟子的剑合成一击"
-   },
-   {
-    "en": "Sky duel: fight on a flying sword above the battlefield",
-    "zh": "天上斗法：踏着飞剑，在战场上空交手"
+    "k": "p",
+    "en": "Four scenes in contemplation: the charge, the champions, the joined strike and the duel in the sky",
+    "zh": "正在推演的四种场面：冲阵、斗将、合击、天上斗法"
    }
   ]
  }

@@ -7,7 +7,7 @@ The site at [www.axelordshen.com](https://www.axelordshen.com): English at `/`, 
 1. Edit the text in `src/content/`:
    - `site.mjs`: home page, contact, footer
    - `games.mjs`: the six game pages
-   - `<game>.versions.json`: version histories. Add new entries at the end. The home page build log updates itself.
+   - `<game>.versions.json`: update logs, written as official patch notes in each game's own voice. Add new entries at the end and move `"current": true` to the newest. Each point has a kind `k`: `n` new, `i` improved, `f` fixed, `p` in the making. The home page updates itself.
 2. Put new pictures in `assets/img/<game>/` as `name.webp`, plus an 800 px wide `name-s.webp`.
 3. Build with Node 18 or later. No packages are needed.
 

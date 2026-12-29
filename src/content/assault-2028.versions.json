@@ -8,25 +8,28 @@
   },
   "img": "v-m0",
   "title": {
-   "en": "First prototype",
-   "zh": "第一个原型"
+   "en": "Boots on the ground",
+   "zh": "首次落地"
   },
   "summary": {
-   "en": "Units could be selected and sent across a generated map, finding their own way over roads and bridges.",
-   "zh": "可以框选单位、下令移动，单位会在程序生成的地图上自己找路、过桥。"
+   "en": "First contact with the terrain. Units find their own way across it.",
+   "zh": "部队第一次踏上战场，自己找路前进。"
   },
   "points": [
    {
-    "en": "A generated 4 by 4 km map with fields, forest, towns, a river and height lines",
-    "zh": "程序生成的 4×4 公里地图，有农田、林地、城镇、河流和等高线"
+    "k": "n",
+    "en": "A 4 by 4 km battlefield with fields, forest, towns, a river and height lines",
+    "zh": "4 × 4 公里战场，有农田、林地、城镇、河流和等高线"
    },
    {
-    "en": "17 units per side, drawn from above with map symbols",
-    "zh": "双方各 17 个俯视单位，头顶带军标"
+    "k": "n",
+    "en": "17 units on each side, marked with military symbols",
+    "zh": "双方各 17 个单位，头顶带军标"
    },
    {
-    "en": "Roads speed units up, forest slows them, rivers can only be crossed at bridges",
-    "zh": "走公路更快，进林地更慢，过河只能走桥"
+    "k": "n",
+    "en": "Roads are faster, forest is slower, and rivers can only be crossed at bridges",
+    "zh": "走公路更快，进林地更慢，过河必须走桥"
    }
   ]
  },
@@ -34,38 +37,43 @@
   "id": "m1-m6",
   "date": "2026-12-23",
   "label": {
-   "en": "M1 to M6",
-   "zh": "M1 至 M6"
+   "en": "M1–M6",
+   "zh": "M1–M6"
   },
   "img": "v-m3",
   "title": {
-   "en": "A full match against the AI",
-   "zh": "能和 AI 打完一整局"
+   "en": "Open fire",
+   "zh": "全线开火"
   },
   "summary": {
-   "en": "In one evening the prototype gained combat, control points, an AI opponent, aircraft, four sides and a first deck screen.",
-   "zh": "一个晚上，原型陆续有了战斗、据点、AI 对手、空中单位、四个阵营和第一版卡组界面。"
+   "en": "Weapons free. The first complete battle can be fought from the opening move to the final score.",
+   "zh": "自由开火。第一场完整的战斗，从开局一直打到分出胜负。"
   },
   "points": [
    {
-    "en": "Fog of war, armor that differs front, side and rear, and suppression (M1)",
-    "zh": "战争迷雾、分前侧后的装甲、火力压制（M1）"
+    "k": "n",
+    "en": "Fog of war, armour that differs at front, side and rear, and suppression",
+    "zh": "战争迷雾、前侧后各异的装甲、火力压制"
    },
    {
-    "en": "Control points and reinforcement points decide the match (M2)",
-    "zh": "靠占领据点和增援点数决胜（M2）"
+    "k": "n",
+    "en": "Control points and reinforcement points decide the battle",
+    "zh": "占领据点，争夺增援点数"
    },
    {
-    "en": "An AI that scouts, attacks, defends and pulls damaged units back (M3)",
-    "zh": "AI 会侦察、进攻、防守，也会把受损单位撤下来（M3）"
+    "k": "n",
+    "en": "An AI commander who scouts, attacks, defends and pulls damaged units back",
+    "zh": "AI 指挥官会侦察、进攻、防守，也会撤回受损单位"
    },
    {
-    "en": "Helicopters, air strikes, interceptable drones and jamming (M4)",
-    "zh": "直升机、空袭、可被拦截的无人机和电子干扰（M4）"
+    "k": "n",
+    "en": "Helicopters, air strikes, drones and jamming",
+    "zh": "直升机、空袭、无人机和电子干扰"
    },
    {
-    "en": "Four sides, a 50-slot deck, supply trucks and four kinds of terrain (M5, M6)",
-    "zh": "四个阵营、50 槽位卡组、补给车和四种地形（M5、M6）"
+    "k": "n",
+    "en": "Four sides, a 50-slot deck and supply trucks",
+    "zh": "四个阵营、50 槽位卡组和补给车"
    }
   ]
  },
@@ -78,33 +86,43 @@
   },
   "img": "v-alpha",
   "title": {
-   "en": "Drawn art and the two-specialization deck",
-   "zh": "手绘画面与双专精卡组"
+   "en": "Pick two specializations",
+   "zh": "双专精成军"
   },
   "summary": {
-   "en": "Blocky placeholders gave way to drawn terrain and vehicles, and decks moved to the system the game still uses.",
-   "zh": "方块占位图换成了手绘地形和车辆，卡组也改成沿用至今的双专精系统。"
+   "en": "Build the force you want to lead: two specializations, one deck, and every unit called in on your order.",
+   "zh": "自己组建要带的部队：两个专精合成一套卡组，每个单位都由你呼叫进场。"
   },
   "points": [
    {
-    "en": "20 specializations and 257 units, with refits and aircraft loadouts",
-    "zh": "20 个专精、257 个单位，车辆可改装，战机可选挂载"
+    "k": "n",
+    "en": "20 specializations and 257 units",
+    "zh": "20 个专精，257 种单位"
    },
    {
-    "en": "Matches start on an empty map; you call in every unit yourself",
-    "zh": "开局场上没有部队，每个单位都由你呼叫进场"
+    "k": "n",
+    "en": "Refits for vehicles and loadouts for aircraft",
+    "zh": "车辆可改装，战机可选挂载"
    },
    {
-    "en": "A lost unit returns to your deck after a cooldown; a withdrawn one refunds up to 80% of its cost",
-    "zh": "单位损失后冷却一段时间恢复额度，主动撤回最多返还 80% 点数"
+    "k": "n",
+    "en": "Lost units return to your deck after a delay; units you withdraw refund part of their cost",
+    "zh": "损失的单位经过冷却后恢复额度，主动撤回可返还部分点数"
    },
    {
-    "en": "Infantry board vehicles by seat count and hold buildings",
-    "zh": "步兵按座位数上车，也能进驻房屋"
+    "k": "n",
+    "en": "Infantry board vehicles and hold buildings",
+    "zh": "步兵可以乘车，也可以进驻房屋"
    },
    {
-    "en": "Air-defense radar can be switched off to break the lock of an incoming anti-radar missile",
-    "zh": "防空雷达可以关机，让来袭的反辐射导弹失去目标"
+    "k": "n",
+    "en": "Radar can be switched off to break the lock of an incoming missile",
+    "zh": "雷达可以关机，让来袭导弹失去目标"
+   },
+   {
+    "k": "i",
+    "en": "Drawn terrain and vehicles",
+    "zh": "手绘地形和车辆"
    }
   ]
  },
@@ -117,33 +135,43 @@
   },
   "img": "v-beta",
   "title": {
-   "en": "27 maps and an AI with its own style",
-   "zh": "27 张地图和有风格的 AI"
+   "en": "Twenty-seven battlefields",
+   "zh": "二十七处战场"
   },
   "summary": {
-   "en": "The map list grew from 7 to 27, buildings became part of the fight, and the AI learned five ways to command.",
-   "zh": "地图从 7 张增加到 27 张，楼房成为战斗的一部分，AI 也学会了五种指挥风格。"
+   "en": "From container ports to an air base, new ground is open, and five kinds of enemy commander are waiting there.",
+   "zh": "从集装箱港口到空军基地，新战场全部开放，五种风格的敌方指挥官已经就位。"
   },
   "points": [
    {
-    "en": "20 new maps, among them a port, an air base, a rail yard and a lake that splits the field",
-    "zh": "新增 20 张地图，包括港口、空军基地、铁路编组站和被湖泊隔开的战场"
+    "k": "n",
+    "en": "20 new maps, for a total of 27",
+    "zh": "新增 20 张地图，总数达到 27 张"
    },
    {
+    "k": "n",
     "en": "Ten building types, each with its own strength, cover and concealment",
-    "zh": "十种建筑，耐久、掩体和隐蔽各不相同"
+    "zh": "十种建筑，耐久、掩护和隐蔽各不相同"
    },
    {
-    "en": "Five AI command styles; the AI now has the same income and the same fog as the player",
-    "zh": "五种 AI 指挥风格；AI 的收入和迷雾从此与玩家相同"
+    "k": "n",
+    "en": "Five AI command styles",
+    "zh": "五种 AI 指挥风格"
    },
    {
-    "en": "Each side has its own color on units, control points and the minimap",
-    "zh": "每个阵营有自己的颜色，用在单位、据点和小地图上"
-   },
-   {
+    "k": "n",
     "en": "Control groups, facing orders and an after-battle report",
     "zh": "编队快捷键、列队朝向和战后战报"
+   },
+   {
+    "k": "i",
+    "en": "The AI has the same income and the same fog as you",
+    "zh": "AI 的收入和迷雾与玩家相同"
+   },
+   {
+    "k": "i",
+    "en": "Each side has its own colour on units, control points and the minimap",
+    "zh": "每个阵营在单位、据点和小地图上有专属颜色"
    }
   ]
  },
@@ -153,37 +181,43 @@
   "label": null,
   "img": "v-night",
   "title": {
-   "en": "Veterans, night battles and 24 new rules",
-   "zh": "老兵、夜战和 24 项新机制"
+   "en": "Night falls, veterans rise",
+   "zh": "夜幕降临，老兵上阵"
   },
   "summary": {
-   "en": "Two updates before V2.0 gave single units more to do and more to lose.",
-   "zh": "V2.0 之前的两次更新，让每个单位能做的事更多，损失也更可惜。"
+   "en": "The survivors of yesterday lead the way tonight.",
+   "zh": "昨天活下来的老兵，今晚走在最前面。"
   },
   "points": [
    {
-    "en": "Units earn experience and rise through three star ranks",
-    "zh": "单位积累经验，最高升到三星"
+    "k": "n",
+    "en": "Night battles with headlights",
+    "zh": "夜战，车辆开灯行进"
    },
    {
-    "en": "Switch single weapons on or off to save ammunition",
-    "zh": "每件武器都能单独开关，省下弹药"
+    "k": "n",
+    "en": "Experience and three veteran ranks",
+    "zh": "经验系统，最高升至三星"
    },
    {
-    "en": "Anti-tank missiles fly for real and lose their target in smoke",
-    "zh": "反坦克导弹真实飞行，遇到烟幕会丢失目标"
+    "k": "n",
+    "en": "Weapons can be switched on or off one by one",
+    "zh": "每件武器可以单独开关"
    },
    {
-    "en": "Tanks can reverse with their front armor toward the threat",
+    "k": "n",
+    "en": "Anti-tank missiles lose their target in smoke",
+    "zh": "反坦克导弹遇到烟幕会丢失目标"
+   },
+   {
+    "k": "n",
+    "en": "Tanks can reverse with their front armour toward the threat",
     "zh": "坦克可以倒车后撤，正面装甲始终朝向威胁"
    },
    {
+    "k": "n",
     "en": "Bridges can be destroyed and repaired; amphibious vehicles swim across",
-    "zh": "大桥能炸断也能抢修，两栖车辆可以直接涉水"
-   },
-   {
-    "en": "Night battles with headlights, plus score and loss charts after the match",
-    "zh": "夜战有车灯照明，战后可看比分和战损图表"
+    "zh": "桥梁可以炸断和抢修，两栖车辆可以涉水"
    }
   ]
  },
@@ -196,37 +230,43 @@
   },
   "img": "v-v2",
   "title": {
-   "en": "Artillery with choices, support from the air",
-   "zh": "火炮有了选择，空中有了支援"
+   "en": "Guns and wings on call",
+   "zh": "火炮与空中支援到位"
   },
   "summary": {
-   "en": "28 changes, most of them about long-range fire and what happens before the first shot.",
-   "zh": "共 28 项改动，大多围绕远程火力和开战前的准备。"
+   "en": "Artillery and air support are standing by. Choose the shell, then choose the moment.",
+   "zh": "火炮和空中支援待命。选好弹种，再选时机。"
   },
   "points": [
    {
-    "en": "Artillery fires single, sustained or salvo, with explosive, smoke or illumination rounds",
-    "zh": "火炮可选点射、持续或齐射，弹种分高爆、烟幕和照明"
+    "k": "n",
+    "en": "Single, sustained and salvo fire, with explosive, smoke or illumination rounds",
+    "zh": "火炮可选点射、持续和齐射，弹种分高爆、烟幕和照明"
    },
    {
-    "en": "Batteries can move off by themselves after firing",
-    "zh": "火炮打完可以自动转移"
-   },
-   {
-    "en": "Cruise missiles that heavy air defense can intercept, and paratroop drops",
+    "k": "n",
+    "en": "Cruise missiles that heavy air defence can intercept, and paratroop drops",
     "zh": "可被重型防空拦截的巡航导弹，以及伞兵空投"
    },
    {
-    "en": "A 30-second setup phase before the battle starts",
-    "zh": "开战前有 30 秒部署时间"
+    "k": "n",
+    "en": "A 30-second setup phase before battle",
+    "zh": "开战前 30 秒部署时间"
    },
    {
-    "en": "A firing range for testing one unit against another, 1v1 or 3v3",
-    "zh": "新增靶场，可以 1v1 或 3v3 测试装备"
+    "k": "n",
+    "en": "A firing range for 1v1 and 3v3 tests",
+    "zh": "靶场，支持 1v1 和 3v3 测试"
    },
    {
+    "k": "n",
     "en": "Decks can be shared as a line of text",
-    "zh": "卡组能用一段文字分享"
+    "zh": "卡组可以用一段文字分享"
+   },
+   {
+    "k": "i",
+    "en": "Batteries can move off by themselves after firing",
+    "zh": "火炮开火后可以自动转移"
    }
   ]
  },
@@ -239,37 +279,43 @@
   },
   "img": "v-v3",
   "title": {
-   "en": "The support menu, 2v2, and a new name",
-   "zh": "支援栏、2v2 和新名字"
+   "en": "Support is one call away",
+   "zh": "支援随叫随到"
   },
   "summary": {
-   "en": "Reinforcement points could now buy more than units. Minutes later the game took its current name.",
-   "zh": "增援点数从此不只用来买部队。几分钟后，游戏正式改名为《突袭2028》。"
+   "en": "The operation is now called Assault 2028. Satellites, drones and naval guns answer to the same radio.",
+   "zh": "行动正式命名《突袭2028》。卫星、无人机和舰炮，一个呼叫就到。"
   },
   "points": [
    {
+    "k": "n",
     "en": "Satellite scan, early-warning aircraft, jamming, drones and an anti-drone laser vehicle",
     "zh": "卫星扫描、预警机、电磁压制、无人机和激光反无人机车"
    },
    {
-    "en": "Forward supply bases with trucks that restock themselves",
-    "zh": "前沿补给基地，补给车会自动往返装货"
+    "k": "n",
+    "en": "Forward supply bases",
+    "zh": "前沿补给基地"
    },
    {
-    "en": "2v2 with an AI ally who follows your attack and defend markers",
-    "zh": "2v2 对战，AI 友军会按你的进攻和防守标记行动"
+    "k": "n",
+    "en": "2v2 battles with an AI ally who follows your markers",
+    "zh": "2v2 对战，AI 友军会响应你的标记"
    },
    {
+    "k": "n",
     "en": "Naval gunfire and hovercraft landings on coastal maps",
-    "zh": "滨海地图可呼叫舰炮和气垫艇登陆"
+    "zh": "滨海地图可以呼叫舰炮和气垫艇登陆"
    },
    {
-    "en": "Draw plans on the map; read a heat map of losses afterwards",
-    "zh": "可以在地图上画作战计划，战后查看伤亡热力图"
+    "k": "n",
+    "en": "Draw plans on the map",
+    "zh": "可以在地图上画作战计划"
    },
    {
-    "en": "A sandbox where you place both sides and save the setup",
-    "zh": "想定沙盒，自由摆放双方部队并保存"
+    "k": "n",
+    "en": "A sandbox for setting up both sides",
+    "zh": "想定沙盒，自由摆放双方部队"
    }
   ]
  },
@@ -282,37 +328,48 @@
   },
   "img": "v-v4",
   "title": {
-   "en": "Ground that matters",
-   "zh": "地形更有分量"
+   "en": "Take the high ground",
+   "zh": "抢占高地"
   },
   "summary": {
-   "en": "20 changes to how terrain, squads and fire behave, plus new explosion effects.",
-   "zh": "20 项改动，涉及地形、步兵班和火势，还换上了新的爆炸效果。"
+   "en": "The ridge is worth fighting for, the forest can burn, and a silent engine may save your crew.",
+   "zh": "山脊值得一争，森林会起火，熄掉引擎也许能救全车人。"
   },
   "points": [
    {
-    "en": "Tanks on a ridge gain 25% armor against fire from below",
-    "zh": "坦克占住山脊，面对下方火力时装甲提高 25%"
+    "k": "n",
+    "en": "Tanks on a ridge gain 25% armour against fire from below",
+    "zh": "坦克占据山脊，面对下方火力时装甲提高 25%"
    },
    {
-    "en": "Switch the engine off to hide from thermal sights; restarting takes 2.5 seconds",
-    "zh": "熄火可以躲过热成像，重新启动要 2.5 秒"
+    "k": "n",
+    "en": "Switch the engine off to hide from thermal sights",
+    "zh": "熄火可以躲避热成像"
    },
    {
+    "k": "n",
     "en": "Squads lose soldiers one at a time and can be refilled at a supply truck",
-    "zh": "步兵班逐人减员，回到补给车旁可以补充"
+    "zh": "步兵班逐人减员，可在补给车旁补充"
    },
    {
-    "en": "Infantry can blow up bridges; heavy fire sets forests burning",
-    "zh": "步兵能炸断大桥，重炮会引燃森林"
+    "k": "n",
+    "en": "Infantry can blow up bridges, and heavy fire sets forests burning",
+    "zh": "步兵可以炸桥，重炮会引燃森林"
    },
    {
-    "en": "Compare any two units side by side in the deck editor",
-    "zh": "卡组编辑器里可以并排对比任意两件装备"
+    "k": "n",
+    "en": "Modes without control points",
+    "zh": "不占点的新玩法"
    },
    {
-    "en": "New modes without control points, and rebindable keys",
-    "zh": "新增不占点的玩法，快捷键可自定义"
+    "k": "n",
+    "en": "Side-by-side comparison in the deck editor, and keys you can change",
+    "zh": "卡组编辑器支持装备对比，快捷键可自定义"
+   },
+   {
+    "k": "i",
+    "en": "New explosion effects",
+    "zh": "全新爆炸效果"
    }
   ]
  },
@@ -325,37 +382,48 @@
   },
   "img": "v-v5",
   "title": {
-   "en": "Snow, sand and a map workshop",
-   "zh": "雪原、荒漠和地图工坊"
+   "en": "Snow, sand and your own maps",
+   "zh": "雪原、荒漠与自制地图"
   },
   "summary": {
-   "en": "V5.0 changed where you fight. V5.5, less than half an hour later, changed how you see it.",
-   "zh": "V5.0 改变了战场，不到半小时后的 V5.5 改变了你看战场的方式。"
+   "en": "New climates, new tactics. If none of the maps suit you, draw one.",
+   "zh": "换一种气候，就换一套打法。没有合意的战场，就自己画一张。"
   },
   "points": [
    {
-    "en": "Four terrains; ice on arctic rivers carries vehicles until heavy fire breaks it",
-    "zh": "四种地貌；极地河面结冰可通车，直到被重炮炸开"
+    "k": "n",
+    "en": "Four terrains, including arctic rivers whose ice breaks under heavy fire",
+    "zh": "四种地貌，极地河面的冰会被重炮炸开"
    },
    {
+    "k": "n",
+    "en": "A map workshop: paint a map, save it and play it",
+    "zh": "地图工坊，画好就能保存开打"
+   },
+   {
+    "k": "n",
+    "en": "An eight-way command wheel",
+    "zh": "八向指令轮盘"
+   },
+   {
+    "k": "n",
+    "en": "Upgrades to choose during battle",
+    "zh": "战斗中可选择升级"
+   },
+   {
+    "k": "n",
+    "en": "Timed side objectives",
+    "zh": "限时次要任务"
+   },
+   {
+    "k": "i",
     "en": "Roofs open to show the squad inside",
-    "zh": "屋顶打开，能看到里面的步兵班"
+    "zh": "屋顶可以打开，看见里面的步兵"
    },
    {
-    "en": "Paint a map in the workshop, save it and play it",
-    "zh": "在地图工坊里画图，保存后直接开打"
-   },
-   {
-    "en": "An eight-way command wheel and a choice of upgrades during the match",
-    "zh": "八向指令轮盘，以及战斗中的升级选择"
-   },
-   {
-    "en": "Timed side objectives that pay 350 points",
-    "zh": "限时次要任务，完成可得 350 点"
-   },
-   {
-    "en": "V5.5: exact sight areas around buildings, and unit symbols when you zoom out",
-    "zh": "V5.5：按建筑精确计算视野，拉远镜头时单位变成军标"
+    "k": "i",
+    "en": "Sight is worked out exactly around buildings, and units become symbols when you zoom out",
+    "zh": "按建筑精确计算视野，拉远镜头时单位变为军标"
    }
   ]
  },
@@ -368,37 +436,48 @@
   },
   "img": "v-v6",
   "title": {
-   "en": "Redrawn, then given a campaign",
-   "zh": "重绘画面，加入战区沙盘"
+   "en": "The conquest map opens",
+   "zh": "战区沙盘开放"
   },
   "summary": {
-   "en": "Units, buildings and menus were redrawn overnight. By the afternoon battles were linked on a conquest map.",
-   "zh": "一夜之间重画了单位、建筑和菜单；到了下午，一场场战斗被战区沙盘连了起来。"
+   "en": "One victory leads to the next. Twelve nodes lie between your headquarters and theirs.",
+   "zh": "一场胜利通向下一场。你与对方司令部之间，隔着十二个节点。"
   },
   "points": [
    {
+    "k": "n",
     "en": "A conquest map of 12 linked nodes",
-    "zh": "由 12 个相连节点组成的战区沙盘"
+    "zh": "由 12 个节点相连的战区沙盘"
    },
    {
-    "en": "Veterans who survive join the next attack at no cost",
-    "zh": "活下来的老兵免费参加下一场进攻"
+    "k": "n",
+    "en": "Surviving veterans join the next attack",
+    "zh": "幸存的老兵会参加下一场进攻"
    },
    {
-    "en": "Replay a finished battle from 0.25x to 4x speed",
-    "zh": "战后可用 0.25 到 4 倍速回放整场战斗"
+    "k": "n",
+    "en": "Battle replays at 0.25x to 4x speed",
+    "zh": "战斗回放，支持 0.25 到 4 倍速"
    },
    {
-    "en": "Let an assistant handle supply, radar shutdown or counter-battery fire",
-    "zh": "补给、关雷达、反炮兵可以交给副官代管"
+    "k": "n",
+    "en": "An assistant for supply, radar and counter-battery fire",
+    "zh": "副官可代管补给、雷达和反炮兵"
    },
    {
+    "k": "n",
     "en": "Three upgrade branches with three levels each",
     "zh": "三条升级分支，每条三级"
    },
    {
-    "en": "Call in a ready-made platoon with one click",
-    "zh": "一键呼叫编好的战斗排"
+    "k": "n",
+    "en": "Ready-made platoons in one click",
+    "zh": "一键呼叫战斗排"
+   },
+   {
+    "k": "i",
+    "en": "Units, buildings and menus redrawn",
+    "zh": "重绘单位、建筑和菜单"
    }
   ]
  },
@@ -411,29 +490,33 @@
   },
   "img": "v-v65",
   "title": {
-   "en": "A new front end",
-   "zh": "全新界面"
+   "en": "A new briefing room",
+   "zh": "全新战前简报"
   },
   "summary": {
-   "en": "Every screen outside the battle was rebuilt in one style, and the game got its shield icon.",
-   "zh": "战斗之外的所有界面统一重做，游戏也有了自己的盾徽图标。"
+   "en": "Before the first shot, everything you need is on one screen.",
+   "zh": "打响第一枪之前，需要的信息都在一屏之内。"
   },
   "points": [
    {
-    "en": "A briefing screen that shows both sides, both decks and a live map preview",
+    "k": "n",
+    "en": "A briefing screen with both sides, both decks and a live map preview",
     "zh": "遭遇战简报页，集中显示双方、卡组和实时地图预览"
    },
    {
+    "k": "n",
     "en": "New key art and a banner for each side",
-    "zh": "新的主视觉，每个阵营各有一张横幅"
+    "zh": "新的主视觉和四个阵营横幅"
    },
    {
-    "en": "One set of colors and line icons across menus, deck editor and conquest map",
-    "zh": "菜单、卡组编辑器和战区沙盘统一配色与线条图标"
+    "k": "n",
+    "en": "A shield emblem for the game",
+    "zh": "游戏盾徽"
    },
    {
-    "en": "A shield icon in place of the engine default",
-    "zh": "盾徽取代了引擎默认图标"
+    "k": "i",
+    "en": "One style across menus, deck editor and conquest map",
+    "zh": "统一菜单、卡组编辑器和战区沙盘的视觉风格"
    }
   ]
  },
@@ -446,37 +529,43 @@
   },
   "img": "v-v7",
   "title": {
-   "en": "The battlefield catches up",
-   "zh": "战场跟上新界面"
+   "en": "Read the battlefield",
+   "zh": "看清战场"
   },
   "summary": {
-   "en": "The new look moved into the battle itself, with redrawn ground and tools for reading it.",
-   "zh": "新风格进入战斗画面，地表重新绘制，还多了几样看清战场的工具。"
+   "en": "Know what your crew can see before you send them.",
+   "zh": "派人出去之前，先弄清他们能看到什么。"
   },
   "points": [
    {
-    "en": "A new battle interface that matches the menus",
-    "zh": "战斗界面与菜单风格统一"
-   },
-   {
-    "en": "Redrawn grass, wheat and water; tanks leave tracks and shells leave craters",
-    "zh": "重绘草地、麦田和水面；坦克留下履带印，炮弹留下弹坑"
-   },
-   {
+    "k": "n",
     "en": "Hold C to see sight lines, gun range and distance from any spot",
     "zh": "按住 C，查看任意位置的视线、射程和距离"
    },
    {
+    "k": "n",
     "en": "Drag out a line, wedge or dispersed formation",
     "zh": "拖动鼠标摆出横队、楔形或疏散队形"
    },
    {
-    "en": "A conquest map with terrain, attack routes and front lines",
-    "zh": "战区沙盘加入地形底图、进攻路线和前线"
+    "k": "n",
+    "en": "An armory that compares two units bar by bar",
+    "zh": "军火库，用条形图对比两件装备"
    },
    {
-    "en": "An armory that compares two units bar by bar",
-    "zh": "军火库用条形图逐项对比两件装备"
+    "k": "i",
+    "en": "A battle interface that matches the menus",
+    "zh": "战斗界面与菜单风格统一"
+   },
+   {
+    "k": "i",
+    "en": "Redrawn grass, wheat and water; tracks and craters stay on the ground",
+    "zh": "重绘草地、麦田和水面，地面会留下履带印和弹坑"
+   },
+   {
+    "k": "i",
+    "en": "Terrain, attack routes and front lines on the conquest map",
+    "zh": "战区沙盘显示地形、进攻路线和前线"
    }
   ]
  },
@@ -489,33 +578,48 @@
   },
   "img": "v-v8",
   "title": {
-   "en": "The sea, the lights and the supply lines",
-   "zh": "海面、灯火和补给线"
+   "en": "Fleet on station",
+   "zh": "舰队就位"
   },
   "summary": {
-   "en": "Warships join coastal battles, key buildings change the fight when they fall, and the conquest map starts to hit back.",
-   "zh": "军舰加入近海战斗，重要设施被毁会改变战局，战区沙盘上的对手开始反击。"
+   "en": "Destroyers are off the coast, and the lights of the city can go out. The other side is no longer waiting for you.",
+   "zh": "驱逐舰已抵达近海，整座城市也可能断电。对手不会再坐等你进攻。"
   },
   "points": [
    {
-    "en": "A destroyer or frigate for each of the four sides, with naval guns, air defence and close-in guns against missiles",
-    "zh": "四个阵营各有一型驱逐舰或护卫舰，带舰炮、防空和拦截导弹的近防炮"
+    "k": "n",
+    "en": "A destroyer or frigate for each side, with naval guns and air defence",
+    "zh": "四个阵营各有一型驱逐舰或护卫舰，配备舰炮和防空"
    },
    {
-    "en": "Power stations, oil depots and radar towers that change sight and movement when destroyed",
-    "zh": "变电站、储油罐区和雷达塔，被毁后会改变视野和道路"
+    "k": "n",
+    "en": "Power stations, oil depots and radar towers that change the battle when destroyed",
+    "zh": "变电站、储油罐区和雷达塔，被毁后会改变战局"
    },
    {
-    "en": "Conquest nodes cut off from supply start weaker, and the other side reinforces and counterattacks",
-    "zh": "沙盘上被切断补给的节点开局更弱，对方会增兵，也会反攻"
+    "k": "n",
+    "en": "Conquest nodes cut off from supply start weaker, and the other side counterattacks",
+    "zh": "沙盘节点被切断补给后开局更弱，对方也会反攻"
    },
    {
-    "en": "Turrets turn separately on tanks, fighting vehicles and howitzers of all four sides",
-    "zh": "四国的坦克、步战车和自行火炮，炮塔都能单独转动"
+    "k": "n",
+    "en": "Dense fog",
+    "zh": "浓雾天气"
    },
    {
-    "en": "Dense fog, one-button defence and smoke retreat, and an AI that adapts to the units it has seen",
-    "zh": "新增浓雾天气、一键布防和烟幕撤退；AI 会根据见过的部队调整兵种"
+    "k": "n",
+    "en": "One-button defence and smoke retreat",
+    "zh": "一键布防和烟幕撤退"
+   },
+   {
+    "k": "i",
+    "en": "Turrets turn separately on tanks, fighting vehicles and howitzers",
+    "zh": "坦克、步战车和自行火炮的炮塔可独立转动"
+   },
+   {
+    "k": "i",
+    "en": "The AI adapts to the units it has seen",
+    "zh": "AI 会根据见过的部队调整兵种"
    }
   ]
  },
@@ -528,33 +632,48 @@
   },
   "img": "v-v9",
   "title": {
-   "en": "The AI gets the full arsenal",
-   "zh": "AI 也用上了全部装备"
+   "en": "The enemy brings everything",
+   "zh": "对手全力出击"
   },
   "summary": {
-   "en": "The computer now calls in the same bombers, jammers and warships as you, on the same budget and with the same view.",
-   "zh": "电脑现在会呼叫和你一样的轰炸机、电子战机和军舰，点数和视野也与你相同。"
+   "en": "Expect bombers, jammers and warships. The enemy commander now has every tool that you have.",
+   "zh": "准备迎接轰炸机、电子战机和军舰。你有的手段，敌方指挥官也都有了。"
   },
   "points": [
    {
-    "en": "Army pieces to move on the conquest map, and a bonus for attacking one node from two sides",
-    "zh": "战区沙盘上有了可以调动的集团军，从两个方向夹攻同一节点有加成"
+    "k": "n",
+    "en": "The AI uses the full arsenal, on the same budget and with the same view as you",
+    "zh": "AI 可以使用全部装备，点数和视野与玩家相同"
    },
    {
+    "k": "n",
+    "en": "Armies to move on the conquest map, with a bonus for attacking from two sides",
+    "zh": "战区沙盘可调动集团军，两面夹攻有加成"
+   },
+   {
+    "k": "n",
+    "en": "Five camouflage schemes",
+    "zh": "五套迷彩涂装"
+   },
+   {
+    "k": "n",
+    "en": "A standalone Windows version",
+    "zh": "可独立运行的 Windows 版本"
+   },
+   {
+    "k": "i",
     "en": "Destroyed tanks can throw their turrets into the air",
-    "zh": "坦克殉爆时，炮塔会被炸飞"
+    "zh": "坦克殉爆时炮塔会被掀飞"
    },
    {
-    "en": "Distant explosions are heard late and low, and jets change pitch as they pass",
-    "zh": "远处的爆炸声来得更晚、更低沉，战机掠过时音调会变"
+    "k": "i",
+    "en": "Distant explosions arrive late and low, and passing jets change pitch",
+    "zh": "远处的爆炸声更晚、更低沉，战机掠过时音调会变化"
    },
    {
-    "en": "Five camouflage schemes, and a frame-rate limit you can choose or switch off",
-    "zh": "五套迷彩涂装；帧率上限可以自选，也可以不设"
-   },
-   {
-    "en": "The first standalone Windows version",
-    "zh": "第一个可以独立运行的 Windows 版本"
+    "k": "i",
+    "en": "An adjustable frame-rate limit",
+    "zh": "帧率上限可以调整"
    }
   ]
  },
@@ -567,29 +686,33 @@
   },
   "img": "v-v10",
   "title": {
-   "en": "New ground and a quieter screen",
-   "zh": "新的大地，更清爽的画面"
+   "en": "New ground, clearer view",
+   "zh": "大地翻新，视野开阔"
   },
   "summary": {
-   "en": "Three rounds of visual work rebuilt the ground, the towns and the battle interface.",
-   "zh": "连续三轮美术改造，重做了地表、城镇和战斗界面。"
+   "en": "More battlefield, less dashboard.",
+   "zh": "界面让位，战场登场。"
   },
   "points": [
    {
-    "en": "The bar across the top shrinks from about 280 pixels to 42, and the support buttons move into a drawer that stays closed until you need it",
-    "zh": "顶部界面从约 280 像素收窄到 42 像素，各种支援收进一个平时合上的抽屉"
+    "k": "i",
+    "en": "The bar across the top is far slimmer, and support buttons move into a drawer",
+    "zh": "顶部界面大幅收窄，支援按钮收进抽屉"
    },
    {
-    "en": "Ground textures made from aerial photographs, with lighting, shorelines and moving water",
-    "zh": "地表改用航拍照片制作的贴图，有光照、岸线和流动的水面"
+    "k": "i",
+    "en": "Ground textures based on aerial photographs, with shorelines and moving water",
+    "zh": "地表采用航拍质感的贴图，加入岸线和流动水面"
    },
    {
-    "en": "Sixteen new top-down drawings of buildings, trees and ruins, set out in city blocks",
-    "zh": "新画了 16 种俯视的建筑、树木和废墟，按街区排布"
+    "k": "i",
+    "en": "Sixteen new drawings of buildings, trees and ruins, set out in city blocks",
+    "zh": "新绘 16 种建筑、树木和废墟，按街区排布"
    },
    {
+    "k": "i",
     "en": "A rebuilt harbour with container yards, and denser forests",
-    "zh": "重做港口和集装箱堆场，树林也更有层次"
+    "zh": "重建港口和集装箱堆场，树林更加茂密"
    }
   ]
  },
@@ -602,29 +725,38 @@
   },
   "img": "v-v11",
   "title": {
-   "en": "Streets that look lived in",
-   "zh": "更像样的街道"
+   "en": "Streets rebuilt",
+   "zh": "街区整修"
   },
   "summary": {
-   "en": "Five rounds of screenshots, critique and changes, plus two bugs that earlier versions had only half fixed.",
-   "zh": "连续五轮截图、点评和修改，还补好了两处之前没有修彻底的毛病。"
+   "en": "The engineers went through town, street by street.",
+   "zh": "工兵逐街整修，城镇焕然一新。"
   },
   "points": [
    {
-    "en": "Trees no longer grow through roofs, neighbouring buildings differ, and shadows follow each building’s outline",
-    "zh": "树不再长到屋顶上，相邻的楼不再重样，影子也贴合楼的轮廓"
+    "k": "i",
+    "en": "Neighbouring buildings differ, and shadows follow each building’s outline",
+    "zh": "相邻建筑不再重复，阴影贴合楼房轮廓"
    },
    {
-    "en": "Town streets get kerbs, and crossings appear only at junctions",
-    "zh": "城镇有了路缘，斑马线只出现在路口"
+    "k": "i",
+    "en": "Kerbs along town streets, and crossings at junctions",
+    "zh": "城镇道路加入路缘，路口设斑马线"
    },
    {
-    "en": "Destroyers keep a safe distance from the shore and no longer run onto docks",
-    "zh": "驱逐舰与岸边保持安全距离，不会再压上码头"
+    "k": "i",
+    "en": "The battle report poster shows the result, a map of the fighting, a score curve and the three best units",
+    "zh": "战报海报列出胜负、交火热力图、积分曲线和三大功勋单位"
    },
    {
-    "en": "The battle report poster now has words: the result, a map of the fighting, a score curve and the three best units",
-    "zh": "战报海报终于有了文字：胜负、交火热力图、积分曲线和前三名功勋单位"
+    "k": "f",
+    "en": "Trees could grow through roofs",
+    "zh": "修复树木长在屋顶上的问题"
+   },
+   {
+    "k": "f",
+    "en": "Destroyers could run onto docks and beaches",
+    "zh": "修复驱逐舰会压上码头和岸滩的问题"
    }
   ]
  },
@@ -641,33 +773,44 @@
    "zh": "战场扩大十倍"
   },
   "summary": {
-   "en": "Every map now covers about ten times its old area, so armies have room to go around instead of meeting at once.",
-   "zh": "每张地图的面积扩大到原来的约十倍，部队有了迂回的空间，不会一开局就撞在一起。"
+   "en": "The front has widened. There is room to go around, and room to be surprised.",
+   "zh": "战线拉开了。有了迂回的空间，也多了遭遇的可能。"
   },
   "points": [
    {
-    "en": "Objectives are marked on the battlefield itself, not only on the small map",
-    "zh": "据点直接标在战场上，不用再去小地图里找"
+    "k": "n",
+    "en": "Every map covers about ten times its previous area",
+    "zh": "每张地图的面积扩大到原来的约十倍"
    },
    {
-    "en": "Infantry can enter every building, and a doorway icon shows where they will go",
-    "zh": "所有楼房步兵都能进驻，鼠标移上去会显示进入图标"
+    "k": "n",
+    "en": "Objectives are marked on the battlefield itself",
+    "zh": "据点直接标注在战场上"
    },
    {
-    "en": "More units to call in each battle. Losses become available again after a delay",
-    "zh": "每局可用的单位更多，阵亡后过一段时间恢复名额"
+    "k": "n",
+    "en": "Click a card several times to send several units; right-click to send fewer",
+    "zh": "连点兵牌可一次派出多个单位，右键减少"
    },
    {
-    "en": "Click a unit card several times to send several at once, and right-click to send fewer",
-    "zh": "连点兵牌一次派出多个，右键减少"
+    "k": "n",
+    "en": "Weapon ranges shown in a different colour for each weapon",
+    "zh": "不同武器以不同颜色显示射程"
    },
    {
-    "en": "Each weapon draws its own range in its own colour",
-    "zh": "每种武器用不同颜色标出射程"
+    "k": "n",
+    "en": "Target scores from 1,000 to 5,000, and a switch for strategic support",
+    "zh": "胜利分数可选 1000 到 5000，战略支援可以关闭"
    },
    {
-    "en": "Play to a score of 1,000 to 5,000, and switch strategic support off if you prefer",
-    "zh": "胜利分数可选 1000 到 5000 五档，战略支援也可以关掉"
+    "k": "i",
+    "en": "Infantry can enter every building, with an icon to show the way in",
+    "zh": "步兵可以进驻所有楼房，并显示进入图标"
+   },
+   {
+    "k": "i",
+    "en": "More units to call in each battle; losses return after a delay",
+    "zh": "每局可用单位增加，阵亡单位冷却后恢复名额"
    }
   ]
  },
@@ -680,41 +823,118 @@
   },
   "img": "staging",
   "title": {
-   "en": "Seventy new units, and time to plan",
-   "zh": "新增七十种单位，开局先排兵"
+   "en": "Seventy new units",
+   "zh": "七十种新装备列装"
   },
   "summary": {
-   "en": "Seventy new units bring the total to 327, and the opening seconds become a time to plan. This is the current version.",
-   "zh": "新增 70 种单位，总数达到 327；开局的几十秒，用来排兵布阵。这是目前的版本。"
+   "en": "New equipment has reached the front, and the first thirty seconds are now yours to plan.",
+   "zh": "新装备运抵前线，开战前的三十秒交给你排兵布阵。"
   },
   "points": [
    {
-    "en": "Place units as blue outlines during the 30-second preparation. They set off from your side when the battle starts",
-    "zh": "30 秒准备时间里，先用蓝色虚影摆好位置，开战后部队再从己方出发"
+    "k": "n",
+    "en": "70 new units, for a total of 327",
+    "zh": "新增 70 种单位，总数达到 327 种"
    },
    {
-    "en": "Pick a vehicle from your own deck for each infantry squad to ride in",
-    "zh": "给每队步兵从自己的卡组里挑一辆车搭乘"
+    "k": "n",
+    "en": "Place units as blue outlines before battle; they set off from your side when it begins",
+    "zh": "开战前以蓝色虚影预先布阵，开战后部队从己方出发"
    },
    {
-    "en": "Advance together: tanks lead, infantry follow, scouts cover the sides, and artillery stays behind",
-    "zh": "“协同推进”：坦克在前，步兵跟上，侦察护住两翼，炮兵殿后"
+    "k": "n",
+    "en": "Choose a vehicle from your deck for each infantry squad",
+    "zh": "为每队步兵从卡组中挑选搭乘的车辆"
    },
    {
-    "en": "Click an enemy unit you can see to read its details",
-    "zh": "点一下看得见的敌方单位，就能查看它的资料"
+    "k": "n",
+    "en": "Advance together: tanks lead, infantry follow, scouts cover the sides, artillery stays behind",
+    "zh": "协同推进：坦克在前，步兵跟进，侦察护住两翼，火炮殿后"
    },
    {
-    "en": "Vehicles that carry drones can now launch them, and open country has more buildings to fight over",
-    "zh": "车上带无人机的单位现在真的能放飞，空旷地带也多了可以争夺的建筑"
+    "k": "n",
+    "en": "Click a visible enemy unit to read its details",
+    "zh": "点击可见的敌方单位，查看详细资料"
    },
    {
-    "en": "Supply trucks now go looking for units that need repairs or ammunition. You can switch this off",
-    "zh": "补给卡车会自己去找需要维修或补弹的单位，也可以关掉"
+    "k": "n",
+    "en": "Vehicles that carry drones can launch them",
+    "zh": "搭载无人机的车辆可以放飞无人机"
    },
    {
-    "en": "Opens with the studio’s key art",
-    "zh": "开场换成工作室的主视觉"
+    "k": "n",
+    "en": "Supply trucks look for units that need repairs or ammunition; can be switched off",
+    "zh": "补给卡车会自动寻找需要维修或补弹的单位，可以关闭"
+   },
+   {
+    "k": "i",
+    "en": "More buildings in open country",
+    "zh": "空旷地带增加建筑"
+   },
+   {
+    "k": "i",
+    "en": "A new opening sequence",
+    "zh": "全新开场画面"
+   },
+   {
+    "k": "f",
+    "en": "The minimap could run off the screen in full-screen mode",
+    "zh": "修复全屏时小地图超出屏幕的问题"
+   }
+  ]
+ },
+ {
+  "id": "v13-0-ranges",
+  "date": "2026-12-29",
+  "label": {
+   "en": "V13.0 update",
+   "zh": "V13.0 更新"
+  },
+  "img": "ranges",
+  "title": {
+   "en": "Ranges recalibrated",
+   "zh": "射程重新校准"
+  },
+  "summary": {
+   "en": "Every gun has been back to the range. Each weapon now fights at a distance drawn from its real counterpart.",
+   "zh": "所有武器重新上靶场校准，交战距离以真实装备为准。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "Real distances in metres and kilometres on range rings, enemy details, the deck editor and the firing range",
+    "zh": "射程圈、敌方资料、卡组编辑器和靶场统一显示真实距离"
+   },
+   {
+    "k": "n",
+    "en": "Warning colours on aircraft cards when ammunition runs low",
+    "zh": "战机卡片在弹药不足时变色提醒"
+   },
+   {
+    "k": "i",
+    "en": "Weapon ranges rebalanced for all 327 units",
+    "zh": "重新平衡全部 327 种单位的武器射程"
+   },
+   {
+    "k": "i",
+    "en": "Sight adjusted to match, so scouts and drones matter more",
+    "zh": "同步调整视野，侦察单位和无人机更加关键"
+   },
+   {
+    "k": "i",
+    "en": "New bridges, rubble, smoke and building collapses",
+    "zh": "更新桥梁、废墟、烟尘和楼房倒塌效果"
+   },
+   {
+    "k": "i",
+    "en": "A tidier bar at the bottom of the battle screen",
+    "zh": "战斗界面底栏更加整齐"
+   },
+   {
+    "k": "f",
+    "en": "Gun calibres shown incorrectly on Russian tanks and the M10 Booker",
+    "zh": "修正俄军坦克和 M10 Booker 的火炮口径标注"
    }
   ]
  }

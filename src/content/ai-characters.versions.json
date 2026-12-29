@@ -5,25 +5,23 @@
   "label": null,
   "img": "sheet",
   "title": {
-   "en": "Character sheets and the brief",
-   "zh": "设定图与制作要求"
+   "en": "Invitations sent",
+   "zh": "邀请函已寄出"
   },
   "summary": {
-   "en": "The project began with eight illustrated character sheets and one goal: turn them into 3D models light enough to share a web page.",
-   "zh": "项目从八张角色设定图开始，目标是把它们做成 3D 模型，并且轻到能在同一个网页里同场运行。"
+   "en": "Dear residents: your portraits are ready and your rooms are being prepared.",
+   "zh": "各位住户：你们的画像已经画好，房间正在准备。"
   },
   "points": [
    {
-    "en": "Keep the proportions of the drawings",
-    "zh": "保持设定图的原有比例"
+    "k": "n",
+    "en": "Designs for the first eight characters",
+    "zh": "首批八位角色的设定图"
    },
    {
-    "en": "Stay under 150,000 triangles per character",
-    "zh": "单个角色不超过 15 万三角面"
-   },
-   {
-    "en": "Give each model a humanoid skeleton for walking and typing",
-    "zh": "配好人形骨骼，能走路、能敲键盘"
+    "k": "p",
+    "en": "Everyone will live together on one campus",
+    "zh": "大家会住进同一座园区"
    }
   ]
  },
@@ -33,29 +31,28 @@
   "label": null,
   "img": "eight",
   "title": {
-   "en": "The first eight characters",
-   "zh": "首批八个角色"
+   "en": "The first eight move in",
+   "zh": "首批八位住户入住"
   },
   "summary": {
-   "en": "Claude, GPT, Gemini, Grok, Doubao, Hunyuan, Manus and Muse walked and typed together in a browser.",
-   "zh": "Claude、GPT、Gemini、Grok、豆包、混元、Manus 和 Muse 在浏览器里同场走路、敲键盘。"
+   "en": "Claude, GPT, Gemini, Grok, Doubao, Hunyuan, Manus and Muse have collected their keys.",
+   "zh": "Claude、GPT、Gemini、Grok、豆包、混元、Manus 和 Muse 已经领到钥匙。"
   },
   "points": [
    {
-    "en": "103,000 to 110,000 triangles each",
-    "zh": "每人 10.3 万到 11 万三角面"
+    "k": "n",
+    "en": "Eight characters in 3D",
+    "zh": "八位 3D 角色"
    },
    {
-    "en": "One shared 22-bone skeleton",
-    "zh": "共用一套 22 根骨头的骨架"
+    "k": "n",
+    "en": "They can stand, walk, sit and type",
+    "zh": "可以站立、走路、坐下和敲键盘"
    },
    {
-    "en": "Four looping animations: stand, walk, sit and type",
-    "zh": "四个循环动作：站立、走路、坐下、敲键盘"
-   },
-   {
-    "en": "Fingers have no bones yet, so typing comes from the wrists and forearms",
-    "zh": "手指还没有骨骼，敲键盘靠手腕和前臂带动"
+    "k": "n",
+    "en": "Everyone can be on screen at the same time",
+    "zh": "所有人可以同时出现在画面里"
    }
   ]
  },
@@ -65,25 +62,28 @@
   "label": null,
   "img": "walk",
   "title": {
-   "en": "The cast grows to thirteen",
-   "zh": "角色增至十三人"
+   "en": "All thirteen are here",
+   "zh": "十三位住户到齐"
   },
   "summary": {
-   "en": "Qwen, MiniMax, DeepSeek, Kimi and GLM joined, built to the same standard.",
-   "zh": "千问、MiniMax、DeepSeek、Kimi 和 GLM 加入，制作标准与首批相同。"
+   "en": "Please welcome Qwen, MiniMax, DeepSeek, Kimi and GLM. The house is full.",
+   "zh": "欢迎千问、MiniMax、DeepSeek、Kimi 和 GLM，全员到齐。"
   },
   "points": [
    {
-    "en": "All 13 run together at 1.33 million triangles",
-    "zh": "十三人同场，共 133 万三角面"
+    "k": "n",
+    "en": "Five new characters, for a cast of thirteen",
+    "zh": "新增五位角色，总数达到十三位"
    },
    {
-    "en": "Fixed skirts that tore at the knee when a character sat down",
-    "zh": "修好了坐下时裙子在膝盖处破开的问题"
+    "k": "i",
+    "en": "Hunyuan and Grok have updated outfits",
+    "zh": "混元和 Grok 的服装模型更新"
    },
    {
-    "en": "Rebuilt Hunyuan and Grok with the same fix",
-    "zh": "混元和 Grok 也用同样的方法更新"
+    "k": "f",
+    "en": "Skirts no longer tear at the knee when a character sits down",
+    "zh": "修复坐下时裙摆在膝盖处破开的问题"
    }
   ]
  },
@@ -93,25 +93,33 @@
   "label": null,
   "img": "furniture",
   "title": {
-   "en": "The campus plan",
-   "zh": "园区规划"
+   "en": "The campus plan is up",
+   "zh": "园区平面图公布"
   },
   "summary": {
-   "en": "The furniture list for the campus was settled: 55 items, matched to a new room layout.",
-   "zh": "园区的家具清单确定下来，共 55 项，数量按新的房间布局核对。"
+   "en": "The floor plan is on the notice board. Please find your room.",
+   "zh": "平面图已经贴在公告栏，请找到自己的房间。"
   },
   "points": [
    {
-    "en": "Separate rooms joined by corridors, with lawn outside",
-    "zh": "独立房间由走廊相连，房间外是草地"
+    "k": "p",
+    "en": "Work areas, a canteen, a gym, a game corner and a lounge",
+    "zh": "办公区、食堂、健身区、游戏区和休息区"
    },
    {
-    "en": "Work areas, canteen, gym, game corner, lounge and 13 dorm rooms",
-    "zh": "办公区、食堂、健身区、游戏区、休息区和十三间宿舍"
+    "k": "p",
+    "en": "Thirteen dorm rooms, one for each resident",
+    "zh": "十三间宿舍，每人一间"
    },
    {
-    "en": "A single style: oak, white and small touches of colour",
-    "zh": "统一风格：暖木色、白色，加少量彩色点缀"
+    "k": "p",
+    "en": "Rooms joined by corridors, with a lawn outside",
+    "zh": "房间由走廊相连，外面是草坪"
+   },
+   {
+    "k": "p",
+    "en": "Oak, white and small touches of colour throughout",
+    "zh": "全园统一暖木色与白色，点缀少量彩色"
    }
   ]
  },
@@ -121,25 +129,80 @@
   "label": null,
   "img": "garden",
   "title": {
-   "en": "Fifty-five pieces of furniture",
-   "zh": "五十五件家具全部完成"
+   "en": "The furniture has arrived",
+   "zh": "家具全部到位"
   },
   "summary": {
-   "en": "Every item on the list was modelled, then tested with the characters in a sample room.",
-   "zh": "清单上的家具全部建好，并在样板间里和人物一起试摆。"
+   "en": "Fifty-five deliveries, all signed for. The sample room is open, so come and try the sofa.",
+   "zh": "五十五件家具全部签收。样板间已经开放，欢迎来试坐沙发。"
   },
   "points": [
    {
-    "en": "Built with modelling scripts: tests with image-to-3D gave crooked legs, while scripts gave exact sizes and one consistent style",
-    "zh": "改用脚本建模：图生 3D 的试作桌腿会歪，脚本做的尺寸准确、风格统一"
+    "k": "n",
+    "en": "55 pieces of furniture",
+    "zh": "55 件家具"
    },
    {
-    "en": "Most pieces use one to two thousand triangles; the largest uses 15,000",
-    "zh": "多数家具只有一两千个三角面，最多的一件 1.5 万"
+    "k": "n",
+    "en": "A sample room where eleven residents sit, stand, walk and type",
+    "zh": "样板间里有十一位住户，或坐或站，或走路或敲键盘"
    },
    {
-    "en": "Eleven characters sit, stand, walk and type in the sample room",
-    "zh": "样板间里有十一个角色，或坐或站，或走路或敲键盘"
+    "k": "i",
+    "en": "Furniture and characters share one scale, so everyone sits comfortably",
+    "zh": "家具与角色按同一比例制作，坐上去刚刚好"
+   }
+  ]
+ },
+ {
+  "id": "campus-open",
+  "date": "2026-12-29",
+  "label": null,
+  "img": "campus",
+  "title": {
+   "en": "The campus is open",
+   "zh": "园区正式开放"
+  },
+  "summary": {
+   "en": "Good morning, everyone. The gates opened at eight, and all thirteen residents have started their first day.",
+   "zh": "各位早上好。园区八点准时开门，十三位住户开始了在这里的第一天。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "The first playable version, for Windows",
+    "zh": "首个可玩版本，支持 Windows"
+   },
+   {
+    "k": "n",
+    "en": "Residents live by their own needs: energy, food, mood, company and inspiration",
+    "zh": "住户按自己的需要生活：精力、饱食、心情、社交和灵感"
+   },
+   {
+    "k": "n",
+    "en": "115 places to work, eat, exercise, play and rest",
+    "zh": "115 处可以办公、吃饭、健身、玩耍和休息的地方"
+   },
+   {
+    "k": "n",
+    "en": "Call everyone to a meeting, a dinner, a party or bed",
+    "zh": "可以召集全员开会、聚餐、团建或就寝"
+   },
+   {
+    "k": "n",
+    "en": "Follow a resident, see who her friends are, and suggest what to do next",
+    "zh": "可以跟随一位住户，看看她和谁要好，再安排接下来做什么"
+   },
+   {
+    "k": "n",
+    "en": "Day and night, with time at up to 15 times normal speed",
+    "zh": "昼夜交替，时间最快可调到 15 倍"
+   },
+   {
+    "k": "n",
+    "en": "Photo mode, and walls that can be lowered or turned to glass",
+    "zh": "拍照模式，墙体可切换为半高或玻璃"
    }
   ]
  }

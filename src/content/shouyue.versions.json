@@ -5,29 +5,28 @@
   "label": null,
   "img": "orders",
   "title": {
-   "en": "One question, one order",
-   "zh": "一个问题，第一道军令"
+   "en": "Who holds the tally of Jing Province?",
+   "zh": "荆州兵符，交给谁？"
   },
   "summary": {
-   "en": "The game began with a question: would you really put Jing Province in Guan Yu’s hands? A first screen lets you answer it.",
-   "zh": "游戏从一个问题开始：你敢不敢把荆州的兵符，真正交到关羽手里？第一个样机让你亲手回答。"
+   "en": "Fancheng is under siege. Guan Yu asks for three thousand men, and the whole court waits for your answer.",
+   "zh": "樊城被围，关羽请调三千人。满朝文武，都在等你一句话。"
   },
   "points": [
    {
-    "en": "Three orders for the siege of Fancheng: send three thousand men, send one thousand, or withdraw",
-    "zh": "樊城之围的三道军令：调三千、调一千，或者撤围"
+    "k": "n",
+    "en": "The first order: send three thousand men, send one thousand, or withdraw",
+    "zh": "首道军令：调三千、调一千，或者撤围"
    },
    {
-    "en": "Before you commit, you see the days, the garrison left behind and the grain",
-    "zh": "发令之前，就能看到行程天数、留守兵力和余粮"
+    "k": "n",
+    "en": "Days of march, the garrison left behind and the grain, all shown before you decide",
+    "zh": "下令前可见行程天数、留守兵力和余粮"
    },
    {
-    "en": "Two possible moves by the state of Wu, so six outcomes to compare",
-    "zh": "吴军有两种动向，合起来是六种可以对照的结果"
-   },
-   {
-    "en": "Planned on lessons from the studio’s other games: troops and grain are counted once, and the computer knows only what it has scouted",
-    "zh": "吸取了工作室其他游戏的经验：兵和粮只记一本账，电脑只知道自己侦察到的事"
+    "k": "n",
+    "en": "Two possible moves by the state of Wu, for six different outcomes",
+    "zh": "吴军有两种动向，共六种结局"
    }
   ]
  },
@@ -37,25 +36,28 @@
   "label": null,
   "img": "dock",
   "title": {
-   "en": "Down at the ferry",
-   "zh": "走近渡口"
+   "en": "Hold the ferry",
+   "zh": "汉水护渡"
   },
   "summary": {
-   "en": "A close view of the same battle, used to test one rule: moving the camera must never move the clock.",
-   "zh": "同一场仗的近景，用来验证一条规则：换镜头，不能让时间跟着变。"
+   "en": "Grain is coming ashore, and dust is rising on the far road. The spearmen stay where they are.",
+   "zh": "粮船正在卸货，远处的路上已经扬起尘土。长枪兵一步不退。"
   },
   "points": [
    {
-    "en": "Switch between the campaign map and the ferry, and the unloading stays where it was",
-    "zh": "在战区地图和渡口之间切换，卸粮进度保持不变"
+    "k": "n",
+    "en": "A close view of the fighting at the river dock",
+    "zh": "渡口战场近景"
    },
    {
-    "en": "Ride out after the enemy and unloading stops until you return to the dock",
-    "zh": "出阵追击，卸粮就停下，回到渡口才继续"
+    "k": "n",
+    "en": "Move between the campaign map and the ferry without losing a moment",
+    "zh": "在战区地图和渡口之间切换，时间连续推进"
    },
    {
-    "en": "The soldiers are still a painting; the test covers the clock and the orders",
-    "zh": "士兵还是一张画，这次只验证时间和军令"
+    "k": "n",
+    "en": "Ride out after the enemy and the unloading stops until you return",
+    "zh": "出阵追击时卸粮暂停，回到渡口才会继续"
    }
   ]
  },
@@ -65,29 +67,28 @@
   "label": null,
   "img": "portraits",
   "title": {
-   "en": "People before armies",
-   "zh": "先有人，再有兵"
+   "en": "The register of names",
+   "zh": "人物入册"
   },
   "summary": {
-   "en": "The design settles on people as its foundation. Rulers, generals, scholars and envoys all keep the same kind of life record.",
-   "zh": "设计定下了根基：先把人写好。君主、武将、学者和使者，用的是同一种人生档案。"
+   "en": "Before armies, people. The clerks have opened a register, and the nameless are written in the same ink as the famous.",
+   "zh": "兵马未动，先录人物。无名之辈与名将，用的是同一支笔。"
   },
   "points": [
    {
-    "en": "Nine abilities, ten kinds of desire, and no lower ceiling for people who are not famous",
-    "zh": "九项才干，十种欲望；无名之辈的上限不比名将低"
+    "k": "n",
+    "en": "Nine abilities, ten desires and ten schools of thought for every person",
+    "zh": "每个人物都有九项才干、十种欲望和十种思想倾向"
    },
    {
-    "en": "Ten schools of thought that shape what a person asks first and what they propose",
-    "zh": "十种思想倾向，决定一个人先问什么、提出什么办法"
+    "k": "n",
+    "en": "Newcomers can grow as strong as any legend",
+    "zh": "无名之辈的成长上限不输名将"
    },
    {
-    "en": "No final year: after unification you go on governing, raise an heir and deal with the peoples beyond the border",
-    "zh": "没有结束年份：统一之后继续治理、培养继承人，也要和边地各部打交道"
-   },
-   {
-    "en": "Sixteen portraits painted for the first cast",
-    "zh": "为第一批人物画了十六张肖像"
+    "k": "n",
+    "en": "Sixteen portraits",
+    "zh": "十六张人物肖像"
    }
   ]
  },
@@ -100,33 +101,33 @@
   },
   "img": "court",
   "title": {
-   "en": "The first day at court",
-   "zh": "第一次上朝"
+   "en": "The court opens",
+   "zh": "开府视朝"
   },
   "summary": {
-   "en": "The first playable version for Windows. Read a life, hear the council, issue an edict and see what comes of it.",
-   "zh": "第一个能玩的 Windows 版本：读一个人的生平，听群臣议事，下一道诏令，再看它带来什么。"
+   "en": "The doors are open and the ministers have taken their places. The first petition is on your desk.",
+   "zh": "府门大开，群臣就位，第一份奏请已经摆上案头。"
   },
   "points": [
    {
-    "en": "126 named people in three realms, with relatives, teachers, histories and temperaments",
-    "zh": "三方势力共 126 位人物，各有亲属、师承、经历和性情"
+    "k": "n",
+    "en": "126 named people, with relatives, teachers, histories and temperaments",
+    "zh": "126 位有名有姓的人物，各有亲属、师承、经历和性情"
    },
    {
-    "en": "The first case: two inquiries, seven possible edicts, and a report that arrives three years later",
-    "zh": "第一件案子：可以查证两次，有七道诏令可选，三年后收到回报"
+    "k": "n",
+    "en": "The first case: investigate, choose one of seven edicts, and learn the result three years later",
+    "zh": "首个案件：查证实情，七道诏令选其一，三年后见分晓"
    },
    {
-    "en": "Advance a year, a decade or a century, and follow heirs, books and family lines in the chronicle",
-    "zh": "可以推演一年、十年或百年，在编年里追看继承、著述和家世"
+    "k": "n",
+    "en": "Move ahead by a year, a decade or a century",
+    "zh": "可以推演一年、十年或百年"
    },
    {
-    "en": "109 test histories passed: 100 of a century, eight of 300 years and one of a thousand",
-    "zh": "109 局推演测试全部通过：100 局百年，8 局三百年，1 局一千年"
-   },
-   {
-    "en": "Battles, conquest and moving grain between cities come later",
-    "zh": "战斗、领土争夺和跨城运粮以后再加"
+    "k": "n",
+    "en": "A chronicle of heirs, books and family lines",
+    "zh": "编年记录继承、著述和家世"
    }
   ]
  },
@@ -136,29 +137,38 @@
   "label": null,
   "img": "palace",
   "title": {
-   "en": "Thirty-five powers, one map",
-   "zh": "三十五方，同在一张图上"
+   "en": "Thirty-five banners",
+   "zh": "群雄并起"
   },
   "summary": {
-   "en": "The map opens up, and towns begin to grow, burn and recover.",
-   "zh": "天下舆图铺开，城镇开始生长、焚毁和重建。"
+   "en": "The map is unrolled. Thirty-five powers have raised their banners, and towns grow behind them.",
+   "zh": "舆图铺开，三十五方势力各立旗号，城池在身后渐渐兴旺。"
   },
   "points": [
    {
+    "k": "n",
     "en": "35 powers and 300 places: cities, county towns, passes, harbours and resources",
     "zh": "35 方势力、300 处地点：城池、县镇、关隘、港渡和资源点"
    },
    {
-    "en": "Five years of farms, houses and markets took Jiangling from 42,000 people to 102,000 in our test",
-    "zh": "实测中，江陵靠五年农田、民居和市集，从 4.2 万人长到 10.2 万人"
+    "k": "n",
+    "en": "Farms, houses and markets turn a county town into a great city",
+    "zh": "开垦农田、扩建民居、增设市集，让县镇长成大城"
    },
    {
-    "en": "A capital is a separate choice. Its hall can rise from a lord’s house to an imperial palace",
-    "zh": "都城要单独选定，中枢可以从主公府一路升到皇城"
+    "k": "n",
+    "en": "Choose your capital, and raise its hall from a lord’s house to an imperial palace",
+    "zh": "选定都城，中枢可从主公府升为皇城"
    },
    {
-    "en": "From Jiangling to Xiangyang, the road takes 5 days and is easily seen; the hills take 15 and usually hide you",
-    "zh": "江陵到襄阳，走官道 5 天，容易被发现；翻山 15 天，多半能瞒过去"
+    "k": "n",
+    "en": "Towns can burn, and can be rebuilt",
+    "zh": "城池会毁于兵火，也能重建"
+   },
+   {
+    "k": "n",
+    "en": "Take the open road or a hidden mountain path",
+    "zh": "行军可走官道，也可翻山潜行"
    }
   ]
  },
@@ -168,29 +178,38 @@
   "label": null,
   "img": "officers",
   "title": {
-   "en": "Officials with minds of their own",
-   "zh": "各有主意的官员"
+   "en": "The offices are filled",
+   "zh": "百官就位"
   },
   "summary": {
-   "en": "Every town gets people to run it, and they start asking for things.",
-   "zh": "每座城都有人管了，他们也开始提要求。"
+   "en": "Every town now has someone to run it, and someone to write to you about it.",
+   "zh": "每座城都有了主官，也就有了写给你的奏疏。"
   },
   "points": [
    {
-    "en": "Appoint a court and local officials, and choose which towns to run yourself",
-    "zh": "任命朝官和地方官，哪些城亲自管由你定"
+    "k": "n",
+    "en": "Appoint ministers and local officials",
+    "zh": "任命朝官和地方官"
    },
    {
-    "en": "A town that outgrows the capital asks to keep taxes and raise its own militia",
-    "zh": "长得比都城还大的城，会上书请求留税、自募乡兵"
+    "k": "n",
+    "en": "Rule towns yourself, set a policy or leave them to their officials",
+    "zh": "城池可以直接管理、定下政策或全权委任"
    },
    {
-    "en": "Compare three replies nine years ahead before you sign one. Agreeing to everything left the court with little control in our test",
-    "zh": "批复前可以先看三种答复九年后的结果；实测中，全部答应会让朝廷几乎失去控制"
+    "k": "n",
+    "en": "Great towns ask to keep their taxes and raise militia",
+    "zh": "大城会上书请求留税和自募乡兵"
    },
    {
-    "en": "One calendar for the whole map, from a single day to a full year at a time",
-    "zh": "天下同历，可以推进一天，也可以直接过一年"
+    "k": "n",
+    "en": "See how three replies would turn out before you sign",
+    "zh": "批复前可以预览三种答复的长远结果"
+   },
+   {
+    "k": "n",
+    "en": "One calendar for the whole realm",
+    "zh": "天下共用一部历法"
    }
   ]
  },
@@ -200,25 +219,33 @@
   "label": null,
   "img": "world-war",
   "title": {
-   "en": "The whole map goes to war",
+   "en": "Beacon fires",
    "zh": "烽火天下"
   },
   "summary": {
-   "en": "Thirty-two rulers recruit, march, besiege and make peace on their own.",
-   "zh": "32 方诸侯各自征兵、行军、围城、议和。"
+   "en": "The beacons are lit. Thirty-two rulers march, besiege and make peace, with or without you.",
+   "zh": "烽火连天。三十二方诸侯各自出兵、围城、议和，不会等你。"
   },
   "points": [
    {
+    "k": "n",
+    "en": "Recruit, equip, march and besiege across the whole map",
+    "zh": "全图征兵、备甲、行军和攻城"
+   },
+   {
+    "k": "n",
     "en": "Armies of up to four divisions, each with its own commander, guards and grain",
-    "zh": "一支军团最多四部，各有领兵的人、亲兵和军粮"
+    "zh": "军团最多四部，各有主将、亲兵和军粮"
    },
    {
-    "en": "Take Xiangyang in 15 days, and lose Jiangling behind you if no one goes back to help",
-    "zh": "15 天拿下襄阳；要是没人回援，身后的江陵就丢了"
+    "k": "n",
+    "en": "Truces, reinforcements and retreats",
+    "zh": "停战、驰援和撤军"
    },
    {
-    "en": "Lose your capital and the court moves. Lose every town and you can still watch the rest",
-    "zh": "丢了都城会迁都，丢光城池还能继续观战"
+    "k": "n",
+    "en": "Lose your capital and the court moves on; lose every town and you may still watch the age unfold",
+    "zh": "失都则迁都，城池尽失仍可静观天下"
    }
   ]
  },
@@ -231,29 +258,38 @@
   },
   "img": "parade",
   "title": {
-   "en": "Scouts, secrets and soldiers",
-   "zh": "斥候、密奏和兵阵"
+   "en": "Scouts ride out, secrets come in",
+   "zh": "斥候出境，密奏入京"
   },
   "summary": {
-   "en": "Enemy strength is hidden, officers write in private, and your army finally has faces.",
-   "zh": "敌情看不见了，将领会递密奏，你的军队也终于有了模样。"
+   "en": "What lies beyond the border is hidden again, and not every letter is meant for the whole court.",
+   "zh": "边境之外重归迷雾，有些信，也不便让满朝都看见。"
   },
   "points": [
    {
-    "en": "Scout reports are good for thirty days, and do not follow what the enemy does next",
-    "zh": "斥候的回报有效三十天，不会跟着敌军实时更新"
+    "k": "n",
+    "en": "Enemy strength is hidden until scouts report, and reports are valid for thirty days",
+    "zh": "敌军兵力未明，须派斥候探查，回报三十日内有效"
    },
    {
-    "en": "A garrison officer asks to bring his family from the capital. Six replies, or send someone to check first",
-    "zh": "镇守的郡尉请求把家眷接出都城：六种批复，也可以先派人查访"
+    "k": "n",
+    "en": "Private letters: a garrison officer asks to move his family out of the capital",
+    "zh": "密奏：镇守的将官请求把家眷迁出都城"
    },
    {
-    "en": "Marches can pass through several towns, wait for grain or change plans on the way",
-    "zh": "行军可以途经多座城，半路候粮、改道"
+    "k": "n",
+    "en": "Marches through several towns, with waiting for grain or a change of plan on the way",
+    "zh": "行军可途经多城，中途候粮、改道"
    },
    {
-    "en": "Walk around your army as 3D figures, then try a five-round drill to protect ten grain carts",
-    "zh": "军队以三维兵偶列阵，可以转着看；还有五轮护粮演练，守住十辆粮车"
+    "k": "n",
+    "en": "Inspect your army as 3D figures",
+    "zh": "以三维兵偶校阅军阵"
+   },
+   {
+    "k": "n",
+    "en": "A five-round drill to protect ten grain carts",
+    "zh": "五轮护粮演阵，守住十辆粮车"
    }
   ]
  },
@@ -266,29 +302,38 @@
   },
   "img": "freight-road",
   "title": {
-   "en": "Follow the grain",
-   "zh": "跟着粮车走"
+   "en": "Grain on the road",
+   "zh": "粮道与伏兵"
   },
   "summary": {
-   "en": "Grain moves on real carts along real routes, and somebody may be waiting for it.",
-   "zh": "粮食要靠车一程一程运，路上可能有人等着。"
+   "en": "An army marches on its grain, and everybody knows which road it takes.",
+   "zh": "三军未动，粮草先行。走哪条路，盯着的人可不少。"
   },
   "points": [
    {
-    "en": "Send more guards while a convoy is on the road, if it is still far enough away",
-    "zh": "粮队在路上时，只要还来得及，就可以加派护卫"
+    "k": "n",
+    "en": "Follow every convoy by road, hill or river",
+    "zh": "官道、山道、水路，每支粮队都可追踪"
    },
    {
-    "en": "Set an ambush when scouts find an enemy convoy",
-    "zh": "斥候发现敌方粮队，可以出兵截粮"
+    "k": "n",
+    "en": "Send more guards while a convoy is under way",
+    "zh": "粮队在途时可以加派护卫"
    },
    {
-    "en": "Every load is accounted for: used on the way, stolen, turned back or delivered",
-    "zh": "每一批粮都有账：途中损耗、被劫、折返、入仓"
+    "k": "n",
+    "en": "Ambush enemy convoys that your scouts have found",
+    "zh": "斥候发现敌方粮队后，可以出兵截粮"
    },
    {
-    "en": "Look back at any delivery as a 3D scene, by road, hill or river",
-    "zh": "每次运粮都能用三维场景回看，官道、山道、水路各不相同"
+    "k": "n",
+    "en": "A full account of each load: used, stolen, turned back or delivered",
+    "zh": "逐批记账：损耗、被劫、折返和入仓"
+   },
+   {
+    "k": "n",
+    "en": "Watch any delivery again as a 3D scene",
+    "zh": "以三维场景回看每次运粮"
    }
   ]
  },
@@ -301,25 +346,33 @@
   },
   "img": "v-map",
   "title": {
-   "en": "A clearer map, a calmer countryside",
-   "zh": "看得清的舆图，安得下的百姓"
+   "en": "A new map, and open granaries",
+   "zh": "舆图重绘，开仓安民"
   },
   "summary": {
-   "en": "The map and its buttons are redrawn, and towns gain two ways to settle unrest.",
-   "zh": "舆图和界面重新绘制，城里多了两种安民的办法。"
+   "en": "The mapmakers have finished their work. Now the ruler is asked to look after what is on it.",
+   "zh": "画工已将舆图重绘完毕。图上的百姓，还要主公来安抚。"
   },
   "points": [
    {
-    "en": "Three map layers: key places, military reports, and the land itself",
+    "k": "n",
+    "en": "Three map layers: key places, military reports and the land",
     "zh": "舆图分三层：要地、军情、山川"
    },
    {
-    "en": "Open the granary to calm people, or patrol the roads to protect convoys. Each has a cost",
-    "zh": "开仓赈济能安抚民心，沿路巡防能护住粮队，各有代价"
+    "k": "n",
+    "en": "Open the granary to calm the people, or patrol the roads to protect convoys",
+    "zh": "开仓赈济安抚民心，沿路巡防保护粮道"
    },
    {
-    "en": "Other rulers can be allowed to do the same. The option starts switched off",
-    "zh": "也可以让各方诸侯照此行事，这个选项默认关闭"
+    "k": "n",
+    "en": "Other rulers can be allowed to do the same",
+    "zh": "可允许各方诸侯照此施政"
+   },
+   {
+    "k": "i",
+    "en": "Map, buttons and town plates redrawn",
+    "zh": "重绘舆图、按钮和城牌"
    }
   ]
  },
@@ -332,25 +385,28 @@
   },
   "img": "vanguard",
   "title": {
-   "en": "Advisers, budgets and the vanguard",
-   "zh": "谋士、军费和先锋"
+   "en": "Counsel, coin and the vanguard",
+   "zh": "谋士献策，先锋换阵"
   },
   "summary": {
-   "en": "Three kinds of decision between leaving home and reaching the enemy.",
-   "zh": "从出兵到接战，多了三种要拿主意的事。"
+   "en": "Between the city gate and the enemy line there are three more decisions to make.",
+   "zh": "从出城到接敌，还有三件事要主公定夺。"
   },
   "points": [
    {
-    "en": "An adviser can offer one plan for the whole campaign: raise spirits, march faster, or feign an attack",
-    "zh": "随军谋士整趟出征只能献一策：犒军、疾行或佯攻"
+    "k": "n",
+    "en": "One stratagem per campaign: raise spirits, march faster or feign an attack",
+    "zh": "每趟出征可用一策：犒军振气、轻装疾行或佯攻诱敌"
    },
    {
-    "en": "Set how much money to hold back for wages before officers may spend it",
-    "zh": "定好先留多少俸金，剩下的才准军务动用"
+    "k": "n",
+    "en": "Set aside wages before officers may spend the treasury",
+    "zh": "定下军费章程，先留俸金再准动用"
    },
    {
-    "en": "Choose which division leads the next fight, to strike harder or to shield the rest",
-    "zh": "决定下一仗由哪一部打先锋，是猛攻还是掩护"
+    "k": "n",
+    "en": "Choose which division leads: strike harder, or shield the rest",
+    "zh": "选定先锋：突阵杀敌，或掩护全军"
    }
   ]
  },
@@ -363,25 +419,28 @@
   },
   "img": "bastion",
   "title": {
-   "en": "Holding the walls",
-   "zh": "守得住城"
+   "en": "Hold the walls",
+   "zh": "守城有方"
   },
   "summary": {
-   "en": "Defenders get their own orders, and your guards can step in for the front line.",
-   "zh": "守军有了自己的军令，亲兵也能替前锋分担。"
+   "en": "The gates are shut and the braziers are lit. The garrison waits for one word.",
+   "zh": "城门已闭，火盆已燃，守军只等一声令下。"
   },
   "points": [
    {
-    "en": "Hold fast to save your garrison, or set barriers to cost the attacker more. Both need days to prepare",
-    "zh": "固守能保全守军，拒马能多伤来敌，都要提前几天准备"
+    "k": "n",
+    "en": "Hold fast to spare your garrison, or set barriers to cost the attacker more",
+    "zh": "固守以保全守军，或设拒马重创来敌"
    },
    {
-    "en": "In one test at Xinye, holding fast meant 197 fewer losses",
-    "zh": "一次实测里，新野固守少损 197 人"
+    "k": "n",
+    "en": "Guards can protect the vanguard or share its losses",
+    "zh": "亲兵可护卫先锋，也可分担伤亡"
    },
    {
+    "k": "i",
     "en": "Towns on the map show their size, rank and damage",
-    "zh": "舆图上的城，看得出规模、品级和损毁"
+    "zh": "舆图上的城池显示规模、品级和损毁"
    }
   ]
  },
@@ -394,33 +453,38 @@
   },
   "img": "clash",
   "title": {
-   "en": "Look back at the battle",
-   "zh": "回看每一场交锋"
+   "en": "Watch the battle again",
+   "zh": "回看交锋"
   },
   "summary": {
-   "en": "Battles that have been decided can be watched as a 3D replay, and two new ledgers warn you before grain or wages run out.",
-   "zh": "打完的仗可以用三维画面回看，粮和俸金快见底时，账簿会提前告诉你。"
+   "en": "The dispatch says you won. Now see how.",
+   "zh": "军报只说胜了。怎么胜的，请主公亲自看。"
   },
   "points": [
    {
-    "en": "Three cameras, slow motion and pause. The formation follows the orders you gave",
-    "zh": "三个镜头，可以慢放和暂停，阵形会照你下的军令变化"
+    "k": "n",
+    "en": "3D battle replays with three cameras, slow motion and pause",
+    "zh": "三维交锋回看，三个镜头，可慢放和暂停"
    },
    {
-    "en": "What you did not scout stays unknown, even in the replay",
-    "zh": "没侦察到的敌情，回看时也不会告诉你"
+    "k": "n",
+    "en": "Formations follow the orders you gave",
+    "zh": "阵形随你下达的军令变化"
    },
    {
-    "en": "A granary warning looks three months ahead and names the nearest town that could help",
-    "zh": "守粮预警往前看三个月，并列出能救急的邻城"
+    "k": "n",
+    "en": "A granary warning that looks three months ahead",
+    "zh": "守粮预警，提前三个月提示缺粮"
    },
    {
-    "en": "A month-by-month wage ledger shows what one more recruit would cost by the end of the year",
-    "zh": "逐月俸账能算出：现在多征一次兵，年底会欠多少俸"
+    "k": "n",
+    "en": "A month-by-month wage ledger",
+    "zh": "逐月俸账"
    },
    {
-    "en": "Zoom in and the map shows passes and harbours as small models",
-    "zh": "舆图放大后，能看到关隘和港口的缩景"
+    "k": "i",
+    "en": "Passes and harbours appear as small models when you zoom in",
+    "zh": "放大舆图可见关隘和港口缩景"
    }
   ]
  },
@@ -433,33 +497,215 @@
   },
   "img": "granaries",
   "title": {
-   "en": "Buy it, send it, or let them decide",
-   "zh": "买粮、调粮，或者交给他们"
+   "en": "The grain market opens",
+   "zh": "军市开张，邻仓相济"
   },
   "summary": {
-   "en": "Five versions about one question: how do you feed a garrison without starving the town next door? This is the current version.",
-   "zh": "五个版本，只解决一个问题：怎样养活一座城的守军，又不让隔壁断粮。这是目前的版本。"
+   "en": "One town is hungry and the next has plenty. The price is on the board.",
+   "zh": "一城缺粮，邻城有余。市价已经挂出来了。"
   },
   "points": [
    {
-    "en": "Towns have a grain market with a price and a limit. Each can buy once in thirty days",
-    "zh": "各城有了军市，有价钱，也有限量，每城三十天只能买一次"
+    "k": "n",
+    "en": "A grain market in every town, with a price and a limit",
+    "zh": "各城设军市，明码标价，限量购粮"
    },
    {
-    "en": "Send small loads of 100 to 2,400 measures, and see what both towns will have left before the cart leaves",
-    "zh": "分批调粮，每趟 100 到 2,400 石，发车前就能看到两座城各剩多少"
+    "k": "n",
+    "en": "Part loads of 100 to 2,400 measures",
+    "zh": "分批调粮，每趟 100 到 2,400 石"
    },
    {
-    "en": "Compare every neighbouring granary for the same load. The nearest is not always the one that can spare it",
-    "zh": "同一车粮，可以比较所有邻仓：最近的那座，不一定匀得出来"
+    "k": "n",
+    "en": "Compare neighbouring granaries before you choose one",
+    "zh": "比较邻仓，择优调粮"
    },
    {
-    "en": "Hand relief over to your commander, who buys locally when that is clearly cheaper. It starts switched off",
-    "zh": "也可以交给都督代办，本地买粮明显更便宜时就不派车；这一项默认关闭"
+    "k": "n",
+    "en": "Hand relief over to your commander, who may buy locally instead",
+    "zh": "可委任都督济粮，由其决定运粮还是就地采买"
    },
    {
-    "en": "Ten harbours now sit at the water’s edge when you zoom in",
-    "zh": "舆图放大后，十处港口有了临水的泊位"
+    "k": "i",
+    "en": "Ten harbours now sit at the water’s edge",
+    "zh": "十处港口有了临水泊位"
+   }
+  ]
+ },
+ {
+  "id": "v0-22-v0-25",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.22–V0.25",
+   "zh": "V0.22–V0.25"
+  },
+  "img": "border",
+  "title": {
+   "en": "Alarm at the border",
+   "zh": "边城告急"
+  },
+  "summary": {
+   "en": "A rider has come in from the border. The enemy is six days away. Who is closer?",
+   "zh": "边城快马来报，敌军六日即到。谁能先赶到？"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Border alarms that list threatened towns by the enemy’s arrival",
+    "zh": "边城告急，按敌军抵达先后列出受威胁的城池"
+   },
+   {
+    "k": "n",
+    "en": "Compare neighbouring towns that could send help, at half or four-fifths strength",
+    "zh": "比较可驰援的邻城，兵力可选五成或八成"
+   },
+   {
+    "k": "n",
+    "en": "Raid risks and likely losses for every convoy",
+    "zh": "显示粮队遇袭的风险和预计损失"
+   },
+   {
+    "k": "n",
+    "en": "Keep one or two months of grain in the town that sends it",
+    "zh": "调粮时可为发仓留足一期或两期口粮"
+   },
+   {
+    "k": "n",
+    "en": "Spearmen drill in 3D: stand, march, charge and thrust",
+    "zh": "三维矛卒操演：待命、行军、追击和刺击"
+   }
+  ]
+ },
+ {
+  "id": "v0-26-v0-27",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.26–V0.27",
+   "zh": "V0.26–V0.27"
+  },
+  "img": "mentor",
+  "title": {
+   "en": "Masters and pupils",
+   "zh": "拜师荐学"
+  },
+  "summary": {
+   "en": "Talent does not fall from the sky. Zhuge Liang has cleared an afternoon for his pupils.",
+   "zh": "人才不会从天上掉下来。诸葛先生已经备好了书案。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Officers can study any of the nine abilities under a master",
+    "zh": "九项才干皆可拜师修习"
+   },
+   {
+    "k": "n",
+    "en": "Lessons in person in the same town, or by letter from another",
+    "zh": "同城面授，异城通函"
+   },
+   {
+    "k": "n",
+    "en": "Suggested pairs of master and pupil, started singly or together",
+    "zh": "荐学可推荐师生，逐一开课或一次开齐"
+   },
+   {
+    "k": "n",
+    "en": "Spearmen drill in parrying and falling",
+    "zh": "矛卒操演新增格挡与倒地"
+   },
+   {
+    "k": "i",
+    "en": "Names of distant enemy towns are shorter on the military map, so the map is easier to read",
+    "zh": "军情舆图精简远处敌城名牌，更易辨认"
+   }
+  ]
+ },
+ {
+  "id": "v0-28-v0-29",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.28–V0.29",
+   "zh": "V0.28–V0.29"
+  },
+  "img": "counsel",
+  "title": {
+   "en": "Two ministers, two answers",
+   "zh": "谋臣进言"
+  },
+  "summary": {
+   "en": "One minister says feed the people. The other says feed the army. History will record which one you followed.",
+   "zh": "一位大臣说先救百姓，一位大臣说先保军粮。你听了谁的，史官都会记下。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Two officials argue each side of a petition, in keeping with their office and school",
+    "zh": "奏报由两位当值官员陈述利弊，各按官职与学派立论"
+   },
+   {
+    "k": "n",
+    "en": "A record of rulings that checks each decision against what followed",
+    "zh": "施政簿记录每次批复，并以后来的结果评定"
+   },
+   {
+    "k": "n",
+    "en": "Your wisdom as a ruler rises or falls with the results",
+    "zh": "君主贤明随政绩升降"
+   },
+   {
+    "k": "n",
+    "en": "Send grain straight from a petition, and wait for it to arrive before you rule",
+    "zh": "可从案卷直接调粮，等粮到了再作批复"
+   }
+  ]
+ },
+ {
+  "id": "v0-30-v0-33",
+  "date": "2026-12-29",
+  "label": {
+   "en": "V0.30–V0.33",
+   "zh": "V0.30–V0.33"
+  },
+  "img": "haul",
+  "title": {
+   "en": "After the city falls",
+   "zh": "取城之后"
+  },
+  "summary": {
+   "en": "Taking a city is half the work. The other half is who will stand on its walls tomorrow.",
+   "zh": "取城只是一半，另一半是明日由谁来守。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "Plan ahead for a city you mean to take: who stays, who can follow, and when they arrive",
+    "zh": "取城之后：出兵前先看留守兵力、接应城池和抵达时日"
+   },
+   {
+    "k": "n",
+    "en": "Hold the gates: officers attack with fewer men when home is in danger",
+    "zh": "稳守门户：都城临敌时，委任进攻会多留守军"
+   },
+   {
+    "k": "n",
+    "en": "Private lessons that let even gifted officers learn from a greater master",
+    "zh": "名师问策，让已有才干的人继续精进"
+   },
+   {
+    "k": "n",
+    "en": "Other rulers can train their own people",
+    "zh": "诸侯授业：其他势力也会培养人才"
+   },
+   {
+    "k": "n",
+    "en": "Supply routes on the map, with what is on the way and what is still missing",
+    "zh": "舆图显示调粮路线、在途粮草和缺口"
+   },
+   {
+    "k": "n",
+    "en": "Grain carts in 3D on the training ground",
+    "zh": "校场可看三维粮车行进"
    }
   ]
  }

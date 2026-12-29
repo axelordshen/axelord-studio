@@ -355,7 +355,10 @@ html:lang(zh) .hist h3 { font-size: clamp(1.45rem, 2vw, 1.9rem); line-height: 1.
 .hist > li > :not(figure) { grid-column: 1 }
 .hist figure { grid-column: 2; grid-row: 1 / -1 }
 .hist figure img { width: 100%; max-height: 32rem; object-fit: cover; object-position: 50% 0 }
-.hist ul { margin-top: .9rem; color: var(--mut); font-size: 1.0625rem; line-height: 1.42 }
+.hist h4 { margin: 1.15rem 0 0; font: 700 1.0625rem/1.3 var(--body); color: var(--fg) }
+.hist .k-n { color: var(--ac) }
+.cur { display: inline-block; margin-left: .5em; padding: .1em .75em .12em .7em; background: var(--ac); color: var(--bg); font-weight: 700; font-size: .92em; clip-path: polygon(.45em 0, 100% 0, calc(100% - .45em) 100%, 0 100%) }
+.hist ul { margin-top: .25rem; color: var(--mut); font-size: 1.0625rem; line-height: 1.42 }
 html:lang(zh) .hist ul { font-size: 1rem; line-height: 1.7 }
 .hist ul li { padding: .22rem 0 .22rem 1.3rem; position: relative }
 .hist ul li::before { content: ""; position: absolute; left: 0; top: .62em; width: .6rem; height: .5em; background: currentColor; opacity: .55; clip-path: polygon(32% 0, 100% 0, 68% 100%, 0 100%) }
