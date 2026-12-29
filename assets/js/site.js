@@ -132,6 +132,29 @@ if (log) {
 
 /* ---------- game pages ---------- */
 $$('.slices').forEach(s => { const all = $$('.slice', s), open = b => all.forEach(o => o.setAttribute('aria-expanded', o === b)); all.forEach(b => { b.addEventListener('click', () => open(b)); b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') open(b) }); b.addEventListener('focus', () => { if (b.matches(':focus-visible')) open(b) }) }) })
+// city maps
+$$('.atlas').forEach(at => {
+  const tabs = $$('[role=tab]', at), panels = $$('.atlas-panel', at), back = $('.atlas-back', at); let cur = 0, last
+  // hidden maps and landmark pictures load only when someone reaches for them
+  const ready = box => { const im = $('img', box); box.classList.add('load'); im.loading = 'eager'; return Promise.race([im.decode().catch(() => {}), new Promise(r => setTimeout(r, 1800))]) }
+  const early = (el, box) => ['pointerenter', 'focus'].forEach(e => el.addEventListener(e, () => ready(box), { once: true }))
+  at.classList.add('on'); panels[0].classList.add('show', 'load'); panels.forEach((p, i) => { p.inert = i > 0 })
+  const rise = () => { const p = panels[cur]; if (!p.classList.contains('dive')) return; p.classList.remove('dive'); $('.shot.up', p)?.classList.remove('up'); back.hidden = true; $('.atlas-map', p).inert = false; last?.focus({ preventScroll: true }) }
+  const pick = async (i, focus) => {
+    if (i === cur) return; last = null; rise(); const a = $('.atlas-panel.show', at), b = panels[i]; cur = i
+    tabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); t.tabIndex = k === i ? 0 : -1 }); if (focus) tabs[i].focus()
+    await ready(b); if (cur !== i || a === b) return
+    panels.forEach(p => { p.classList.remove('show', 'was'); p.inert = p !== b; p.getAnimations().forEach(x => x.cancel()) }); a.classList.add('was'); b.classList.add('show')
+    if (calm.matches) return a.classList.remove('was')
+    b.animate({ clipPath: ['polygon(128% 0, 128% 0, 100% 100%, 100% 100%)', 'polygon(0 0, 128% 0, 100% 100%, -28% 100%)'] }, { duration: 750, easing: 'cubic-bezier(.2,.7,.2,1)' }).finished.then(() => a.classList.remove('was'), () => {})
+  }
+  tabs.forEach((t, i) => { early(t, panels[i]); t.addEventListener('click', () => pick(i)); t.addEventListener('keydown', e => { const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); pick((i + d + tabs.length) % tabs.length, true) } }) })
+  $$('button.atlas-pin', at).forEach(b => {
+    const p = b.closest('.atlas-panel'), m = $('.atlas-map', p), shot = document.getElementById('shot-' + b.dataset.shot); early(b, shot)
+    b.addEventListener('click', async () => { last = b; await ready(shot); if (last !== b || p !== panels[cur]) return; m.style.setProperty('--zx', b.style.getPropertyValue('--x')); m.style.setProperty('--zy', b.style.getPropertyValue('--y')); shot.classList.add('up'); p.classList.add('dive'); m.inert = true; back.hidden = false; back.focus() })
+  })
+  back.addEventListener('click', rise); at.addEventListener('keydown', e => { if (e.key === 'Escape') rise() })
+})
 $$('.cmp').forEach(c => $('input', c).addEventListener('input', e => c.style.setProperty('--x', e.target.value)))
 $$('.scarcity').forEach(s => {
   const rows = $$('label', s), bar = $('.sc-out b', s), out = $('.sc-out output', s), say = $('.sc-say', s), zh = root.lang.startsWith('zh')

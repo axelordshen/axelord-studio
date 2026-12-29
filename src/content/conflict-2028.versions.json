@@ -728,7 +728,6 @@
    "en": "Staff officers have checked the equipment of all four sides against the real thing and reissued 146 images.",
    "zh": "参谋部对照实装复核四国装备，重新核发 146 张识别图。"
   },
-  "current": true,
   "points": [
    {
     "k": "n",
@@ -759,6 +758,91 @@
     "k": "f",
     "en": "Wrong details on the 2S7M, Leopard 2 and Harrier, among others",
     "zh": "修正 2S7M、豹 2、鹞式等单位的外形错误"
+   }
+  ]
+ },
+ {
+  "id": "v0-5-0",
+  "date": "2026-12-29",
+  "label": {
+   "en": "V0.5.0",
+   "zh": "V0.5.0"
+  },
+  "img": "v-cities",
+  "title": {
+   "en": "Six cities join the theatre",
+   "zh": "六座名城列入战区"
+  },
+  "summary": {
+   "en": "Headquarters extends the theatre to six real cities and resets every weapon to its real range.",
+   "zh": "战区扩大到六座真实城市，各型武器的射程改按现实数据核定。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "Six city maps: London, New York, Los Angeles, Berlin, Moscow and Shanghai. Each covers 16.4 by 12.3 km of the centre, with seven objectives and houses in the local style",
+    "zh": "新增六张城市地图：伦敦、纽约、洛杉矶、柏林、莫斯科、上海，各取市中心 16.4 × 12.3 公里，设七个据点，民居按当地样式建造"
+   },
+   {
+    "k": "n",
+    "en": "81 landmarks in 3D. They block roads and sight, infantry can hold them, and enough firepower brings them down",
+    "zh": "81 座立体标志建筑，挡路、挡视线，步兵可以进驻，火力足够也能炸塌"
+   },
+   {
+    "k": "n",
+    "en": "A supply vehicle for each side: China’s uncrewed squad carrier, the American M1075A1 that sets down its whole flatbed, Russia’s river-swimming PTS-4, and the EU’s Viking for rough ground",
+    "zh": "四国特色补给车列装：中国班组支援无人车、能把整个货台卸下的美国 M1075A1、可浮渡过河的俄罗斯 PTS-4、树林泥地照样走的欧盟维京"
+   },
+   {
+    "k": "n",
+    "en": "Vehicles have weight and size. Heavy ones push light vehicles, wrecks and parked cars aside, and wrecks block the road",
+    "zh": "车辆有了重量和体积：重车能顶开轻车、残骸和路边的民用车，残骸会堵住道路"
+   },
+   {
+    "k": "n",
+    "en": "Plan the opening with ghost images. When the battle starts, the troops drive in from their entry point",
+    "zh": "战前部署改用虚影：先摆好位置，开战后部队从出生点开赴"
+   },
+   {
+    "k": "i",
+    "en": "Real ranges for 505 weapons. Tank guns reach 2 to 4 km and anti-tank missiles 3 to 7 km, with sight and radar extended to match",
+    "zh": "505 种武器换用真实射程：坦克炮 2 到 4 公里，反坦克导弹 3 到 7 公里，视野和雷达同步放大"
+   },
+   {
+    "k": "i",
+    "en": "The five original maps are twice as long and twice as wide",
+    "zh": "原有五张地图长宽各扩大一倍"
+   },
+   {
+    "k": "i",
+    "en": "Slopes, building shadows and rivers redrawn for a stronger sense of depth",
+    "zh": "山坡明暗、楼房投影和水面重新绘制，立体感更强"
+   },
+   {
+    "k": "i",
+    "en": "Bigger buildings give better cover, from 60 to 76 per cent against direct fire",
+    "zh": "楼房越高大越能挡直射火力，减伤从六成到七成六"
+   },
+   {
+    "k": "i",
+    "en": "Battles load in about 2.5 seconds, down from 7.5",
+    "zh": "开战加载从 7.5 秒缩短到约 2.5 秒"
+   },
+   {
+    "k": "f",
+    "en": "Some roads ran straight through houses",
+    "zh": "修复部分道路穿过房屋的问题"
+   },
+   {
+    "k": "f",
+    "en": "Automatic and manual saves could interfere with each other",
+    "zh": "修复自动存档与手动存档同时进行时可能出错的问题"
+   },
+   {
+    "k": "i",
+    "en": "Battles saved in earlier versions cannot be continued. Campaign progress, decks and settings carry over",
+    "zh": "旧版本未打完的对局不能继续，战役进度、卡组和设置全部保留"
    }
   ]
  }

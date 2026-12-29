@@ -175,7 +175,14 @@ ${g.viewer.clips ? `<div class="picks clips" role="group" aria-label="${lang ===
   const hist = `<section class="history" id="history"><div class="history-head"><h2>${s(g.log.h)}</h2><p>${s(g.log.p)}</p></div>
 <div class="history-body"><nav class="hist-nav" aria-label="${s(P.history)}"><ol>${g.versions.map(v => `<li><a href="#${v.id}">${v.label ? `<b>${s(v.label)}</b> ` : ''}${s(v.title)}</a></li>`).join('')}</ol></nav>
 <ol class="hist">${g.versions.map(v => `<li id="${v.id}" class="${v.img ? '' : 'noimg'}"><p class="hist-when">${v.label ? `<b>${s(v.label)}</b> ` : ''}${time(v.date, lang)}${v.current ? ` <span class="cur">${s(P.current)}</span>` : ''}</p><h3>${s(v.title)}</h3><p class="hist-sum">${s(v.summary)}</p>${v.img ? `<figure>${zoom(v.img, s(v.title), '(max-width: 900px) 100vw, 55vw')}</figure>` : ''}<div class="notes">${notes(v)}</div></li>`).join('\n')}</ol></div></section>`
-  const mid = [viewer, slices, scarcity, people, clip].filter(Boolean), flow = []
+  // whole-city maps: pick a city, pick a landmark
+  const pinTag = q => { const at = ` style="--x:${q.x.toFixed(2)}%;--y:${q.y.toFixed(2)}%" class="atlas-pin${q.left ?? q.x > 86 ? ' flip' : ''}"`, has1 = q.shot && has(`assets/img/${g.slug}/city-${q.shot}.webp`)
+    return has1 ? `<button type="button"${at} data-shot="${q.shot}"><span>${s(q.name)}</span></button>` : `<p${at}><span>${s(q.name)}</span></p>` }
+  const shotTag = q => q.shot && has(`assets/img/${g.slug}/city-${q.shot}.webp`) ? `<figure class="shot" id="shot-${q.shot}">${img(`${g.slug}/city-${q.shot}`, s(q.name), { sizes: '(max-width: 900px) 100vw, 75vw' })}<figcaption>${s(q.name)}</figcaption></figure>` : ''
+  const atlas = g.atlas && `<section class="atlas"><div class="slices-head"><h2>${s(g.atlas.title)}</h2><p>${s(g.atlas.body)}</p></div>
+<div class="atlas-body"><div class="atlas-tabs" role="tablist" aria-label="${esc(s(g.atlas.title))}">${g.atlas.cities.map((c, i) => `<button type="button" role="tab" id="tab-${c.id}" aria-controls="city-${c.id}" aria-selected="${!i}"${i ? ' tabindex="-1"' : ''}><b>${s(c.name)}</b><span>${s(c.text)}</span></button>`).join('')}</div>
+<div class="atlas-panels">${g.atlas.cities.map(c => `<div class="atlas-panel" role="tabpanel" id="city-${c.id}" aria-labelledby="tab-${c.id}"><div class="atlas-map">${img(`${g.slug}/city-${c.id}`, s(g.atlas.alt).replace('%', s(c.name)), { sizes: '(max-width: 900px) 100vw, 75vw' })}${c.pins.map(pinTag).join('')}</div>${c.pins.map(shotTag).join('')}</div>`).join('')}<button type="button" class="atlas-back" hidden>${s(g.atlas.back)}</button></div></div></section>`
+  const mid = [atlas, viewer, slices, scarcity, people, clip].filter(Boolean), flow = []
   pillars.forEach((p, i) => { flow.push(p); if (i % 2 === 1 && mid.length) flow.push(mid.shift()) }); flow.push(...mid)
   const body = `<section class="g-hero" data-tone="${g.tone}">
 <div class="g-media" role="img" aria-label="${esc(s(g.hero.alt))}">${img(`${g.slug}/${g.hero.img}`, '', { eager: true, attrs: g.hero.depth ? depth(g.slug, g.hero.img) : '' })}</div>

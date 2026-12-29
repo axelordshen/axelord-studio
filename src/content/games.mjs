@@ -1,6 +1,7 @@
 // All page copy for the six games. Every number comes from the projects' own logs, docs or data files.
 // en is the default language, zh is Simplified Chinese. Version histories live next to this file as *.versions.json.
 import fs from 'node:fs'
+import { cities } from './cities.mjs'
 const read = n => JSON.parse(fs.readFileSync(new URL(n, import.meta.url), 'utf8'))
 const t = (en, zh) => ({ en, zh })
 
@@ -13,39 +14,44 @@ export const games = [
     name: t('Conflict 2028', '冲突2028'),
     genre: t('Real-time tactics with pause', '可暂停的即时战术'),
     line: t('Combine two formations, fill 28 card slots, and out-think an AI commander that earns and sees no more than you do.', '选两个专精，编满 28 张卡，和一个收入、视野都与你相同的 AI 指挥官斗智。'),
-    now: t('Version 0.4.3 plays on Windows, with an installer', '0.4.3 版，可在 Windows 上安装游玩'),
-    home: { video: 'conflict-river' },
+    now: t('Version 0.5.0 plays on Windows, with an installer', '0.5.0 版，可在 Windows 上安装游玩'),
+    home: { video: 'conflict-london' },
     hero: { img: 'keyart', depth: true, alt: t('An armoured column drives down to a river town at dusk while helicopters pass overhead', '黄昏时分，装甲纵队驶向河边小镇，直升机从上空掠过') },
     intro: t('A fictional war in 2028, seen from straight above. You bring the forces you chose, call them in when you can afford them, and pause whenever you need to think.', '架空的 2028 年，从正上方俯视的战场。部队由你亲手挑选，点数够了就呼叫进场，需要思考时随时暂停。'),
     facts: [
       [t('Sides', '势力'), t('Four, with five formations each', '四个，每个有五个专精')],
-      [t('Units', '单位'), t('342', '342 种')],
-      [t('Maps', '地图'), t('Five, built by hand', '五张，逐张手工制作')],
+      [t('Units', '单位'), t('346', '346 种')],
+      [t('Maps', '地图'), t('Eleven, six of them real cities', '十一张，其中六张是真实城市')],
       [t('Ways to play', '玩法'), t('Skirmish, ten missions, a twelve-zone campaign', '自由对战、十个单场任务、十二个战区的动态战役')],
       [t('Made with', '开发环境'), t('Godot 4.8 and C#', 'Godot 4.8 与 C#')],
       [t('Runs on', '运行平台'), t('Windows PC. The interface is in Chinese for now.', 'Windows 电脑，目前为中文界面。')],
     ],
     pillars: [
-      { img: 'station', title: t('Being seen and being hit are separate', '看得见和打得到是两回事'), body: t('How far away a unit is spotted depends on who is looking, what the target is doing and the ground it stands on. Woods halve that distance. Firing gives a position away for eight seconds. Hold V and the map shows what any point can see.', '多远能被发现，取决于谁在看、目标在做什么、站在什么地方。树林让距离减半，开火后会暴露 8 秒。按住 V，就能看到地图上任何一点的视野。'), alt: t('Tanks fire into a railway station while infantry fight inside', '坦克向火车站开火，步兵在站内交战') },
-      { img: 'database', whole: true, title: t('Know what you are bringing', '带什么上场，先看明白'), body: t('The unit database covers all 342 units: armour on each side, weak points, ammunition, and which formations field them, next to figures from the real world. All 274 vehicles and aircraft are 3D models you can turn with the mouse.', '单位百科收了全部 342 种单位：各面装甲、要害、弹药、哪些专精里有，旁边列着现实中的数据。274 种车辆和飞机都有 3D 模型，可以用鼠标转着看。'), alt: t('The database page for a tank, with its 3D model, weapons and armour diagram', '一款坦克的百科页，有 3D 模型、武器数据和装甲图') },
-      { img: 'crossing', title: t('Ground you can use and change', '能利用、也能改变的地形'), body: t('Park a tank behind a rise and only its turret shows. Keep a helicopter at 12 metres and a tree line hides it. Engineers dig trenches, lay mines, blow bridges and float new ones, and squads can still hold the ruins after a building falls.', '坦克停在坡后只露炮塔，直升机贴地 12 米能躲在树林后面。工兵可以挖战壕、布雷、炸桥、架浮桥；楼塌了，步兵还能守废墟。'), alt: t('Amphibious vehicles swim toward a beach, leaving wakes', '两栖车辆泅渡驶向滩头，身后拖着尾迹') },
-      { img: 'plan', title: t('Pause, plan, go', '暂停，画计划，出发'), body: t('Pause and draw a route for each group, with smoke, dismount points and fire missions along the way. Start them together, or have them arrive together and let the game work out who leaves first.', '暂停下来，给每队画好路线，在哪放烟、哪里下车、炮打哪里都能写进去。可以一起出发，也可以同时到达，谁先走由游戏来算。'), alt: t('A paused battle with planned routes drawn as dashed lines', '暂停的战场上，用虚线画出的各队行进路线') },
+      { img: 'luzhniki', title: t('Being seen and being hit are separate', '看得见和打得到是两回事'), body: t('How far away a unit is spotted depends on who is looking, what the target is doing and the ground it stands on. Woods halve that distance, and firing gives a position away for eight seconds. Weapons use their real ranges: a tank gun reaches two to four kilometres, so whoever sees first shoots first.', '多远能被发现，取决于谁在看、目标在做什么、站在什么地方。树林让距离减半，开火后会暴露 8 秒。武器都用真实射程，坦克炮能打两到四公里，谁先看见，谁就先开火。'), alt: t('Infantry hold a snowbound stadium in Moscow while armour closes in', '莫斯科的雪地里，步兵守着体育场，装甲车正在逼近') },
+      { img: 'unit-database', whole: true, title: t('Know what you are bringing', '带什么上场，先看明白'), body: t('The unit database covers all 346 units: armour on each side, weak points, ammunition, and which formations field them, next to figures from the real world. All 278 vehicles and aircraft are 3D models you can turn with the mouse.', '单位百科收了全部 346 种单位：各面装甲、要害、弹药、哪些专精里有，旁边列着现实中的数据。278 种车辆和飞机都有 3D 模型，可以用鼠标转着看。'), alt: t('The database page for a tank, with its 3D model, weapons and armour diagram', '一款坦克的百科页，有 3D 模型、武器数据和装甲图') },
+      { img: 'tower-bridge', title: t('Ground you can use and change', '能利用、也能改变的地形'), body: t('Park a tank behind a rise and only its turret shows. Keep a helicopter at 12 metres and a tree line hides it. Engineers dig trenches, lay mines, blow bridges and float new ones, and squads can still hold the ruins after a building falls.', '坦克停在坡后只露炮塔，直升机贴地 12 米能躲在树林后面。工兵可以挖战壕、布雷、炸桥、架浮桥；楼塌了，步兵还能守废墟。'), alt: t('Amphibious vehicles swim the Thames under smoke beside Tower Bridge', '烟幕掩护下，两栖车从塔桥旁泅渡泰晤士河') },
+      { img: 'plan-berlin', title: t('Pause, plan, go', '暂停，画计划，出发'), body: t('Pause and draw a route for each group, with smoke, dismount points and fire missions along the way. Start them together, or have them arrive together and let the game work out who leaves first.', '暂停下来，给每队画好路线，在哪放烟、哪里下车、炮打哪里都能写进去。可以一起出发，也可以同时到达，谁先走由游戏来算。'), alt: t('A paused battle in Berlin with planned routes drawn as dashed lines', '柏林战场暂停中，各队的行进路线用虚线画出') },
       { img: 'editor', title: t('Two formations, one battle group', '两个专精，一套卡组'), body: t('Every formation has a stated weak point. You combine two and fill 28 slots, choosing the variant, the transport and the weapons on every hardpoint. Leave out medium-range air defence if you like. The editor warns you, but it will not stop you.', '每个专精都写明了短板。选两个拼成一套，填满 28 个卡槽，型号、运兵车和每个挂点的弹药都自己定。缺中程防空也能上场，编辑器只提醒，不拦你。'), alt: t('The screen for choosing two of five formations', '五个专精任选两个的编组界面') },
-      { img: 'airport', title: t('An AI that gets no extras', '不开小灶的 AI'), body: t('The computer earns the same points per minute as you and knows only what its own units have scouted. A harder opponent is a better tactician. It never gets a bigger army for free.', '电脑每分钟拿到的点数和你一样，也只知道自己侦察到的情报，难度全靠打法拉开：更难的对手更会打仗，但不会凭空多出兵力。'), alt: t('Vehicles move between parked airliners at an airport terminal', '车辆在航站楼前停放的客机之间穿行') },
+      { img: 'peoples-square', title: t('An AI that gets no extras', '不开小灶的 AI'), body: t('The computer earns the same points per minute as you and knows only what its own units have scouted. A harder opponent is a better tactician. It never gets a bigger army for free.', '电脑每分钟拿到的点数和你一样，也只知道自己侦察到的情报，难度全靠打法拉开：更难的对手更会打仗，但不会凭空多出兵力。'), alt: t('A staff officer warns of enemies massing outside People’s Square in Shanghai', '上海人民广场外敌军聚集，参谋发来提醒') },
     ],
     viewer: {
       title: t('Turn them around', '转着看'),
-      body: t('Every vehicle and aircraft in the game, 274 of them across four sides, has a 3D model you can turn in the unit database and deck editor. Here are two from each side, made lighter for this page. Drag to rotate.', '四个势力的 274 种车辆和飞机，全都有了 3D 模型，在单位百科和卡组编辑器里都能转着看。这里每个势力放了两种，为网页做了瘦身，拖动即可旋转。'),
+      body: t('Every vehicle and aircraft in the game, 278 of them across four sides, has a 3D model you can turn in the unit database and deck editor. Here are two from each side, made lighter for this page. Drag to rotate.', '四个势力的 278 种车辆和飞机，全都有了 3D 模型，在单位百科和卡组编辑器里都能转着看。这里每个势力放了两种，为网页做了瘦身，拖动即可旋转。'),
       models: [{ id: 'tank', name: t('Type 99 tank', '99 式主战坦克') }, { id: 'fighter', name: t('J-20 fighter', '歼-20 战斗机') }, { id: 'helicopter', name: t('Apache helicopter', '阿帕奇直升机') }, { id: 'tiltrotor', name: t('Osprey tiltrotor', '鱼鹰倾转旋翼机') }, { id: 'felon', name: t('Su-57 fighter', '苏-57 战斗机') }, { id: 'airdefence', name: t('Pantsir air defence', '铠甲防空系统') }, { id: 'leopard', name: t('Leopard 2 tank', '豹 2 主战坦克') }, { id: 'carrier', name: t('Boxer carrier', '拳击手装甲车') }], kind: 'vehicle',
     },
+    atlas: {
+      title: t('Six cities, true to scale', '六座城市，按真实比例'),
+      body: t('Each map covers 16.4 by 12.3 km of a real city centre. Rivers, bridges, main roads and parks follow the real ones, and 81 landmarks stand in 3D, some of them enlarged or moved a little to fit. The war itself is fiction. Choose a city, then a landmark.', '每张地图取市中心 16.4 × 12.3 公里。河流、桥梁、主干道和公园照着真实城市铺设，81 座标志建筑都是立体的，少数为了摆得下、认得出，放大或挪动过。战争本身纯属虚构。选一座城市，再点一处地标。'),
+      alt: t('The whole map of % from above', '%全图俯瞰'), back: t('Back to the map', '回到地图'), cities,
+    },
     slices: {
-      title: t('Five places to fight over', '五处战场'),
+      title: t('Five more battlefields', '另外五处战场'),
       items: [
-        { img: 'river-clean', name: t('Hekou Town', '河口镇'), text: t('An autumn river valley. Whoever holds the bridges decides the pace.', '秋天的河谷，谁守住桥，谁就掌握节奏。') },
-        { img: 'desert-clean', name: t('Black Rock Oilfield', '黑石油田'), text: t('Open desert around a refinery town. Little cover, long shots.', '炼油小镇外是开阔荒漠，掩体少，射界长。') },
-        { img: 'port-clean', name: t('East Bay Harbor', '东湾港'), text: t('Container yards and docks. Amphibious vehicles can go round by sea.', '集装箱堆场和码头，两栖车能走海路绕后。') },
-        { img: 'v-build40', name: t('Jiangbei City', '江北城'), text: t('Nine by seven city blocks where tall buildings cut off sight.', '九乘七个街区，高楼挡住视线，只能逐楼争夺。') },
-        { img: 'airport', name: t('Yunling Airport', '云岭机场'), text: t('A long runway, and a terminal only infantry can take.', '跑道漫长开阔，航站楼却只能靠步兵拿下。') },
+        { img: 'map-river', name: t('Hekou Town', '河口镇'), text: t('An autumn river valley. Whoever holds the bridges decides the pace.', '秋天的河谷，谁守住桥，谁就掌握节奏。') },
+        { img: 'map-desert', name: t('Black Rock Oilfield', '黑石油田'), text: t('Open desert around a refinery town. Little cover, long shots.', '炼油小镇外是开阔荒漠，掩体少，射界长。') },
+        { img: 'map-port', name: t('East Bay Harbor', '东湾港'), text: t('Container yards and docks. Amphibious vehicles can go round by sea.', '集装箱堆场和码头，两栖车能走海路绕后。') },
+        { img: 'map-city', name: t('Jiangbei City', '江北城'), text: t('Block after block of towers that cut off sight. It is won one building at a time.', '街区连着街区，高楼挡住视线，只能逐楼争夺。') },
+        { img: 'map-airport', name: t('Yunling Airport', '云岭机场'), text: t('Two long, open runways, and terminals only infantry can take.', '两条跑道漫长开阔，航站楼却只能靠步兵拿下。') },
       ],
     },
     compare: { a: 'v-prototype', b: 'v-build38', la: t('Version 0.0.1', '0.0.1 版'), lb: t('Version 0.1.38', '0.1.38 版'), title: t('Hekou Town, then and now', '河口镇，今昔对比') },
@@ -59,7 +65,7 @@ export const games = [
     now: t('Version 13.0 runs on Windows', '13.0 版已可在 Windows 上运行'),
     home: { img: 'keyart', depth: true },
     hero: { img: 'storm', depth: true, alt: t('A tank fires on a wet riverside road under storm clouds', '乌云之下，坦克在湿滑的沿河公路上开火') },
-    intro: t('The sibling of Conflict 2028. Where that game goes deep on five battlefields, this one goes wide: 27 maps, four terrains, nine kinds of weather and light, and a workshop for drawing your own.', '冲突2028 的姊妹作。那一款把五处战场做深，这一款把战场做广：27 张地图、四种地貌、九种天气与时段，还能在工坊里自己画地图。'),
+    intro: t('The sibling of Conflict 2028. Where that game goes deep on eleven battlefields, this one goes wide: 27 maps, four terrains, nine kinds of weather and light, and a workshop for drawing your own.', '冲突2028 的姊妹作。那一款把十一处战场做深，这一款把战场做广：27 张地图、四种地貌、九种天气与时段，还能在工坊里自己画地图。'),
     facts: [
       [t('Sides', '阵营'), t('Four, with five specializations each', '四个，每个有五个专精')],
       [t('Units', '单位'), t('327', '327 种')],
