@@ -127,7 +127,7 @@ export const games = [
   {
     slug: 'ai-characters', theme: 'cast', temper: 4, tone: 'light',
     log: { h: t('Campus notices', '园区公告'), p: t('Every update, as pinned to the campus notice board. Select a picture to enlarge it.', '贴在园区公告栏上的历次更新。点按图片可以放大。') },
-    name: t('AI Characters', 'AI 虚拟角色'),
+    name: t('AI Girls Campus', 'AI 少女家园'),
     genre: t('Unofficial fan life sim', '非官方同人生活模拟'),
     line: t('Thirteen characters inspired by AI models share a campus where they work, rest and wander about.', '十三位以 AI 模型为灵感的角色，在同一座园区里工作、休息、四处走动。'),
     now: t('The first playable version is ready', '首个可玩版本已完成'),

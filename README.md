@@ -30,4 +30,4 @@ The mark is a downward axe blade that reads as an A, split by one 20 degree cut.
 
 ## Third-party work
 
-Grenze, Alegreya Sans and Noto Serif SC are used under the SIL Open Font License. three.js and meshoptimizer are used under the MIT License. Game names, art and text belong to Axelord Studio. AI Characters is an unofficial, non-commercial fan work; product names belong to their owners.
+Grenze, Alegreya Sans and Noto Serif SC are used under the SIL Open Font License. three.js and meshoptimizer are used under the MIT License. Game names, art and text belong to Axelord Studio. AI Girls Campus is an unofficial, non-commercial fan work; product names belong to their owners.

@@ -39,7 +39,7 @@ export const site = {
     p: t('Questions, playtest offers, press or collaboration: one address reaches the team that makes the games.', '提问、试玩、媒体或合作，都写到同一个邮箱，收信的就是我们的开发团队。'),
     place: t('San Jose, California', '美国加州圣何塞'),
   },
-  foot: t('Conflict 2028 and Assault 2028 are works of fiction. Axe of Command is an invented story that borrows people and places from the Three Kingdoms period. AI Characters is an unofficial, non-commercial fan work and is not affiliated with the companies behind the AI models. Much of the art on this site was made with image models and finished by hand.', '冲突2028 与突袭2028 均为虚构作品。汉末·授钺借用三国时期的人物和地名，剧情为架空创作。AI 虚拟角色是非官方、非商业的同人作品，与相关 AI 模型的公司没有关联。本站许多画面由图像模型生成，再经人工修整。'),
+  foot: t('Conflict 2028 and Assault 2028 are works of fiction. Axe of Command is an invented story that borrows people and places from the Three Kingdoms period. AI Girls Campus is an unofficial, non-commercial fan work and is not affiliated with the companies behind the AI models. Much of the art on this site was made with image models and finished by hand.', '冲突2028 与突袭2028 均为虚构作品。汉末·授钺借用三国时期的人物和地名，剧情为架空创作。AI 少女家园是非官方、非商业的同人作品，与相关 AI 模型的公司没有关联。本站许多画面由图像模型生成，再经人工修整。'),
   page: {
     back: t('All games', '全部游戏'), facts: t('At a glance', '基本信息'), history: t('Version history', '版本历史'),
     kinds: { n: t('New', '新增内容'), i: t('Improved', '体验优化'), f: t('Fixed', '问题修复'), p: t('In the making', '正在筹备') }, current: t('Current version', '当前版本'),
