@@ -115,7 +115,7 @@ ${h.concept ? `<p class="world-note">${s(site.concept)}</p>` : ''}
 </article>`
   }
   const all = games.flatMap((g, gi) => g.versions.map((v, i) => ({ g, v, k: `${v.date}-${String(i).padStart(2, '0')}-${9 - gi}` }))).sort((a, b) => a.k < b.k ? 1 : -1)
-  const LOG_ORDER = ['shouyue', 'daoxin', 'conflict-2028', 'ai-characters', 'assault-2028', 'g2']
+  const LOG_ORDER = games.map(g => g.slug)
   // interleave: newest day first, and within a day newest version of each game first
   const seen = {}; all.forEach(e => { const n = `${e.v.date}${e.g.slug}`; e.r = seen[n] = (seen[n] ?? 0) + 1 }); all.sort((a, b) => a.v.date === b.v.date ? a.r - b.r || LOG_ORDER.indexOf(a.g.slug) - LOG_ORDER.indexOf(b.g.slug) : a.v.date < b.v.date ? 1 : -1)
   const entry = ({ g, v }, i) => `<li class="entry t${g.temper}${i >= 10 ? ' more' : ''}" data-game="${g.slug}"${v.img ? ` data-img="${ver(`assets/img/${g.slug}/${v.img}${has(`assets/img/${g.slug}/${v.img}-s.webp`) ? '-s' : ''}.webp`)}"` : ''}>
