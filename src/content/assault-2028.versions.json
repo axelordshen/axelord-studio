@@ -323,7 +323,7 @@
    "en": "V5.0–V5.5",
    "zh": "V5.0–V5.5"
   },
-  "img": "snow",
+  "img": "v-v5",
   "title": {
    "en": "Snow, sand and a map workshop",
    "zh": "雪原、荒漠和地图工坊"
@@ -571,8 +571,8 @@
    "zh": "新的大地，更清爽的画面"
   },
   "summary": {
-   "en": "Three rounds of visual work rebuilt the ground, the towns and the battle interface. This is the current version.",
-   "zh": "连续三轮美术改造，重做了地表、城镇和战斗界面。这是目前的版本。"
+   "en": "Three rounds of visual work rebuilt the ground, the towns and the battle interface.",
+   "zh": "连续三轮美术改造，重做了地表、城镇和战斗界面。"
   },
   "points": [
    {
@@ -590,6 +590,131 @@
    {
     "en": "A rebuilt harbour with container yards, and denser forests",
     "zh": "重做港口和集装箱堆场，树林也更有层次"
+   }
+  ]
+ },
+ {
+  "id": "v11-0",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V11.0",
+   "zh": "V11.0"
+  },
+  "img": "v-v11",
+  "title": {
+   "en": "Streets that look lived in",
+   "zh": "更像样的街道"
+  },
+  "summary": {
+   "en": "Five rounds of screenshots, critique and changes, plus two bugs that earlier versions had only half fixed.",
+   "zh": "连续五轮截图、点评和修改，还补好了两处之前没有修彻底的毛病。"
+  },
+  "points": [
+   {
+    "en": "Trees no longer grow through roofs, neighbouring buildings differ, and shadows follow each building’s outline",
+    "zh": "树不再长到屋顶上，相邻的楼不再重样，影子也贴合楼的轮廓"
+   },
+   {
+    "en": "Town streets get kerbs, and crossings appear only at junctions",
+    "zh": "城镇有了路缘，斑马线只出现在路口"
+   },
+   {
+    "en": "Destroyers keep a safe distance from the shore and no longer run onto docks",
+    "zh": "驱逐舰与岸边保持安全距离，不会再压上码头"
+   },
+   {
+    "en": "The battle report poster now has words: the result, a map of the fighting, a score curve and the three best units",
+    "zh": "战报海报终于有了文字：胜负、交火热力图、积分曲线和前三名功勋单位"
+   }
+  ]
+ },
+ {
+  "id": "v12-0",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V12.0",
+   "zh": "V12.0"
+  },
+  "img": "v-v12",
+  "title": {
+   "en": "Ten times the ground",
+   "zh": "战场扩大十倍"
+  },
+  "summary": {
+   "en": "Every map now covers about ten times its old area, so armies have room to go around instead of meeting at once.",
+   "zh": "每张地图的面积扩大到原来的约十倍，部队有了迂回的空间，不会一开局就撞在一起。"
+  },
+  "points": [
+   {
+    "en": "Objectives are marked on the battlefield itself, not only on the small map",
+    "zh": "据点直接标在战场上，不用再去小地图里找"
+   },
+   {
+    "en": "Infantry can enter every building, and a doorway icon shows where they will go",
+    "zh": "所有楼房步兵都能进驻，鼠标移上去会显示进入图标"
+   },
+   {
+    "en": "More units to call in each battle. Losses become available again after a delay",
+    "zh": "每局可用的单位更多，阵亡后过一段时间恢复名额"
+   },
+   {
+    "en": "Click a unit card several times to send several at once, and right-click to send fewer",
+    "zh": "连点兵牌一次派出多个，右键减少"
+   },
+   {
+    "en": "Each weapon draws its own range in its own colour",
+    "zh": "每种武器用不同颜色标出射程"
+   },
+   {
+    "en": "Play to a score of 1,000 to 5,000, and switch strategic support off if you prefer",
+    "zh": "胜利分数可选 1000 到 5000 五档，战略支援也可以关掉"
+   }
+  ]
+ },
+ {
+  "id": "v13-0",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V13.0",
+   "zh": "V13.0"
+  },
+  "img": "staging",
+  "title": {
+   "en": "Seventy new units, and time to plan",
+   "zh": "新增七十种单位，开局先排兵"
+  },
+  "summary": {
+   "en": "Seventy new units bring the total to 327, and the opening seconds become a time to plan. This is the current version.",
+   "zh": "新增 70 种单位，总数达到 327；开局的几十秒，用来排兵布阵。这是目前的版本。"
+  },
+  "points": [
+   {
+    "en": "Place units as blue outlines during the 30-second preparation. They set off from your side when the battle starts",
+    "zh": "30 秒准备时间里，先用蓝色虚影摆好位置，开战后部队再从己方出发"
+   },
+   {
+    "en": "Pick a vehicle from your own deck for each infantry squad to ride in",
+    "zh": "给每队步兵从自己的卡组里挑一辆车搭乘"
+   },
+   {
+    "en": "Advance together: tanks lead, infantry follow, scouts cover the sides, and artillery stays behind",
+    "zh": "“协同推进”：坦克在前，步兵跟上，侦察护住两翼，炮兵殿后"
+   },
+   {
+    "en": "Click an enemy unit you can see to read its details",
+    "zh": "点一下看得见的敌方单位，就能查看它的资料"
+   },
+   {
+    "en": "Vehicles that carry drones can now launch them, and open country has more buildings to fight over",
+    "zh": "车上带无人机的单位现在真的能放飞，空旷地带也多了可以争夺的建筑"
+   },
+   {
+    "en": "Supply trucks now go looking for units that need repairs or ammunition. You can switch this off",
+    "zh": "补给卡车会自己去找需要维修或补弹的单位，也可以关掉"
+   },
+   {
+    "en": "Opens with the studio’s key art",
+    "zh": "开场换成工作室的主视觉"
    }
   ]
  }

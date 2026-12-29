@@ -2,7 +2,10 @@
  {
   "id": "prototype",
   "date": "2026-12-23",
-  "label": null,
+  "label": {
+   "en": "V0.0.1",
+   "zh": "V0.0.1"
+  },
   "img": "v-prototype",
   "title": {
    "en": "First playable prototype",
@@ -30,7 +33,10 @@
  {
   "id": "air-and-decks",
   "date": "2026-12-23",
-  "label": null,
+  "label": {
+   "en": "V0.0.2–0.0.7",
+   "zh": "V0.0.2–0.0.7"
+  },
   "img": "v-air",
   "title": {
    "en": "Aircraft and the battle group editor",
@@ -62,7 +68,10 @@
  {
   "id": "war2028",
   "date": "2026-12-23",
-  "label": null,
+  "label": {
+   "en": "V0.0.8–0.0.14",
+   "zh": "V0.0.8–0.0.14"
+  },
   "img": "v-blackrock",
   "title": {
    "en": "Named war2028, with a second map",
@@ -90,7 +99,10 @@
  {
   "id": "unit-art",
   "date": "2026-12-24",
-  "label": null,
+  "label": {
+   "en": "V0.0.15–0.0.16",
+   "zh": "V0.0.15–0.0.16"
+  },
   "img": "v-unitart",
   "title": {
    "en": "334 units redrawn, first Windows build",
@@ -118,7 +130,10 @@
  {
   "id": "godot",
   "date": "2026-12-24",
-  "label": null,
+  "label": {
+   "en": "V0.0.17",
+   "zh": "V0.0.17"
+  },
   "img": "v-godot",
   "title": {
    "en": "Rebuilt in Godot",
@@ -146,7 +161,10 @@
  {
   "id": "five-maps",
   "date": "2026-12-24",
-  "label": null,
+  "label": {
+   "en": "V0.0.18–0.0.19",
+   "zh": "V0.0.18–0.0.19"
+  },
   "img": "v-harbor",
   "title": {
    "en": "Harbor, city and airport maps",
@@ -178,7 +196,10 @@
  {
   "id": "infantry",
   "date": "2026-12-24",
-  "label": null,
+  "label": {
+   "en": "V0.0.20",
+   "zh": "V0.0.20"
+  },
   "img": "v-station",
   "title": {
    "en": "Infantry overhaul and fights inside buildings",
@@ -214,7 +235,10 @@
  {
   "id": "campaign",
   "date": "2026-12-24",
-  "label": null,
+  "label": {
+   "en": "V0.0.21",
+   "zh": "V0.0.21"
+  },
   "img": "v-engineers",
   "title": {
    "en": "Campaign, missions and engineers",
@@ -250,7 +274,10 @@
  {
   "id": "command",
   "date": "2026-12-24",
-  "label": null,
+  "label": {
+   "en": "V0.0.22–0.0.24",
+   "zh": "V0.0.22–0.0.24"
+  },
   "img": "v-plan",
   "title": {
    "en": "Battle plans, jamming and the firing range",
@@ -286,7 +313,10 @@
  {
   "id": "squads",
   "date": "2026-12-25",
-  "label": null,
+  "label": {
+   "en": "V0.1.1",
+   "zh": "V0.1.1"
+  },
   "img": "v-squads",
   "title": {
    "en": "Soldiers drawn one by one, fire and smoke",
@@ -319,8 +349,8 @@
   "id": "build-38",
   "date": "2026-12-25",
   "label": {
-   "en": "Builds 38 and 39",
-   "zh": "第 38、39 版"
+   "en": "V0.1.2–0.1.39",
+   "zh": "V0.1.2–0.1.39"
   },
   "img": "v-build38",
   "title": {
@@ -349,8 +379,8 @@
     "zh": "战役地图有了前线，复盘多了阵亡热度图"
    },
    {
-    "en": "Build 39 cleans up shrubs, roads, shadows and airliner colours, and keeps build 38 saves working",
-    "zh": "第三十九版修整灌木、公路、楼影和客机颜色，第三十八版的存档还能接着打"
+    "en": "Version 0.1.39 cleans up shrubs, roads, shadows and airliner colours, and keeps 0.1.38 saves working",
+    "zh": "0.1.39 版修整灌木、公路、楼影和客机颜色，0.1.38 版的存档还能接着打"
    }
   ]
  },
@@ -358,8 +388,8 @@
   "id": "build-40",
   "date": "2026-12-25",
   "label": {
-   "en": "Build 40",
-   "zh": "第 40 版"
+   "en": "V0.1.40–0.1.41",
+   "zh": "V0.1.40–0.1.41"
   },
   "img": "v-build40",
   "title": {
@@ -392,7 +422,10 @@
  {
   "id": "installer",
   "date": "2026-12-27",
-  "label": null,
+  "label": {
+   "en": "V0.2.0",
+   "zh": "V0.2.0"
+  },
   "img": null,
   "title": {
    "en": "An installer for other computers",
@@ -424,7 +457,10 @@
  {
   "id": "models-3d",
   "date": "2026-12-27",
-  "label": null,
+  "label": {
+   "en": "V0.3.0",
+   "zh": "V0.3.0"
+  },
   "img": "stand-fighter",
   "title": {
    "en": "Units you can turn around",
@@ -450,6 +486,115 @@
    {
     "en": "A Boxer carrier and an Apache from the first trial are in too. The United States is next",
     "zh": "先前试做的拳击手和阿帕奇也放了进去，接下来做美国"
+   }
+  ]
+ },
+ {
+  "id": "v0-4-0",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.4.0",
+   "zh": "V0.4.0"
+  },
+  "img": "four-sides",
+  "title": {
+   "en": "Every vehicle and aircraft in 3D",
+   "zh": "所有车辆和飞机都有了 3D 模型"
+  },
+  "summary": {
+   "en": "The United States, Russia and the European Union catch up with China. All 274 vehicles and aircraft in the game can now be turned around.",
+   "zh": "美国、俄罗斯和欧盟补齐了模型。游戏里的 274 种车辆和飞机，现在全都能转着看。"
+  },
+  "points": [
+   {
+    "en": "67 American, 61 Russian and 85 European models join the 61 Chinese ones",
+    "zh": "新增美国 67 种、俄罗斯 61 种、欧盟 85 种，加上原有的中国 61 种"
+   },
+   {
+    "en": "Rotors rebuilt on seven Chinese helicopters, so the blades are straight and evenly spaced",
+    "zh": "七种中国直升机重做旋翼，桨叶平直，间隔均匀"
+   },
+   {
+    "en": "Surface detail on the earlier models was lit upside down, and has been turned the right way up",
+    "zh": "早先的模型表面凹凸受光上下颠倒，这次全部翻正"
+   },
+   {
+    "en": "Tall vehicles with masts or radars now fit on the display stand",
+    "zh": "带桅杆、架雷达的高车，在展台里也能完整显示"
+   },
+   {
+    "en": "Fixed a crash that could happen when quitting after viewing a ground vehicle",
+    "zh": "修好一处毛病：看过地面车辆的模型再退出游戏，可能会崩溃"
+   }
+  ]
+ },
+ {
+  "id": "v0-4-1",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.4.1",
+   "zh": "V0.4.1"
+  },
+  "img": "opening",
+  "title": {
+   "en": "A new opening",
+   "zh": "新的开场"
+  },
+  "summary": {
+   "en": "The game now opens on the studio’s key art: light spills down the cut in the great axe, the sky brightens, and the cut splits to show the main menu.",
+   "zh": "游戏以工作室的主视觉开场：光从巨刃的切口泻下，天色渐亮，切口裂开，露出主界面。"
+  },
+  "points": [
+   {
+    "en": "Lasts just over three seconds, plays once each time the game starts, and any key skips it",
+    "zh": "三秒多，每次启动只播一次，按任意键跳过"
+   },
+   {
+    "en": "Starts at full size instead of opening a small window first",
+    "zh": "一打开就是全屏或最大化，不再先出一个小窗口"
+   },
+   {
+    "en": "The installer now checks every new file before replacing the old version, so cancelling halfway leaves the old one playable",
+    "zh": "安装程序先核对完所有新文件，再一次换上；装到一半取消，原来的版本还能玩"
+   },
+   {
+    "en": "In a city battle at 1920 × 1080, AMD integrated graphics averaged 31 frames per second in our test",
+    "zh": "1920×1080 的城市战斗实测，AMD 处理器自带的集成显卡平均 31 帧"
+   }
+  ]
+ },
+ {
+  "id": "v0-4-2",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.4.2",
+   "zh": "V0.4.2"
+  },
+  "img": "supply-truck",
+  "title": {
+   "en": "Supply trucks that work on their own",
+   "zh": "补给车自己会干活"
+  },
+  "summary": {
+   "en": "With no orders, a truck now drives up behind nearby units that are damaged or short of ammunition, restocks them, and goes back for more. This is the current version.",
+   "zh": "没有命令时，补给车会自己开到附近缺弹、受伤的部队背后补给，快空了再回去装。这是目前的版本。"
+  },
+  "points": [
+   {
+    "en": "It follows when the front moves forward, and stays out of ground the enemy can see and hit",
+    "zh": "部队往前推，它会跟上；敌人看得见、打得着的地方，它不去"
+   },
+   {
+    "en": "Your orders always come first. Switch it on or off for one truck, or for all of them in the settings",
+    "zh": "你的命令永远优先；可以单独开关某一辆，也可以在设置里统一开关"
+   },
+   {
+    "en": "Across 300 test battles, 3 percent of the trucks working on their own were lost",
+    "zh": "300 局测试对战里，自动补给的车只损失了 3%"
+   },
+   {
+    "en": "Trucks that arrive carrying infantry stay with their squad unless you say otherwise",
+    "zh": "跟着步兵一起来的卡车默认留在原队，除非你另有安排"
    }
   ]
  }

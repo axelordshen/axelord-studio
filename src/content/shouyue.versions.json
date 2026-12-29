@@ -129,5 +129,338 @@
     "zh": "战斗、领土争夺和跨城运粮以后再加"
    }
   ]
+ },
+ {
+  "id": "thirty-five-powers",
+  "date": "2026-12-28",
+  "label": null,
+  "img": "palace",
+  "title": {
+   "en": "Thirty-five powers, one map",
+   "zh": "三十五方，同在一张图上"
+  },
+  "summary": {
+   "en": "The map opens up, and towns begin to grow, burn and recover.",
+   "zh": "天下舆图铺开，城镇开始生长、焚毁和重建。"
+  },
+  "points": [
+   {
+    "en": "35 powers and 300 places: cities, county towns, passes, harbours and resources",
+    "zh": "35 方势力、300 处地点：城池、县镇、关隘、港渡和资源点"
+   },
+   {
+    "en": "Five years of farms, houses and markets took Jiangling from 42,000 people to 102,000 in our test",
+    "zh": "实测中，江陵靠五年农田、民居和市集，从 4.2 万人长到 10.2 万人"
+   },
+   {
+    "en": "A capital is a separate choice. Its hall can rise from a lord’s house to an imperial palace",
+    "zh": "都城要单独选定，中枢可以从主公府一路升到皇城"
+   },
+   {
+    "en": "From Jiangling to Xiangyang, the road takes 5 days and is easily seen; the hills take 15 and usually hide you",
+    "zh": "江陵到襄阳，走官道 5 天，容易被发现；翻山 15 天，多半能瞒过去"
+   }
+  ]
+ },
+ {
+  "id": "officials",
+  "date": "2026-12-28",
+  "label": null,
+  "img": "officers",
+  "title": {
+   "en": "Officials with minds of their own",
+   "zh": "各有主意的官员"
+  },
+  "summary": {
+   "en": "Every town gets people to run it, and they start asking for things.",
+   "zh": "每座城都有人管了，他们也开始提要求。"
+  },
+  "points": [
+   {
+    "en": "Appoint a court and local officials, and choose which towns to run yourself",
+    "zh": "任命朝官和地方官，哪些城亲自管由你定"
+   },
+   {
+    "en": "A town that outgrows the capital asks to keep taxes and raise its own militia",
+    "zh": "长得比都城还大的城，会上书请求留税、自募乡兵"
+   },
+   {
+    "en": "Compare three replies nine years ahead before you sign one. Agreeing to everything left the court with little control in our test",
+    "zh": "批复前可以先看三种答复九年后的结果；实测中，全部答应会让朝廷几乎失去控制"
+   },
+   {
+    "en": "One calendar for the whole map, from a single day to a full year at a time",
+    "zh": "天下同历，可以推进一天，也可以直接过一年"
+   }
+  ]
+ },
+ {
+  "id": "war",
+  "date": "2026-12-28",
+  "label": null,
+  "img": "world-war",
+  "title": {
+   "en": "The whole map goes to war",
+   "zh": "烽火天下"
+  },
+  "summary": {
+   "en": "Thirty-two rulers recruit, march, besiege and make peace on their own.",
+   "zh": "32 方诸侯各自征兵、行军、围城、议和。"
+  },
+  "points": [
+   {
+    "en": "Armies of up to four divisions, each with its own commander, guards and grain",
+    "zh": "一支军团最多四部，各有领兵的人、亲兵和军粮"
+   },
+   {
+    "en": "Take Xiangyang in 15 days, and lose Jiangling behind you if no one goes back to help",
+    "zh": "15 天拿下襄阳；要是没人回援，身后的江陵就丢了"
+   },
+   {
+    "en": "Lose your capital and the court moves. Lose every town and you can still watch the rest",
+    "zh": "丢了都城会迁都，丢光城池还能继续观战"
+   }
+  ]
+ },
+ {
+  "id": "v0-3-v0-5",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.3–V0.5",
+   "zh": "V0.3–V0.5"
+  },
+  "img": "parade",
+  "title": {
+   "en": "Scouts, secrets and soldiers",
+   "zh": "斥候、密奏和兵阵"
+  },
+  "summary": {
+   "en": "Enemy strength is hidden, officers write in private, and your army finally has faces.",
+   "zh": "敌情看不见了，将领会递密奏，你的军队也终于有了模样。"
+  },
+  "points": [
+   {
+    "en": "Scout reports are good for thirty days, and do not follow what the enemy does next",
+    "zh": "斥候的回报有效三十天，不会跟着敌军实时更新"
+   },
+   {
+    "en": "A garrison officer asks to bring his family from the capital. Six replies, or send someone to check first",
+    "zh": "镇守的郡尉请求把家眷接出都城：六种批复，也可以先派人查访"
+   },
+   {
+    "en": "Marches can pass through several towns, wait for grain or change plans on the way",
+    "zh": "行军可以途经多座城，半路候粮、改道"
+   },
+   {
+    "en": "Walk around your army as 3D figures, then try a five-round drill to protect ten grain carts",
+    "zh": "军队以三维兵偶列阵，可以转着看；还有五轮护粮演练，守住十辆粮车"
+   }
+  ]
+ },
+ {
+  "id": "v0-6-v0-7",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.6–V0.7",
+   "zh": "V0.6–V0.7"
+  },
+  "img": "freight-road",
+  "title": {
+   "en": "Follow the grain",
+   "zh": "跟着粮车走"
+  },
+  "summary": {
+   "en": "Grain moves on real carts along real routes, and somebody may be waiting for it.",
+   "zh": "粮食要靠车一程一程运，路上可能有人等着。"
+  },
+  "points": [
+   {
+    "en": "Send more guards while a convoy is on the road, if it is still far enough away",
+    "zh": "粮队在路上时，只要还来得及，就可以加派护卫"
+   },
+   {
+    "en": "Set an ambush when scouts find an enemy convoy",
+    "zh": "斥候发现敌方粮队，可以出兵截粮"
+   },
+   {
+    "en": "Every load is accounted for: used on the way, stolen, turned back or delivered",
+    "zh": "每一批粮都有账：途中损耗、被劫、折返、入仓"
+   },
+   {
+    "en": "Look back at any delivery as a 3D scene, by road, hill or river",
+    "zh": "每次运粮都能用三维场景回看，官道、山道、水路各不相同"
+   }
+  ]
+ },
+ {
+  "id": "v0-8-v0-9",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.8–V0.9",
+   "zh": "V0.8–V0.9"
+  },
+  "img": "v-map",
+  "title": {
+   "en": "A clearer map, a calmer countryside",
+   "zh": "看得清的舆图，安得下的百姓"
+  },
+  "summary": {
+   "en": "The map and its buttons are redrawn, and towns gain two ways to settle unrest.",
+   "zh": "舆图和界面重新绘制，城里多了两种安民的办法。"
+  },
+  "points": [
+   {
+    "en": "Three map layers: key places, military reports, and the land itself",
+    "zh": "舆图分三层：要地、军情、山川"
+   },
+   {
+    "en": "Open the granary to calm people, or patrol the roads to protect convoys. Each has a cost",
+    "zh": "开仓赈济能安抚民心，沿路巡防能护住粮队，各有代价"
+   },
+   {
+    "en": "Other rulers can be allowed to do the same. The option starts switched off",
+    "zh": "也可以让各方诸侯照此行事，这个选项默认关闭"
+   }
+  ]
+ },
+ {
+  "id": "v0-10-v0-12",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.10–V0.12",
+   "zh": "V0.10–V0.12"
+  },
+  "img": "vanguard",
+  "title": {
+   "en": "Advisers, budgets and the vanguard",
+   "zh": "谋士、军费和先锋"
+  },
+  "summary": {
+   "en": "Three kinds of decision between leaving home and reaching the enemy.",
+   "zh": "从出兵到接战，多了三种要拿主意的事。"
+  },
+  "points": [
+   {
+    "en": "An adviser can offer one plan for the whole campaign: raise spirits, march faster, or feign an attack",
+    "zh": "随军谋士整趟出征只能献一策：犒军、疾行或佯攻"
+   },
+   {
+    "en": "Set how much money to hold back for wages before officers may spend it",
+    "zh": "定好先留多少俸金，剩下的才准军务动用"
+   },
+   {
+    "en": "Choose which division leads the next fight, to strike harder or to shield the rest",
+    "zh": "决定下一仗由哪一部打先锋，是猛攻还是掩护"
+   }
+  ]
+ },
+ {
+  "id": "v0-13-v0-14",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.13–V0.14",
+   "zh": "V0.13–V0.14"
+  },
+  "img": "bastion",
+  "title": {
+   "en": "Holding the walls",
+   "zh": "守得住城"
+  },
+  "summary": {
+   "en": "Defenders get their own orders, and your guards can step in for the front line.",
+   "zh": "守军有了自己的军令，亲兵也能替前锋分担。"
+  },
+  "points": [
+   {
+    "en": "Hold fast to save your garrison, or set barriers to cost the attacker more. Both need days to prepare",
+    "zh": "固守能保全守军，拒马能多伤来敌，都要提前几天准备"
+   },
+   {
+    "en": "In one test at Xinye, holding fast meant 197 fewer losses",
+    "zh": "一次实测里，新野固守少损 197 人"
+   },
+   {
+    "en": "Towns on the map show their size, rank and damage",
+    "zh": "舆图上的城，看得出规模、品级和损毁"
+   }
+  ]
+ },
+ {
+  "id": "v0-15-v0-16",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.15–V0.16",
+   "zh": "V0.15–V0.16"
+  },
+  "img": "clash",
+  "title": {
+   "en": "Look back at the battle",
+   "zh": "回看每一场交锋"
+  },
+  "summary": {
+   "en": "Battles that have been decided can be watched as a 3D replay, and two new ledgers warn you before grain or wages run out.",
+   "zh": "打完的仗可以用三维画面回看，粮和俸金快见底时，账簿会提前告诉你。"
+  },
+  "points": [
+   {
+    "en": "Three cameras, slow motion and pause. The formation follows the orders you gave",
+    "zh": "三个镜头，可以慢放和暂停，阵形会照你下的军令变化"
+   },
+   {
+    "en": "What you did not scout stays unknown, even in the replay",
+    "zh": "没侦察到的敌情，回看时也不会告诉你"
+   },
+   {
+    "en": "A granary warning looks three months ahead and names the nearest town that could help",
+    "zh": "守粮预警往前看三个月，并列出能救急的邻城"
+   },
+   {
+    "en": "A month-by-month wage ledger shows what one more recruit would cost by the end of the year",
+    "zh": "逐月俸账能算出：现在多征一次兵，年底会欠多少俸"
+   },
+   {
+    "en": "Zoom in and the map shows passes and harbours as small models",
+    "zh": "舆图放大后，能看到关隘和港口的缩景"
+   }
+  ]
+ },
+ {
+  "id": "v0-17-v0-21",
+  "date": "2026-12-28",
+  "label": {
+   "en": "V0.17–V0.21",
+   "zh": "V0.17–V0.21"
+  },
+  "img": "granaries",
+  "title": {
+   "en": "Buy it, send it, or let them decide",
+   "zh": "买粮、调粮，或者交给他们"
+  },
+  "summary": {
+   "en": "Five versions about one question: how do you feed a garrison without starving the town next door? This is the current version.",
+   "zh": "五个版本，只解决一个问题：怎样养活一座城的守军，又不让隔壁断粮。这是目前的版本。"
+  },
+  "points": [
+   {
+    "en": "Towns have a grain market with a price and a limit. Each can buy once in thirty days",
+    "zh": "各城有了军市，有价钱，也有限量，每城三十天只能买一次"
+   },
+   {
+    "en": "Send small loads of 100 to 2,400 measures, and see what both towns will have left before the cart leaves",
+    "zh": "分批调粮，每趟 100 到 2,400 石，发车前就能看到两座城各剩多少"
+   },
+   {
+    "en": "Compare every neighbouring granary for the same load. The nearest is not always the one that can spare it",
+    "zh": "同一车粮，可以比较所有邻仓：最近的那座，不一定匀得出来"
+   },
+   {
+    "en": "Hand relief over to your commander, who buys locally when that is clearly cheaper. It starts switched off",
+    "zh": "也可以交给都督代办，本地买粮明显更便宜时就不派车；这一项默认关闭"
+   },
+   {
+    "en": "Ten harbours now sit at the water’s edge when you zoom in",
+    "zh": "舆图放大后，十处港口有了临水的泊位"
+   }
+  ]
  }
 ]
