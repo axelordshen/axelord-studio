@@ -675,7 +675,6 @@
    "en": "Taking a city is half the work. The other half is who will stand on its walls tomorrow.",
    "zh": "取城只是一半，另一半是明日由谁来守。"
   },
-  "current": true,
   "points": [
    {
     "k": "n",
@@ -706,6 +705,316 @@
     "k": "n",
     "en": "Grain carts in 3D on the training ground",
     "zh": "校场可看三维粮车行进"
+   }
+  ]
+ },
+ {
+  "id": "v0-34-v0-38",
+  "date": "2026-12-29",
+  "label": {
+   "en": "V0.34–V0.38",
+   "zh": "V0.34–V0.38"
+  },
+  "img": "realm",
+  "title": {
+   "en": "The realm on one map",
+   "zh": "疆域图成"
+  },
+  "summary": {
+   "en": "One sheet shows which cities can still reach the capital, and what breaks if one of them falls.",
+   "zh": "一图在案，哪些城仍通都城，失了哪一城会断道，都看得明白。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "A map of the realm for every power: open roads, cut-off cities and places under attack",
+    "zh": "疆域图：查看各方通都的道路、被隔断的飞地和受攻的城池"
+   },
+   {
+    "k": "n",
+    "en": "What if it falls? Mark a city lost or taken and see which roads break or reconnect",
+    "zh": "形胜推演：假设某城失守或收复，看哪些道路断开、哪些重新接通"
+   },
+   {
+    "k": "n",
+    "en": "Watch over new conquests: garrison, public mood, grain and approaching enemies in one list",
+    "zh": "新城固守：新得之城的守军、民心、存粮和来敌列在一处"
+   },
+   {
+    "k": "n",
+    "en": "Plan a relief march in stages, with the grain at every stop checked beforehand",
+    "zh": "接防：援军可分段行进，沿途各城的粮账先行核对"
+   },
+   {
+    "k": "i",
+    "en": "On the training ground, carts travel in column and their drivers settle after they stop",
+    "zh": "校场粮车可以列队行进，停车后车夫有收步动作"
+   }
+  ]
+ },
+ {
+  "id": "v0-39-v0-50",
+  "date": "2026-12-29",
+  "label": {
+   "en": "V0.39–V0.50",
+   "zh": "V0.39–V0.50"
+  },
+  "img": "grain-bend",
+  "title": {
+   "en": "Count the grain first",
+   "zh": "先算粮，后发兵"
+  },
+  "summary": {
+   "en": "Before a cart leaves the gate, the clerks can say who is short, who can spare, and how much the road will take.",
+   "zh": "车未出城，账已算清：哪城缺粮，哪仓可调，路上要耗去多少。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Joint attack council: see which army arrives first and who can support whom",
+    "zh": "合击军议：同攻一城的各军谁先到、谁能支援，一目了然"
+   },
+   {
+    "k": "n",
+    "en": "A ration ledger that names the day an army first goes hungry",
+    "zh": "首战粮账：算出大军从哪一日起开始缺粮"
+   },
+   {
+    "k": "n",
+    "en": "Two hungry cities, one granary: compare ways to feed them both",
+    "zh": "两城分粮：两城同时缺粮时，对照几种调粮办法"
+   },
+   {
+    "k": "n",
+    "en": "Load extra grain to cover the loss of one raid",
+    "zh": "防劫加装：多装一些，遭一次劫也够用"
+   },
+   {
+    "k": "n",
+    "en": "Audit any cart after it arrives: what was lost, eaten and bought",
+    "zh": "核对粮账：粮车到后，路耗、口粮和市购逐项可查"
+   },
+   {
+    "k": "n",
+    "en": "Compare relief, patrols and recruiting, and issue two of the orders on the same day",
+    "zh": "民心账与募兵账：赈济、巡防、募兵的得失先行比较，两令可同日下达"
+   },
+   {
+    "k": "i",
+    "en": "Officers can be told to leave more men in newly taken cities",
+    "zh": "可令臣下为新得之城多留守军"
+   },
+   {
+    "k": "f",
+    "en": "Crowded cities on the map now ask which one you meant",
+    "zh": "修复地图上相邻城池容易点错的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-51-v0-57",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.51–V0.57",
+   "zh": "V0.51–V0.57"
+  },
+  "img": "city-rise",
+  "title": {
+   "en": "The city before your eyes",
+   "zh": "城池兴衰"
+  },
+  "summary": {
+   "en": "Walls, markets and rooftops can be seen from the gate, in good years and in bad.",
+   "zh": "登高而望，民居、市集、城防历历在目，盛衰皆可亲见。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "See your cities in 3D. Homes, markets and walls grow with the people, and burn in war",
+    "zh": "三维城景：民居、市集和城防随人口增长，也会毁于战火"
+   },
+   {
+    "k": "n",
+    "en": "Six ranks of government house. Only an emperor’s capital has a palace",
+    "zh": "官署分六等，只有帝都才有皇城"
+   },
+   {
+    "k": "n",
+    "en": "Choose a year’s work for each city, with the cost and the outcome shown first",
+    "zh": "年度营建：每城每年择定一项工程，费用和成效先行试算"
+   },
+   {
+    "k": "n",
+    "en": "One edict for all border cities, or for all inland ones",
+    "zh": "分区施政：边城与内地可以统一颁令"
+   },
+   {
+    "k": "n",
+    "en": "A yearly report of works ordered, works done and money spent",
+    "zh": "营建年报：各城所定、所办、所费，逐年可查"
+   },
+   {
+    "k": "n",
+    "en": "Convoy replays show the guards who joined and the grain that was lost on the way",
+    "zh": "护粮回放可以看到途中增援的护卫，以及每一笔损耗"
+   },
+   {
+    "k": "n",
+    "en": "Shield and cavalry drills on the training ground",
+    "zh": "校场新增盾卒与骑兵操演"
+   }
+  ]
+ },
+ {
+  "id": "v0-58-v0-62",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.58–V0.62",
+   "zh": "V0.58–V0.62"
+  },
+  "img": "muster",
+  "title": {
+   "en": "Two hundred thousand on parade",
+   "zh": "二十万军演武"
+  },
+  "summary": {
+   "en": "Banners cover the field, while scholars gather in the hall to speak for the people.",
+   "zh": "旌旗蔽野，大军列阵；名士登堂，为民进言。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Grand muster: draw up as many as 200,000 men and march them through eleven situations. It never touches the war",
+    "zh": "大军演武：最多列阵二十万人，十一种情形可供操演，不影响战局"
+   },
+   {
+    "k": "n",
+    "en": "A muster roll of every army: men, rations, and how many days they will last",
+    "zh": "兵簿：各部现员、军粮和可支时日一一在册"
+   },
+   {
+    "k": "n",
+    "en": "Watch a convoy’s guards meet the raiders up close",
+    "zh": "护粮接敌：近看护卫与截粮队交锋"
+   },
+   {
+    "k": "n",
+    "en": "Scholars’ debate: up to three proposals from different schools, each at its own cost",
+    "zh": "名士清议：诸家各进一策，最多三议，所需钱粮不同"
+   },
+   {
+    "k": "n",
+    "en": "Look back at what each proposal did, once the next rations are paid",
+    "zh": "发粮回访：待下次发粮之后，回看当初采纳的成效"
+   },
+   {
+    "k": "f",
+    "en": "City labels no longer react in their old place after the map moves",
+    "zh": "修复拖动地图后旧城牌仍可点击的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-63-v0-68",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.63–V0.68",
+   "zh": "V0.63–V0.68"
+  },
+  "img": "scout-letter",
+  "title": {
+   "en": "Letters from the scouts",
+   "zh": "斥候手书"
+  },
+  "summary": {
+   "en": "Riders bring word from beyond the border. What they saw is true for that day, and no longer.",
+   "zh": "斥候归来，手书呈上。所见皆为当日情形，三十日后作废。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Scouts report in writing: garrison, walls and granary as they stood that day. A letter is good for thirty days",
+    "zh": "斥候手书：守军、城防、官仓皆记当日所见，三十日内有效"
+   },
+   {
+    "k": "n",
+    "en": "A harvest book for each city: fields, hands, what came in and what was eaten",
+    "zh": "农事与季粮簿：田地、劳力、季收与耗用分城记载"
+   },
+   {
+    "k": "n",
+    "en": "Recruit by the hundred, and compare the cost in money, grain and public mood",
+    "zh": "按额募兵：以百人为数，钱粮与民心的代价先行比较"
+   },
+   {
+    "k": "n",
+    "en": "Order weapons, armour or horses separately",
+    "zh": "分项置备：兵器、铠甲、军马可以分别添置"
+   },
+   {
+    "k": "n",
+    "en": "March with half the garrison or with eight in ten, and see what is left to eat at home",
+    "zh": "出征留粮：派五成还是八成，城中余粮并排对照"
+   },
+   {
+    "k": "n",
+    "en": "Two short trials to practise on: recruiting at Jiangling, and saving grain at Linju",
+    "zh": "新增两处试局：江陵募兵、临沮留粮"
+   },
+   {
+    "k": "f",
+    "en": "Restocking no longer throws away surplus arms brought home by an army",
+    "zh": "修复置备军械时，回师带来的多余兵甲被削减的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-69-v0-73",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.69–V0.73",
+   "zh": "V0.69–V0.73"
+  },
+  "img": "frontier",
+  "title": {
+   "en": "The frontier and the gates of Hefei",
+   "zh": "巡边与合肥之战"
+  },
+  "summary": {
+   "en": "Borders are marked, the guard stands ready, and every clash before one city is entered in a single book.",
+   "zh": "边境已明，亲兵待发；一城之下历次交锋，合为一册。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "A border view of the map. Step from one frontier city to the next and see who lies across the road",
+    "zh": "边防巡看：逐座查看边城，认清路的那一头是谁"
+   },
+   {
+    "k": "n",
+    "en": "Hefei trial: Lü Meng and Lu Xun attack with 4,000 men, under four different orders for the ruler’s guard",
+    "zh": "合肥亲兵试局：吕蒙、陆逊领兵四千，亲兵有四种用法可供对照"
+   },
+   {
+    "k": "n",
+    "en": "Campaign record: every battle at one city in order, each of which can be replayed",
+    "zh": "同役战报：一城之下的连续交锋按时列出，逐战可以回看"
+   },
+   {
+    "k": "n",
+    "en": "See what a city loses when its supply officer marches with the army",
+    "zh": "出征之前，可知督粮官随军对留守有何影响"
+   },
+   {
+    "k": "n",
+    "en": "The Linju trial now covers two rounds of rations",
+    "zh": "临沮试局可以推演两期发粮"
+   },
+   {
+    "k": "f",
+    "en": "The map key could vanish when several warnings appeared at once",
+    "zh": "修复警报较多时地图图例消失的问题"
    }
   ]
  }

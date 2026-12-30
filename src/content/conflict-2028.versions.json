@@ -777,7 +777,6 @@
    "en": "Headquarters extends the theatre to six real cities and resets every weapon to its real range.",
    "zh": "战区扩大到六座真实城市，各型武器的射程改按现实数据核定。"
   },
-  "current": true,
   "points": [
    {
     "k": "n",
@@ -843,6 +842,233 @@
     "k": "i",
     "en": "Battles saved in earlier versions cannot be continued. Campaign progress, decks and settings carry over",
     "zh": "旧版本未打完的对局不能继续，战役进度、卡组和设置全部保留"
+   }
+  ]
+ },
+ {
+  "id": "v0-6-0-v0-6-1",
+  "date": "2026-12-29",
+  "label": {
+   "en": "V0.6.0–V0.6.1",
+   "zh": "V0.6.0–V0.6.1"
+  },
+  "img": "v-supply",
+  "title": {
+   "en": "The supply line opens",
+   "zh": "补给线全面展开"
+  },
+  "summary": {
+   "en": "Fuel and shells now have to be driven to the front. Protect the depots.",
+   "zh": "油料和炮弹从此要一车一车送上前线，补给圈就是命脉。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Infantry choose how to travel: on foot, or in any vehicle from the deck with enough seats. Several squads can share one ride",
+    "zh": "步兵自选座驾：徒步，或搭乘卡组里坐得下的任何一辆车，几个班可以同乘"
+   },
+   {
+    "k": "n",
+    "en": "Trucks can set their load down as a depot. Units that stop within 420 metres rearm and repair there, and a depot blows up when it is hit",
+    "zh": "补给车可以就地卸货，建成 420 米的补给圈，停在圈内的部队自行补弹、维修；补给圈中弹会殉爆"
+   },
+   {
+    "k": "n",
+    "en": "Realistic movement speed, now the default. The faster pace is still in the settings",
+    "zh": "新增“拟真”移动速度并设为默认，原来的节奏可在设置中选“快速”"
+   },
+   {
+    "k": "n",
+    "en": "Hover over a portrait for a short verdict and six ratings",
+    "zh": "鼠标停在立绘上，显示一句点评和六项评分"
+   },
+   {
+    "k": "n",
+    "en": "Warnings above a unit when a type of ammunition runs low",
+    "zh": "弹药不足时，名牌上方按弹种亮起警示"
+   },
+   {
+    "k": "i",
+    "en": "Deputies seize empty objectives, finish off weakened enemies and pull out the wounded",
+    "zh": "副官会抢占空虚的据点、追击残敌、撤下伤员"
+   },
+   {
+    "k": "i",
+    "en": "Damaged units go to the nearest depot by themselves, then return to their position",
+    "zh": "受损部队自行前往最近的补给圈，修好后返回原位"
+   },
+   {
+    "k": "f",
+    "en": "Soldiers could stay invisible for a whole battle",
+    "zh": "修复个别对局中步兵不显示的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-7-0",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.7.0",
+   "zh": "V0.7.0"
+  },
+  "img": "v-bases",
+  "title": {
+   "en": "Forward bases in service",
+   "zh": "前线基地启用"
+  },
+  "summary": {
+   "en": "Four bases and four airfields enter service, and heavy helicopters begin moving vehicles by air.",
+   "zh": "四国前线基地和机场投入使用，重型直升机开始吊运车辆。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "A forward base beside each entry point, built in each side’s own style. Vehicles leave the sheds, squads board their rides and helicopters lift off from the pads",
+    "zh": "出生点旁新增前线基地，四国各有样式：车辆从库房驶出，步兵上车，直升机从停机坪起飞"
+   },
+   {
+    "k": "n",
+    "en": "Airfields where jets taxi, take off, land and rearm",
+    "zh": "新增机场，战机滑行、起飞、降落、补弹全程可见"
+   },
+   {
+    "k": "n",
+    "en": "Transport helicopters in three weights. The heavy ones carry vehicles slung underneath, within their real lifting limits",
+    "zh": "运输直升机分轻、中、重三级，重型可以吊运车辆，能吊什么按真实载重计算"
+   },
+   {
+    "k": "n",
+    "en": "Six new transport helicopters: Z-9B, Mi-171, UH-72B, Ansat-U, Mi-38T and CH-53GA",
+    "zh": "新增六款运输直升机：直-9B、米-171、UH-72B、安萨特-U、米-38T、CH-53GA"
+   },
+   {
+    "k": "n",
+    "en": "Transport helicopters can keep the depots stocked by themselves",
+    "zh": "运输直升机可以自动往返，为补给圈送货"
+   },
+   {
+    "k": "i",
+    "en": "Repairs are fastest in the sheds of your own base",
+    "zh": "返回基地修理棚，修复速度最快"
+   }
+  ]
+ },
+ {
+  "id": "v0-8-0-v0-8-1",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.8.0–V0.8.1",
+   "zh": "V0.8.0–V0.8.1"
+  },
+  "img": "v-new-kit",
+  "title": {
+   "en": "New equipment reports for duty",
+   "zh": "新装备列装"
+  },
+  "summary": {
+   "en": "Twenty-two new types enter service, and every option now shows on the vehicle.",
+   "zh": "二十二种新装备列装，每一项选装都看得见。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "22 new units: 13 Chinese and 9 American, among them the J-36, J-50, F-47 and B-21",
+    "zh": "新增 22 种单位：中国 13 种、美国 9 种，包括歼-36、歼-50、F-47 和 B-21"
+   },
+   {
+    "k": "n",
+    "en": "Sixth-generation fighters bring uncrewed wingmen that attack whatever their leader attacks",
+    "zh": "六代机带无人僚机同行，长机打谁，僚机就打谁"
+   },
+   {
+    "k": "n",
+    "en": "Robot wolves and robot soldiers that ignore suppression but fear jamming",
+    "zh": "机器狼和机器人士兵：不怕压制，但怕干扰"
+   },
+   {
+    "k": "n",
+    "en": "Mine ploughs that clear a path, and snipers and mortar teams on foot",
+    "zh": "扫雷犁可直接开过雷区，步兵新增狙击组和迫击炮班"
+   },
+   {
+    "k": "n",
+    "en": "Anti-drone cages, active protection and reactive armour now show on the portrait, the 3D model and the battlefield, each with its own price",
+    "zh": "防无人机格栅、主动防护、反应装甲在立绘、3D 模型和战场上都看得见，各有加价"
+   },
+   {
+    "k": "i",
+    "en": "The unit database compares every option with the standard version. Figures for aircraft not yet in service are marked as estimates",
+    "zh": "百科可以逐项比较选装与默认配置；尚未服役的飞机，数据标明为估计值"
+   },
+   {
+    "k": "f",
+    "en": "Tail rotors of ten helicopters were drawn on the wrong side or with too few blades",
+    "zh": "修正十款直升机尾桨的位置和片数"
+   },
+   {
+    "k": "f",
+    "en": "Recon and special forces teams were shown with the sniper symbol",
+    "zh": "修复侦察组、特战队误标为狙击组的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-9-0-v0-9-2",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.9.0–V0.9.2",
+   "zh": "V0.9.0–V0.9.2"
+  },
+  "img": "v-posters",
+  "title": {
+   "en": "Roll call",
+   "zh": "逐人点名"
+  },
+  "summary": {
+   "en": "Every soldier on the roster now has a name in the ranks and a weapon in hand.",
+   "zh": "花名册落实到每一名士兵：谁站着，谁倒下，谁接过了武器。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "Each soldier in a squad carries a set weapon. When the gunner falls, that weapon falls silent",
+    "zh": "班组里每个人的武器都已固定，射手倒下，那件武器就不再开火"
+   },
+   {
+    "k": "n",
+    "en": "Riflemen pick up fallen launchers and machine guns and use the rounds that are left",
+    "zh": "步枪手会捡起倒下战友的火箭筒和机枪，剩几发打几发"
+   },
+   {
+    "k": "n",
+    "en": "A row of figures shows who in the squad is standing and what each one carries",
+    "zh": "选中班组，可以看到每名士兵的状态和武器"
+   },
+   {
+    "k": "n",
+    "en": "Painted posters for every unit, 436 in all with variants",
+    "zh": "全部单位换用海报立绘，连同不同型号共 436 张"
+   },
+   {
+    "k": "i",
+    "en": "Refitting squads replace their heavy-weapon soldiers first",
+    "zh": "班组补员时，优先补上重武器手"
+   },
+   {
+    "k": "i",
+    "en": "Six Russian guns and rocket launchers rebuilt after the real vehicles, including the 2S9, 2S42 and Tornado-S",
+    "zh": "2S9、2S42、龙卷风-S 等六款俄罗斯火炮照实车重做"
+   },
+   {
+    "k": "i",
+    "en": "Road wheels corrected on the Leopard 2, CV90, Tor and others",
+    "zh": "校正豹 2、CV90、道尔等车辆的负重轮数量"
+   },
+   {
+    "k": "i",
+    "en": "Battles saved in 0.9.1 can be continued. Older ones cannot, but campaign progress, decks and settings carry over",
+    "zh": "0.9.1 的对局存档可以继续，更早的不能；战役进度、卡组和设置全部保留"
    }
   ]
  }
