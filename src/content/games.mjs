@@ -14,7 +14,7 @@ export const games = [
     name: t('Conflict 2028', '冲突2028'),
     genre: t('Real-time tactics with pause', '可暂停的即时战术'),
     line: t('Combine two formations, fill up to 30 card slots, and out-think an AI commander that earns and sees no more than you do.', '选两个专精，编满近 30 张卡，和一个收入、视野都与你相同的 AI 指挥官斗智。'),
-    now: t('Version 0.9.2 plays on Windows, with an installer', '0.9.2 版，可在 Windows 上安装游玩'),
+    now: t('Version 0.9.5 plays on Windows, with an installer', '0.9.5 版，可在 Windows 上安装游玩'),
     home: { video: 'conflict-london' },
     hero: { img: 'keyart', depth: true, alt: t('An armoured column drives down to a river town at dusk while helicopters pass overhead', '黄昏时分，装甲纵队驶向河边小镇，直升机从上空掠过') },
     intro: t('A fictional war in 2028, seen from straight above. You bring the forces you chose, call them in when you can afford them, and pause whenever you need to think.', '架空的 2028 年，从正上方俯视的战场。部队由你亲手挑选，点数够了就呼叫进场，需要思考时随时暂停。'),
@@ -40,6 +40,12 @@ export const games = [
       title: t('Turn them around', '转着看'),
       body: t('The 296 vehicles and aircraft of four sides have 3D models you can turn in the unit database and deck editor. Here are two from each side, made lighter for this page. Drag to rotate.', '四个势力的 296 种车辆和飞机都有 3D 模型，在单位百科和卡组编辑器里都能转着看。这里每个势力放了两种，为网页做了瘦身，拖动即可旋转。'),
       models: [{ id: 'tank', name: t('Type 99 tank', '99 式主战坦克') }, { id: 'fighter', name: t('J-20 fighter', '歼-20 战斗机') }, { id: 'helicopter', name: t('Apache helicopter', '阿帕奇直升机') }, { id: 'tiltrotor', name: t('Osprey tiltrotor', '鱼鹰倾转旋翼机') }, { id: 'felon', name: t('Su-57 fighter', '苏-57 战斗机') }, { id: 'airdefence', name: t('Pantsir air defence', '铠甲防空系统') }, { id: 'leopard', name: t('Leopard 2 tank', '豹 2 主战坦克') }, { id: 'carrier', name: t('Boxer carrier', '拳击手装甲车') }], kind: 'vehicle',
+    },
+    preview: {
+      title: t('Next: a full 3D edition', '下一步：全面 3D 版'),
+      body: t('We are preparing a separate 3D edition. The rules and the AI commander stay the same, and the camera is free to drop from straight above to street level. The top-down edition carries on alongside it. This is an early test scene, recorded in the engine.', '我们正在筹备一个独立的 3D 版。规则和 AI 指挥官不变，镜头可以从正上方一路落到街面。现在的俯视版会继续更新。以下是早期测试场景，引擎内实录。'),
+      video: 'conflict-3d', cap: t('One test town, from the view you know down to the street. Everything shown may change.', '同一座测试小镇，从熟悉的俯视落到街上。画面为测试阶段，不代表最终效果。'),
+      shots: [['3d-street', t('A tank and infantry on a town street', '小镇街道上的坦克和步兵')], ['3d-squad', t('Two tanks and a squad move past shopfronts', '两辆坦克和步兵班从店铺前经过')], ['3d-heli', t('An attack helicopter over the rooftops', '武装直升机掠过屋顶')]],
     },
     atlas: {
       title: t('Six cities, true to scale', '六座城市，按真实比例'),

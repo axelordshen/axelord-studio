@@ -353,6 +353,9 @@ input[type=range]::-moz-range-thumb { width: 1.7rem; height: 1.7rem; border: 0; 
 .clip-frame { position: relative }
 .clip video { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; background: var(--panel) }
 .clip figcaption { padding: .9rem var(--pad) 0; color: var(--mut) }
+.preview-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: .35rem; margin-top: 1.4rem }
+.preview-shots img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover }
+.preview .clip-frame video { aspect-ratio: 16 / 8 }
 .vbtn { position: absolute; right: var(--pad); bottom: 1.2rem; padding: .7rem; background: var(--bg); color: var(--fg) }
 .vbtn:hover { background: var(--ac); color: var(--bg) }
 .vbtn .i-play { display: none; fill: currentColor }

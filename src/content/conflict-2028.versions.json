@@ -846,11 +846,11 @@
   ]
  },
  {
-  "id": "v0-6-0-v0-6-1",
+  "id": "v0-6-0",
   "date": "2026-12-29",
   "label": {
-   "en": "V0.6.0–V0.6.1",
-   "zh": "V0.6.0–V0.6.1"
+   "en": "V0.6.0",
+   "zh": "V0.6.0"
   },
   "img": "v-supply",
   "title": {
@@ -883,11 +883,6 @@
     "zh": "鼠标停在立绘上，显示一句点评和六项评分"
    },
    {
-    "k": "n",
-    "en": "Warnings above a unit when a type of ammunition runs low",
-    "zh": "弹药不足时，名牌上方按弹种亮起警示"
-   },
-   {
     "k": "i",
     "en": "Deputies seize empty objectives, finish off weakened enemies and pull out the wounded",
     "zh": "副官会抢占空虚的据点、追击残敌、撤下伤员"
@@ -896,6 +891,45 @@
     "k": "i",
     "en": "Damaged units go to the nearest depot by themselves, then return to their position",
     "zh": "受损部队自行前往最近的补给圈，修好后返回原位"
+   }
+  ]
+ },
+ {
+  "id": "v0-6-1",
+  "date": "2026-12-29",
+  "label": {
+   "en": "V0.6.1",
+   "zh": "V0.6.1"
+  },
+  "img": "v-0-6-1",
+  "title": {
+   "en": "Infantry in full view",
+   "zh": "步兵整队亮相"
+  },
+  "summary": {
+   "en": "Every squad has been drawn again, with no two soldiers alike.",
+   "zh": "各国步兵重新列队画像，一班之内，人人不同。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Warnings above a unit when a type of ammunition runs low",
+    "zh": "弹药不足时，名牌上方按弹种亮起警示"
+   },
+   {
+    "k": "i",
+    "en": "68 infantry portraits redrawn. Each soldier has his own face, pose and job",
+    "zh": "68 张步兵立绘全部重画，每个人的样貌、动作和分工各不相同"
+   },
+   {
+    "k": "i",
+    "en": "Variants of the same vehicle now have portraits of their own",
+    "zh": "同一装备的不同型号有了各自的立绘"
+   },
+   {
+    "k": "i",
+    "en": "Three speeds of repair and resupply: fastest at base, then at a depot, then beside a truck",
+    "zh": "修理和补弹分三档：基地最快，补给圈居中，补给车最慢"
    },
    {
     "k": "f",
@@ -954,11 +988,11 @@
   ]
  },
  {
-  "id": "v0-8-0-v0-8-1",
+  "id": "v0-8-0",
   "date": "2026-12-30",
   "label": {
-   "en": "V0.8.0–V0.8.1",
-   "zh": "V0.8.0–V0.8.1"
+   "en": "V0.8.0",
+   "zh": "V0.8.0"
   },
   "img": "v-new-kit",
   "title": {
@@ -1004,6 +1038,40 @@
     "k": "f",
     "en": "Tail rotors of ten helicopters were drawn on the wrong side or with too few blades",
     "zh": "修正十款直升机尾桨的位置和片数"
+   }
+  ]
+ },
+ {
+  "id": "v0-8-1",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.8.1",
+   "zh": "V0.8.1"
+  },
+  "img": "v-0-8-1",
+  "title": {
+   "en": "The first posters",
+   "zh": "首批海报立绘"
+  },
+  "summary": {
+   "en": "Squads from all four sides step out of the studio and into the field.",
+   "zh": "四国步兵走出影棚，走上战场。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Painted posters for the infantry of all four sides, and for most Chinese vehicles and aircraft",
+    "zh": "四国步兵和中国大部分车辆、飞机换上海报立绘"
+   },
+   {
+    "k": "n",
+    "en": "A squad and its ride share one card, split down the middle",
+    "zh": "步兵和所乘车辆同框，一张卡片斜分两半"
+   },
+   {
+    "k": "i",
+    "en": "The database opens on the poster, and one button switches to the 3D model",
+    "zh": "百科默认显示海报，一键切换 3D 模型"
    },
    {
     "k": "f",
@@ -1013,22 +1081,21 @@
   ]
  },
  {
-  "id": "v0-9-0-v0-9-2",
+  "id": "v0-9-0",
   "date": "2026-12-30",
   "label": {
-   "en": "V0.9.0–V0.9.2",
-   "zh": "V0.9.0–V0.9.2"
+   "en": "V0.9.0",
+   "zh": "V0.9.0"
   },
-  "img": "v-posters",
+  "img": "v-0-9-0",
   "title": {
    "en": "Roll call",
    "zh": "逐人点名"
   },
   "summary": {
-   "en": "Every soldier on the roster now has a name in the ranks and a weapon in hand.",
-   "zh": "花名册落实到每一名士兵：谁站着，谁倒下，谁接过了武器。"
+   "en": "Every soldier on the roster now has a place in the ranks and a weapon in hand.",
+   "zh": "花名册落实到每一名士兵：谁站着，谁倒下，一目了然。"
   },
-  "current": true,
   "points": [
    {
     "k": "n",
@@ -1037,18 +1104,18 @@
    },
    {
     "k": "n",
-    "en": "Riflemen pick up fallen launchers and machine guns and use the rounds that are left",
-    "zh": "步枪手会捡起倒下战友的火箭筒和机枪，剩几发打几发"
-   },
-   {
-    "k": "n",
     "en": "A row of figures shows who in the squad is standing and what each one carries",
     "zh": "选中班组，可以看到每名士兵的状态和武器"
    },
    {
     "k": "n",
-    "en": "Painted posters for every unit, 436 in all with variants",
-    "zh": "全部单位换用海报立绘，连同不同型号共 436 张"
+    "en": "The fallen stay on the field for five minutes",
+    "zh": "阵亡者会在战场上停留五分钟"
+   },
+   {
+    "k": "i",
+    "en": "Missile and air-defence teams that lose their gunner pull back for a replacement",
+    "zh": "导弹组、防空组失去射手后，会自行撤回补员"
    },
    {
     "k": "i",
@@ -1057,8 +1124,71 @@
    },
    {
     "k": "i",
-    "en": "Six Russian guns and rocket launchers rebuilt after the real vehicles, including the 2S9, 2S42 and Tornado-S",
-    "zh": "2S9、2S42、龙卷风-S 等六款俄罗斯火炮照实车重做"
+    "en": "334 posters now in place",
+    "zh": "海报立绘增至 334 张"
+   }
+  ]
+ },
+ {
+  "id": "v0-9-1",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.9.1",
+   "zh": "V0.9.1"
+  },
+  "img": "v-0-9-1",
+  "title": {
+   "en": "Pick up and carry on",
+   "zh": "捡起来，接着打"
+  },
+  "summary": {
+   "en": "A fallen launcher does not stay on the ground for long.",
+   "zh": "战友倒下，武器不会在地上躺太久。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Riflemen run over to a fallen launcher, machine gun or sniper rifle, and use the rounds that are left",
+    "zh": "火箭筒、机枪、狙击枪掉落后，旁边的步枪手会跑去捡起，剩几发打几发"
+   },
+   {
+    "k": "n",
+    "en": "Weapons lost to shells, missiles or mines have a 40 per cent chance of being destroyed",
+    "zh": "被炮弹、导弹、地雷炸到的武器，有四成概率一同损毁"
+   },
+   {
+    "k": "n",
+    "en": "Posters for every unit, 436 with variants",
+    "zh": "全部单位换用海报立绘，连同不同型号共 436 张"
+   },
+   {
+    "k": "i",
+    "en": "3D models corrected on the Challenger 3, the ZBD-03, the Archer and the Langusta",
+    "zh": "修正挑战者 3、03 式空降战车、“弓箭手”和“兰古斯塔”的 3D 模型"
+   }
+  ]
+ },
+ {
+  "id": "v0-9-2",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.9.2",
+   "zh": "V0.9.2"
+  },
+  "img": "v-0-9-2",
+  "title": {
+   "en": "Six guns rebuilt",
+   "zh": "六款火炮重做"
+  },
+  "summary": {
+   "en": "The ordnance office has measured the vehicles again, wheel by wheel and tube by tube.",
+   "zh": "军械处逐轮逐管重新核对，与实车不符者一律重做。"
+  },
+  "points": [
+   {
+    "k": "i",
+    "en": "Six Russian guns and rocket launchers rebuilt after the real vehicles: 2S9, 2S42, 2S43, 2S44, Tornado-S and Uragan-1M",
+    "zh": "六款俄罗斯火炮照实车重做：2S9、2S42、2S43、2S44、龙卷风-S、飓风-1M"
    },
    {
     "k": "i",
@@ -1067,8 +1197,182 @@
    },
    {
     "k": "i",
-    "en": "Battles saved in 0.9.1 can be continued. Older ones cannot, but campaign progress, decks and settings carry over",
-    "zh": "0.9.1 的对局存档可以继续，更早的不能；战役进度、卡组和设置全部保留"
+    "en": "Corrected parts on the AW149, the Mi-24, the MT-LB and others",
+    "zh": "修正 AW149、米-24、MT-LB 等单位的零件"
+   },
+   {
+    "k": "f",
+    "en": "Heavy weapons could vanish when a whole squad fell",
+    "zh": "修复全班阵亡时重武器凭空消失的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-9-3",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.9.3",
+   "zh": "V0.9.3"
+  },
+  "img": "v-0-9-3",
+  "title": {
+   "en": "The Harrier, corrected",
+   "zh": "鹞式校正"
+  },
+  "summary": {
+   "en": "One aircraft, one bulletin: the AV-8B now matches the real jet.",
+   "zh": "一机一报：AV-8B 已照实机全面校正。"
+  },
+  "points": [
+   {
+    "k": "i",
+    "en": "Four true nozzles in the right places, in the model, the poster and on the battlefield",
+    "zh": "四个喷口归位，3D 模型、海报和战场形象同步更新"
+   },
+   {
+    "k": "i",
+    "en": "Wingspan and length match the real aircraft, and the wings slope down as they should",
+    "zh": "翼展与机长之比符合实机，机翼恢复下反角"
+   },
+   {
+    "k": "i",
+    "en": "Outrigger wheels and wing-root strakes added",
+    "zh": "补上翼下外侧起落架和翼根边条"
+   }
+  ]
+ },
+ {
+  "id": "v0-9-4",
+  "date": "2026-12-30",
+  "label": {
+   "en": "V0.9.4",
+   "zh": "V0.9.4"
+  },
+  "img": "v-0-9-4",
+  "title": {
+   "en": "The air fleet, to true proportions",
+   "zh": "机队按实机校准"
+  },
+  "summary": {
+   "en": "Forty-five aircraft have been measured against published figures and redrawn.",
+   "zh": "四十五架飞机对照公开尺寸逐一校准。"
+  },
+  "points": [
+   {
+    "k": "i",
+    "en": "Models, posters and portraits of 45 aircraft stretched to their real wingspan and length",
+    "zh": "45 架飞机的 3D 模型、海报和立绘，按实机翼展与机长校准"
+   },
+   {
+    "k": "i",
+    "en": "The F-15EX rebuilt from nose to tail, now carrying ten AIM-120s",
+    "zh": "F-15EX 整机重做，挂载十枚 AIM-120"
+   },
+   {
+    "k": "i",
+    "en": "Propellers have the right number of blades: six on the KC-130J and AC-130J, four on the MQ-9",
+    "zh": "螺旋桨叶数与实机一致：KC-130J、AC-130J 六片，MQ-9 四片"
+   },
+   {
+    "k": "i",
+    "en": "16 aircraft redrawn on the battlefield",
+    "zh": "战场上 16 款飞机的俯视图同步调整"
+   },
+   {
+    "k": "f",
+    "en": "Prices in the aircraft lists did not match the unit page",
+    "zh": "修复飞机列表价格与详情页不一致的问题"
+   }
+  ]
+ },
+ {
+  "id": "edition-3d",
+  "date": "2026-12-31",
+  "label": null,
+  "img": "3d-street",
+  "title": {
+   "en": "A 3D edition is in preparation",
+   "zh": "3D 版进入筹备"
+  },
+  "summary": {
+   "en": "Headquarters has approved a second theatre: the same war, seen from street level.",
+   "zh": "统帅部批准开辟第二战场：同一场战争，从街道上看。"
+  },
+  "points": [
+   {
+    "k": "p",
+    "en": "A separate edition in full 3D. The camera can come down from straight above to the street",
+    "zh": "独立的全 3D 版本，镜头可以从正上方一路落到街面"
+   },
+   {
+    "k": "p",
+    "en": "The same rules and the same AI commander",
+    "zh": "沿用现有的规则和 AI 指挥官"
+   },
+   {
+    "k": "p",
+    "en": "Vehicles, buildings and trees at their real size, with real light and shadow",
+    "zh": "车辆、房屋和树木按真实大小呈现，光影随之而变"
+   },
+   {
+    "k": "p",
+    "en": "The top-down edition continues alongside it, and both can be installed together",
+    "zh": "俯视版继续更新，两个版本可以同时安装"
+   }
+  ]
+ },
+ {
+  "id": "v0-9-5",
+  "date": "2026-12-31",
+  "label": {
+   "en": "V0.9.5",
+   "zh": "V0.9.5"
+  },
+  "img": "v-0-9-5",
+  "title": {
+   "en": "Infantry on the move",
+   "zh": "步兵动起来了"
+  },
+  "summary": {
+   "en": "Squads advance by turns, and missiles leave smoke only while the motor burns.",
+   "zh": "班组交替跃进，导弹尾迹随发动机熄火而止。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "New animated infantry for all four sides: walking, running, firing, reloading, crawling and falling",
+    "zh": "四国步兵换用全新动作：行走、奔跑、射击、换弹、匍匐、倒下，逐帧呈现"
+   },
+   {
+    "k": "n",
+    "en": "Under fire, soldiers bound forward one at a time while the others cover them, and crawl when pinned down",
+    "zh": "交火时士兵轮流跃进、互相掩护，被压制时匍匐转移"
+   },
+   {
+    "k": "n",
+    "en": "Missiles leave the launcher slowly, speed up and turn after their target. The smoke stops when the motor burns out",
+    "zh": "导弹离架后逐渐加速、转弯追踪目标，发动机熄火后不再冒烟"
+   },
+   {
+    "k": "n",
+    "en": "Vertical launches, cold launches and back-blast each look different",
+    "zh": "垂直发射、弹射点火和火箭筒尾焰各有不同表现"
+   },
+   {
+    "k": "i",
+    "en": "Missiles and rockets drawn at their real size",
+    "zh": "导弹和火箭弹按实物大小显示"
+   },
+   {
+    "k": "i",
+    "en": "The Type 10 120 mm gun-mortar now drives like the tracked vehicle it is",
+    "zh": "10 式 120 毫米迫榴炮改按履带车辆行驶"
+   },
+   {
+    "k": "i",
+    "en": "Battles saved since 0.9.1 can be continued",
+    "zh": "0.9.1 之后的对局存档可以继续"
    }
   ]
  }
