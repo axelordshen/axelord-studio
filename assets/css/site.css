@@ -466,7 +466,7 @@ html:lang(zh) .next-text b { font-size: clamp(2.6rem, 5.8vw, 5.6rem); line-heigh
   .world-media::after, .world:is(.w-assault, .w-shouyue) .world-media::after { background: linear-gradient(0deg, var(--bg) 24%, color-mix(in srgb, var(--bg) 84%, transparent) 48%, transparent 74%) }
   .world.w-daoxin .world-media::after, .world.w-cast .world-media::after { background: linear-gradient(180deg, var(--bg) 26%, color-mix(in srgb, var(--bg) 84%, transparent) 50%, transparent 72%) }
   .world.w-daoxin .world-text, .world.w-cast .world-text { top: 5.4rem }
-  .world.w-conflict .world-media video { object-position: 66% 50% }
+  .world.w-conflict .world-media video { top: -13%; height: 80%; object-position: 72% 50%; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent) }
   .world.w-daoxin .world-media img { object-position: 50% 100% }
   .world.w-cast .world-media video { left: 0; width: 100%; top: 32%; height: 68%; object-position: 56% 50% }
   .world:is(.w-assault, .w-shouyue) .world-text { right: auto; left: var(--pad) }

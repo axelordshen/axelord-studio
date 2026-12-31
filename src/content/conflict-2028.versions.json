@@ -1337,7 +1337,6 @@
    "en": "Squads advance by turns, and missiles leave smoke only while the motor burns.",
    "zh": "班组交替跃进，导弹尾迹随发动机熄火而止。"
   },
-  "current": true,
   "points": [
    {
     "k": "n",
@@ -1368,6 +1367,61 @@
     "k": "i",
     "en": "The Type 10 120 mm gun-mortar now drives like the tracked vehicle it is",
     "zh": "10 式 120 毫米迫榴炮改按履带车辆行驶"
+   },
+   {
+    "k": "i",
+    "en": "Battles saved since 0.9.1 can be continued",
+    "zh": "0.9.1 之后的对局存档可以继续"
+   }
+  ]
+ },
+ {
+  "id": "v0-9-6",
+  "date": "2026-12-31",
+  "label": {
+   "en": "V0.9.6",
+   "zh": "V0.9.6"
+  },
+  "img": "v-0-9-6",
+  "title": {
+   "en": "Every vehicle and aircraft, redrawn",
+   "zh": "战车战机全面换装"
+  },
+  "summary": {
+   "en": "Seen from above, the whole order of battle now matches the real machines.",
+   "zh": "从空中俯瞰，全军装备已照实车实机换发完毕。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "i",
+    "en": "281 vehicles redrawn on the battlefield from new 3D models, variants included: camouflage, hatches, turrets and slat armour",
+    "zh": "战场上 281 种战车（含各型号）换用新图，由照实车重搭的 3D 模型拍成，涂装、舱盖、炮塔、格栅都照实车来"
+   },
+   {
+    "k": "i",
+    "en": "134 aircraft and helicopters redrawn the same way, with rotors in proportion to the airframe",
+    "zh": "134 种飞机和直升机同步换新，旋翼大小与机身相称"
+   },
+   {
+    "k": "n",
+    "en": "Variants can be told apart from above: the Type 99, 99A and 99B, six kinds of Leopard 2, the T-90A and T-90M",
+    "zh": "同一装备的不同型号，俯视也能分清：99、99A 与 99B，六种豹 2，T-90A 与 T-90M"
+   },
+   {
+    "k": "n",
+    "en": "Drone cages and add-on armour now show from above",
+    "zh": "加装的防无人机格栅和附加装甲，在俯视图上清楚可见"
+   },
+   {
+    "k": "i",
+    "en": "Muzzle flashes and shells leave from the new barrels, and vehicles keep their distance by their new size",
+    "zh": "炮口火光和弹药出膛位置对准新炮管，车距按新尺寸计算"
+   },
+   {
+    "k": "i",
+    "en": "Launchers and radar dishes that do not turn on the real vehicle now stay fixed",
+    "zh": "实车上不转动的发射箱和雷达天线，不再像炮塔一样旋转"
    },
    {
     "k": "i",
