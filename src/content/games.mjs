@@ -15,7 +15,7 @@ export const games = [
     genre: t('Real-time tactics with pause', '可暂停的即时战术'),
     line: t('Combine two formations, fill up to 30 card slots, and out-think an AI commander that earns and sees no more than you do.', '选两个专精，编满近 30 张卡，和一个收入、视野都与你相同的 AI 指挥官斗智。'),
     now: t('Version 0.9.6 plays on Windows, with an installer', '0.9.6 版，可在 Windows 上安装游玩'),
-    home: { video: 'conflict-moscow' },
+    home: { video: 'conflict-advance' },
     hero: { img: 'keyart', depth: true, alt: t('An armoured column drives down to a river town at dusk while helicopters pass overhead', '黄昏时分，装甲纵队驶向河边小镇，直升机从上空掠过') },
     intro: t('A fictional war in 2028, seen from straight above. You bring the forces you chose, call them in when you can afford them, and pause whenever you need to think.', '架空的 2028 年，从正上方俯视的战场。部队由你亲手挑选，点数够了就呼叫进场，需要思考时随时暂停。'),
     facts: [
