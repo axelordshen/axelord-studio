@@ -984,7 +984,6 @@
    "en": "Borders are marked, the guard stands ready, and every clash before one city is entered in a single book.",
    "zh": "边境已明，亲兵待发；一城之下历次交锋，合为一册。"
   },
-  "current": true,
   "points": [
    {
     "k": "n",
@@ -1015,6 +1014,46 @@
     "k": "f",
     "en": "The map key could vanish when several warnings appeared at once",
     "zh": "修复警报较多时地图图例消失的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-74",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.74",
+   "zh": "V0.74"
+  },
+  "img": "guard",
+  "title": {
+   "en": "The guard at close quarters",
+   "zh": "近观亲兵，阵中识将"
+  },
+  "summary": {
+   "en": "By order of the court, the general’s guard may now be inspected before the battle.",
+   "zh": "诏许阅视亲兵：将旗居中，四卫持盾，步伐可逐一检看。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "A close view of the general’s guard in the battle replay: four shield-bearers march beside their commander",
+    "zh": "交锋回看新增“亲兵近观”，四名亲兵持盾，随主将步行"
+   },
+   {
+    "k": "n",
+    "en": "Eight directions and two distances. Stop at any step to examine armour, shield and sword",
+    "zh": "八个方位、两种远近，可随时定格，细看铠甲、盾牌与佩刀"
+   },
+   {
+    "k": "i",
+    "en": "Shown only when a general led the attack and enough guards were at hand",
+    "zh": "只在武将领军、亲兵足备时开放"
+   },
+   {
+    "k": "i",
+    "en": "The replay returns to the moment you left it",
+    "zh": "退出后回到原先看到的那一刻"
    }
   ]
  }
