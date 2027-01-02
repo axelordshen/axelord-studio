@@ -1,4 +1,4 @@
-// All page copy for the six games. Every number comes from the projects' own logs, docs or data files.
+// All page copy for the seven games. Every number comes from the projects' own logs, docs or data files.
 // en is the default language, zh is Simplified Chinese. Version histories live next to this file as *.versions.json.
 import fs from 'node:fs'
 import { cities } from './cities.mjs'
@@ -41,17 +41,6 @@ export const games = [
       body: t('The 296 vehicles and aircraft of four sides have 3D models you can turn in the unit database and deck editor. Here are two from each side, made lighter for this page. Drag to rotate.', '四个势力的 296 种车辆和飞机都有 3D 模型，在单位百科和卡组编辑器里都能转着看。这里每个势力放了两种，为网页做了瘦身，拖动即可旋转。'),
       models: [{ id: 'tank', name: t('Type 99 tank', '99 式主战坦克') }, { id: 'fighter', name: t('J-20 fighter', '歼-20 战斗机') }, { id: 'helicopter', name: t('Apache helicopter', '阿帕奇直升机') }, { id: 'tiltrotor', name: t('Osprey tiltrotor', '鱼鹰倾转旋翼机') }, { id: 'felon', name: t('Su-57 fighter', '苏-57 战斗机') }, { id: 'airdefence', name: t('Pantsir air defence', '铠甲防空系统') }, { id: 'leopard', name: t('Leopard 2 tank', '豹 2 主战坦克') }, { id: 'carrier', name: t('Boxer carrier', '拳击手装甲车') }], kind: 'vehicle',
     },
-    preview: {
-      title: t('Next: a full 3D edition', '下一步：全面 3D 版'),
-      body: t('We are preparing a separate 3D edition. The rules and the AI commander stay the same, and the camera is free to drop from straight above to street level. The top-down edition carries on alongside it. This is an early test scene, recorded in the engine.', '我们正在筹备一个独立的 3D 版。规则和 AI 指挥官不变，镜头可以从正上方一路落到街面。现在的俯视版会继续更新。以下是早期测试场景，引擎内实录。'),
-      video: 'conflict-3d', cap: t('One test town, from the view you know down to the street. Everything shown may change.', '同一座测试小镇，从熟悉的俯视落到街上。画面为测试阶段，不代表最终效果。'),
-      more: {
-        title: t('Soldiers who look after themselves', '会自己找掩体的士兵'),
-        body: t('The newest trial is the infantry. Nobody tells these soldiers where to stand. Each one picks their own cover, leans out to fire, ducks back to reload and moves when the place is no longer safe. A tank is cover too, until it drives away.', '最新的试验是步兵。没有人告诉这些士兵该站在哪里：每个人自己挑掩体，探头射击，缩回换弹，待不住了就换地方。坦克也能当掩体，直到它开走。'),
-        video: 'conflict-infantry', cap: t('Recorded on the training ground, in the engine. Everything shown may change.', '训练场引擎内实录。画面为测试阶段，不代表最终效果。'),
-      },
-      shots: [['3d-street', t('A tank and infantry on a town street', '小镇街道上的坦克和步兵')], ['3d-squad', t('Two tanks and a squad move past shopfronts', '两辆坦克和步兵班从店铺前经过')], ['3d-heli', t('An attack helicopter over the rooftops', '武装直升机掠过屋顶')]],
-    },
     atlas: {
       title: t('Six cities, true to scale', '六座城市，按真实比例'),
       body: t('Each map covers 16.4 by 12.3 km of a real city centre. Rivers, bridges, main roads and parks follow the real ones, and 81 landmarks stand in 3D, some of them enlarged or moved a little to fit. The war itself is fiction. Choose a city, then a landmark.', '每张地图取市中心 16.4 × 12.3 公里。河流、桥梁、主干道和公园照着真实城市铺设，81 座标志建筑都是立体的，少数为了摆得下、认得出，放大或挪动过。战争本身纯属虚构。选一座城市，再点一处地标。'),
@@ -68,6 +57,52 @@ export const games = [
       ],
     },
     compare: { a: 'v-prototype', b: 'v-build38', la: t('Version 0.0.1', '0.0.1 版'), lb: t('Version 0.1.38', '0.1.38 版'), title: t('Hekou Town, then and now', '河口镇，今昔对比') },
+  },
+  {
+    slug: 'conflict-2028-alpha', theme: 'alpha', temper: 7, tone: 'dark',
+    log: { h: t('Trials unit bulletins', '试验部队通报'), p: t('Every update to Conflict 2028 Alpha, from the first announcement on. Select a picture to enlarge it.', '冲突2028 Alpha 从筹备至今的每次更新，由试验部队汇总发布。点按图片可以放大。') },
+    name: t('Conflict 2028 Alpha', '冲突2028 Alpha'),
+    genre: t('3D real-time tactics', '全 3D 即时战术'),
+    line: t('The war of Conflict 2028, rebuilt in full 3D. Watch the whole valley from above, then drop down beside a tank.', '把《冲突2028》的战争搬进全 3D 世界：在高空纵览整条河谷，再一路落到坦克身旁。'),
+    now: t('Version 0.3.0, an early build, plays on Windows', '0.3.0 早期版本，可在 Windows 上游玩'),
+    home: { video: 'alpha-advance' },
+    hero: { img: 'hero', alt: t('An attack helicopter passes over a stubble field as an enemy tank explodes at the edge of an autumn wood', '秋日的麦茬地上，武装直升机掠过，林边一辆敌方坦克正在爆炸') },
+    intro: t('A separate game that grew out of Conflict 2028. It keeps the same pause, the same commander and the same hard choices, and gives the battlefield hills, walls and snow you can look at from any side. The top-down game carries on alongside it.', '由《冲突2028》衍生出来的一款独立游戏。暂停、AI 指挥官和两难的取舍都还在，战场则有了山坡、墙壁和积雪，从哪一面看都行。俯视版会和它并行更新。'),
+    facts: [
+      [t('Playable now', '现在能玩的'), t('Version 0.3.0, an early build', '0.3.0，早期版本')],
+      [t('Sides', '势力'), t('Four, with five battle plans each', '四个，每个有五套打法')],
+      [t('Units', '单位'), t('130 in the opening line-up', '首批 130 种')],
+      [t('Maps', '地图'), t('Eleven in 3D, six of them real cities', '十一张 3D 地图，其中六张是真实城市')],
+      [t('Made with', '开发环境'), t('Godot 4.8 and C#', 'Godot 4.8 与 C#')],
+      [t('Runs on', '运行平台'), t('Windows PC. The interface is in Chinese for now.', 'Windows 电脑，目前为中文界面。')],
+    ],
+    pillars: [
+      { img: 'town', title: t('Everything at its real size', '一切都按真实大小'), body: t('A tank is as big as a tank next to a farmhouse. Slopes hide it, walls stop shells, and smoke fills a street. When a unit slips behind a building or into a wood, its outline still shows.', '坦克停在农舍旁，就是真实的大小。山坡能藏车，墙壁能挡炮弹，烟幕会灌满街道。单位走到楼后或钻进树林，仍会显出轮廓。'), alt: t('Smoke drifts across a river town while tanks wait at a crossroads', '烟幕飘过河边小镇，坦克停在路口') },
+      { img: 'command', whole: true, title: t('The same rules, a new view', '规则照旧，视角全新'), body: t('Ranges, armour and the AI commander come straight from Conflict 2028. So do the cards, orders and deputies. What changes is where you stand: pull back to see the whole front, or turn the camera and look along the barrel.', '射程、装甲和 AI 指挥官都沿用《冲突2028》，卡片、命令和副官也照旧。变的是你站的地方：拉远看整条战线，或者转过镜头，顺着炮管望出去。'), alt: t('The command interface over a 3D field, with a vehicle burning by the road', '3D 战场上的指挥界面，路边一辆战车正在燃烧') },
+      { img: 'column', title: t('Combined arms, spread wide', '多兵种展开推进'), body: t('Tanks take the lead and infantry carriers follow while helicopters sweep ahead. Hit a tank where its shells are stored and the turret goes up with them.', '坦克在前，步战车和步兵跟进，直升机越过头顶先行开路。打中弹药舱，炮塔会和弹药一起飞上天。'), alt: t('Tanks advance over a field beside a burning wreck, with a river valley behind', '坦克越过田野推进，旁边的残骸正在燃烧，身后是河谷') },
+      { img: 'squad', whole: true, title: t('Meet the whole squad', '看清一整个班'), body: t('Infantry squads stand in the database in full 3D. Turn them round, move in close and see who carries what.', '步兵班在百科里以 3D 列队。转一圈，拉近看，谁拿什么武器一目了然。'), alt: t('An infantry squad in 3D in the unit database', '单位百科里的 3D 步兵班') },
+      { img: 'decks', whole: true, title: t('Four sides, twenty plans', '四个国家，二十套打法'), body: t('Choose a side, then how it fights: heavy armour, wheeled reaction, infantry assault, a balanced force or massed guns. Each plan draws on the same pool, and differs in how many of each kind it may bring.', '先选国家，再选打法：重甲突击、轮式快反、步兵攻坚、均衡合成，或者用炮火压过去。各套打法共用一个兵种池，差别在每一类能带多少。'), alt: t('The deck editor showing a wheeled reaction force', '卡组编辑器，正在编排一支轮式快反部队') },
+    ],
+    preview: {
+      title: t('From the map to the mud', '从地图落到泥地里'),
+      body: t('One camera move, recorded in the game. It starts high over Hekou Town and ends beside the leading tanks.', '一镜到底，游戏内实录：从河口镇高空开始，落到领头的坦克身旁。'),
+      video: 'alpha-descent', cap: t('Recorded in version 0.3.0. The battle was staged for the camera.', '0.3.0 版实录，战斗场面为拍摄而安排。'),
+      more: {
+        title: t('Soldiers who look after themselves', '会自己找掩体的士兵'),
+        body: t('Nobody tells these soldiers where to stand. Each one picks their own cover, leans out to fire, ducks back to reload and moves when the place is no longer safe. A tank is cover too, until it drives away.', '没有人告诉这些士兵该站在哪里：每个人自己挑掩体，探头射击，缩回换弹，待不住了就换地方。坦克也能当掩体，直到它开走。'),
+        video: 'conflict-infantry', cap: t('Recorded on the training ground, before the first release. Everything shown may change.', '首版之前在训练场实录。画面为测试阶段，不代表最终效果。'),
+      },
+    },
+    slices: {
+      title: t('Eleven battlefields in 3D', '十一处战场，全部立体'),
+      items: [
+        { img: 'autumn', name: t('Hekou Town', '河口镇'), text: t('Stubble fields, red maples and a river that decides everything.', '麦茬、红枫，和一条决定胜负的河。') },
+        { img: 'desert', name: t('Black Rock Oilfield', '黑石油田'), text: t('Palms, flat roofs and oil tanks. There is little to hide behind.', '椰枣、平顶屋和油罐，能藏身的地方不多。') },
+        { img: 'harbor', name: t('East Bay Harbor', '东湾港'), text: t('Cranes tower over rows of containers and a loaded ship.', '岸吊高耸，脚下是成排的集装箱和满载的货轮。') },
+        { img: 'airport', name: t('Yunling Airport', '云岭机场'), text: t('Airliners still wait at the gates beside an open runway.', '客机还停在登机口，旁边就是空旷的跑道。') },
+        { img: 'london', name: t('London', '伦敦'), text: t('One of six real cities. Tower Bridge is a road, and a target.', '六座真实城市之一。塔桥是通路，也是目标。') },
+      ],
+    },
   },
   {
     slug: 'assault-2028', theme: 'assault', temper: 2, tone: 'dark',
@@ -146,12 +181,12 @@ export const games = [
     name: t('Axe of Command', '汉末·授钺'),
     genre: t('Three Kingdoms strategy', '三国策略与治国'),
     line: t('Choose one of 32 rulers. Decide who gets an army, a city or the grain, then live with what they do with it.', '从 32 方诸侯里选一方。兵、城和粮交给谁，由你来定；他们拿去做了什么，也由你承担。'),
-    now: t('Version 0.74: court, cities and campaigns are playable', '0.74 版：朝堂、城池和征战都已能玩'),
+    now: t('Version 0.92: court, cities and campaigns are playable', '0.92 版：朝堂、城池和征战都已能玩'),
     home: { img: 'guan-yu', depth: true, concept: true },
     hero: { img: 'ferry', depth: true, concept: true, alt: t('Concept painting: spearmen in green hold a river dock against a cavalry charge while grain is unloaded behind them', '概念图：绿衣长枪兵在渡口列阵，挡住冲来的骑兵，身后的粮船正在卸粮') },
     intro: t('A single-player strategy game about handing over power. You are the ruler. Officers march with your troops, officials run your towns, and each of them wants something. The start is invented: famous names from different decades share one map.', '一款关于“把权力交出去”的单机策略游戏。你是君主。将领带走你的兵，官吏管着你的城，每个人都有自己的打算。开局是架空的，不同年代的群雄同在一张图上。'),
     facts: [
-      [t('Playable now', '现在能玩的'), t('Version 0.74, for Windows', '0.74 版，Windows')],
+      [t('Playable now', '现在能玩的'), t('Version 0.92, for Windows', '0.92 版，Windows')],
       [t('The map', '天下'), t('35 powers and 300 places. 32 of the powers can be played.', '35 方势力，300 处地点，其中 32 方可选')],
       [t('Cities and towns', '城镇'), t('212 to govern, win or lose', '212 座，可以经营，也会易主')],
       [t('Abilities', '才干'), t('Nine, on one scale for everyone', '九项，所有人共用同一把尺子')],

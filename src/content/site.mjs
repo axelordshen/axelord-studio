@@ -6,12 +6,12 @@ export const site = {
   email: 'axelord@axelordshen.com',
   name: 'Axelord Studio',
   title: t('Axelord Studio: an independent game studio in San Jose', 'Axelord Studio：加州圣何塞的独立游戏工作室'),
-  desc: t('Axelord Studio is an independent game studio in San Jose, California. Our team builds together with AI, and six games are in development.', 'Axelord Studio 是位于美国加州圣何塞的独立游戏工作室，利用 AI 协同开发，正在同时制作六款游戏。'),
+  desc: t('Axelord Studio is an independent game studio in San Jose, California. Our team builds together with AI, and seven games are in development.', 'Axelord Studio 是位于美国加州圣何塞的独立游戏工作室，利用 AI 协同开发，正在同时制作七款游戏。'),
   skip: t('Skip to content', '跳到正文'),
   nav: { games: t('Games', '游戏'), log: t('Updates', '更新日志'), how: t('How we work', '工作方式'), contact: t('Contact', '联系') },
   other: t('中文', 'English'),
   hero: {
-    h: t('We are building six games at once.', '六款游戏，同时开工。'),
+    h: t('We are building seven games at once.', '七款游戏，同时开工。'),
     p: t('Axelord Studio is an independent game studio in San Jose, California. Our team works side by side with AI to design, program, paint and test every game.', 'Axelord Studio 是一家位于美国加州圣何塞的独立游戏工作室。我们的团队利用 AI 协同开发，每款游戏的设计、编程、美术和测试都是这样做出来的。'),
     alt: t('A colossal steel axe blade, shaped like the letter A, stands in a misty plain at dawn. Light pours through a diagonal cut in the blade and along the ground.', '黎明的雾中平原上，矗立着一枚形如字母 A 的巨大钢铁斧刃，光从刃上斜斜的切口涌出，沿地面铺展开来。'),
     scroll: t('Scroll to open the first game', '向下滚动，进入第一款游戏'),
@@ -39,7 +39,7 @@ export const site = {
     p: t('Questions, playtest offers, press or collaboration: one address reaches the team that makes the games.', '提问、试玩、媒体或合作，都写到同一个邮箱，收信的就是我们的开发团队。'),
     place: t('San Jose, California', '美国加州圣何塞'),
   },
-  foot: t('Conflict 2028 and Assault 2028 are works of fiction. Axe of Command is an invented story that borrows people and places from the Three Kingdoms period. AI Girls Campus is an unofficial, non-commercial fan work and is not affiliated with the companies behind the AI models. Much of the art on this site was made with image models and finished by hand.', '冲突2028 与突袭2028 均为虚构作品。汉末·授钺借用三国时期的人物和地名，剧情为架空创作。AI 少女家园是非官方、非商业的同人作品，与相关 AI 模型的公司没有关联。本站许多画面由图像模型生成，再经人工修整。'),
+  foot: t('Conflict 2028, Conflict 2028 Alpha and Assault 2028 are works of fiction. Axe of Command is an invented story that borrows people and places from the Three Kingdoms period. AI Girls Campus is an unofficial, non-commercial fan work and is not affiliated with the companies behind the AI models. Much of the art on this site was made with image models and finished by hand.', '冲突2028、冲突2028 Alpha 与突袭2028 均为虚构作品。汉末·授钺借用三国时期的人物和地名，剧情为架空创作。AI 少女家园是非官方、非商业的同人作品，与相关 AI 模型的公司没有关联。本站许多画面由图像模型生成，再经人工修整。'),
   page: {
     back: t('All games', '全部游戏'), facts: t('At a glance', '基本信息'), history: t('Version history', '版本历史'),
     kinds: { n: t('New', '新增内容'), i: t('Improved', '体验优化'), f: t('Fixed', '问题修复'), p: t('In the making', '正在筹备') }, current: t('Current version', '当前版本'),

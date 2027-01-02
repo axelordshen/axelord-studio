@@ -1033,7 +1033,6 @@
    "en": "By order of the court, the general’s guard may now be inspected before the battle.",
    "zh": "诏许阅视亲兵：将旗居中，四卫持盾，步伐可逐一检看。"
   },
-  "current": true,
   "points": [
    {
     "k": "n",
@@ -1054,6 +1053,614 @@
     "k": "i",
     "en": "The replay returns to the moment you left it",
     "zh": "退出后回到原先看到的那一刻"
+   }
+  ]
+ },
+ {
+  "id": "v0-75",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.75",
+   "zh": "V0.75"
+  },
+  "img": "v-0-75",
+  "title": {
+   "en": "Carts that must be guarded",
+   "zh": "护粮急单"
+  },
+  "summary": {
+   "en": "Carts in danger are listed by the hour they can still be reached.",
+   "zh": "粮车有险，追之有期；逐单列明，不误军食。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "A list of grain carts that still need guards, with the last day to send them, today’s risk and the cost",
+    "zh": "“护粮急单”列出待护粮车的追派期限、当日风险与花费"
+   },
+   {
+    "k": "n",
+    "en": "Supply accounts for each road: what arrived, what turned back and what was lost",
+    "zh": "“粮道对账”按道路汇总运单，入仓、折返、损失分列"
+   }
+  ]
+ },
+ {
+  "id": "v0-76",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.76",
+   "zh": "V0.76"
+  },
+  "img": "v-0-76",
+  "title": {
+   "en": "Relief columns and new governors",
+   "zh": "驰援四方，择守良臣"
+  },
+  "summary": {
+   "en": "Towns in danger may call for help, and a governor is chosen with care.",
+   "zh": "边城告急，可议驰援；太守县令，量才而任。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Emergency relief: armies may be sent to threatened towns every ten days. Off by default",
+    "zh": "新增“应急驰援”，每旬依已明军警议援，默认关闭"
+   },
+   {
+    "k": "n",
+    "en": "Compare what each candidate would bring a town before you appoint a governor",
+    "zh": "任命太守、县令之前，可比较各人治城的收成与贪腐"
+   },
+   {
+    "k": "n",
+    "en": "Roads, rivers and mountain paths are told apart on the map, with days and direction",
+    "zh": "行军地图区分官道、水路与山道，标明方向与日数"
+   }
+  ]
+ },
+ {
+  "id": "v0-77",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.77",
+   "zh": "V0.77"
+  },
+  "img": "v-0-77",
+  "title": {
+   "en": "Letters from home",
+   "zh": "军府家书"
+  },
+  "summary": {
+   "en": "Recruit within your means, and weigh each letter before you answer.",
+   "zh": "量力募兵，以安民生；家书七答，思而后批。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Recruit only as many as food and weapons allow. Off by default",
+    "zh": "“量力募兵”按军警、兵器与口粮征兵，默认关闭"
+   },
+   {
+    "k": "n",
+    "en": "See what each of the seven answers to a family letter would cost before you send it",
+    "zh": "家书七种批答，都可先看府库与官员的变化再定"
+   },
+   {
+    "k": "n",
+    "en": "Long marches number each town on the way and add up the days",
+    "zh": "多段行军为途经城池编号，累计天数"
+   }
+  ]
+ },
+ {
+  "id": "v0-78",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.78",
+   "zh": "V0.78"
+  },
+  "img": "v-0-78",
+  "title": {
+   "en": "Before the seals change hands",
+   "zh": "补缺之前，先看点将"
+  },
+  "summary": {
+   "en": "No seal is handed over until it is known who will be left to lead.",
+   "zh": "官印未授，先问军中尚有何人。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Filling vacant posts now shows who would still be free to lead an army",
+    "zh": "一键补缺前，列出补后仍可出征的主将与谋士"
+   },
+   {
+    "k": "n",
+    "en": "Warnings for towns with no friendly neighbour and too little grain",
+    "zh": "守粮预警标出四邻无援的孤城"
+   },
+   {
+    "k": "i",
+    "en": "Mountain passes have their own mark on the map",
+    "zh": "地图关隘换用双土台与木栅"
+   }
+  ]
+ },
+ {
+  "id": "v0-79",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.79",
+   "zh": "V0.79"
+  },
+  "img": "v-0-79",
+  "title": {
+   "en": "Towns that rise and fall",
+   "zh": "城池兴衰"
+  },
+  "summary": {
+   "en": "From the map alone one may read which towns prosper.",
+   "zh": "观一图，可知诸城盛衰。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Towns grow on the map as they prosper, and lose houses when they are damaged",
+    "zh": "地图城池随兴衰变化，受损则屋舍减少，修复则渐次恢复"
+   },
+   {
+    "k": "n",
+    "en": "Fill vacant posts while keeping your chosen commanders",
+    "zh": "补缺时可保留已点主将与谋士"
+   },
+   {
+    "k": "n",
+    "en": "Choose a unit after a battle and go straight to where it stood",
+    "zh": "战后选中一部，可直达其阵位"
+   }
+  ]
+ },
+ {
+  "id": "v0-80",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.80",
+   "zh": "V0.80"
+  },
+  "img": "v-0-80",
+  "title": {
+   "en": "Ten riders on parade",
+   "zh": "十骑演武"
+  },
+  "summary": {
+   "en": "Ten horsemen wheel before the stand, by order of the court.",
+   "zh": "奉诏阅骑，十骑列阵，回旋有度。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "A cavalry drill of ten riders, which can be turned and stepped through",
+    "zh": "新增十骑演武，可回转、逐步细看"
+   },
+   {
+    "k": "n",
+    "en": "A file of every march along the same road, with food and losses",
+    "zh": "同路战报汇总每次出兵的行粮与战损"
+   },
+   {
+    "k": "n",
+    "en": "Transfers and dismissals show what they would interrupt",
+    "zh": "任免交接之前，说明会中止哪些事务"
+   }
+  ]
+ },
+ {
+  "id": "v0-81",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.81",
+   "zh": "V0.81"
+  },
+  "img": "v-0-81",
+  "title": {
+   "en": "Repairs across the realm",
+   "zh": "全境修缮"
+  },
+  "summary": {
+   "en": "Walls and granaries throughout the realm may be mended by a single order.",
+   "zh": "一道诏令，诸城并修。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Order repairs in every town at once, after seeing the cost",
+    "zh": "可一次安排全境修缮，核对费用后发令"
+   },
+   {
+    "k": "n",
+    "en": "Name plates above each unit in the battle view, and a bar to move through the fight",
+    "zh": "阵位为各部挂出余兵名牌，可拖动进度回看"
+   },
+   {
+    "k": "i",
+    "en": "Ridges stand out more clearly around Jiangling and Jiameng",
+    "zh": "江陵、葭萌一带山脊更加分明"
+   }
+  ]
+ },
+ {
+  "id": "v0-82",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.82",
+   "zh": "V0.82"
+  },
+  "img": "v-0-82",
+  "title": {
+   "en": "The realm on a small scroll",
+   "zh": "天下小图"
+  },
+  "summary": {
+   "en": "A small map for the sleeve, and a list of towns in need.",
+   "zh": "袖中有图，案上有册。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "A small map of the realm, one key away",
+    "zh": "按 M 打开“天下小图”，移动视野、跳转目标"
+   },
+   {
+    "k": "n",
+    "en": "Sort towns by grain, garrison or danger",
+    "zh": "“城情筛查”按城库、守粮、敌警分别列出诸城"
+   },
+   {
+    "k": "n",
+    "en": "See what would be left at home before you split an army",
+    "zh": "分兵驰援之前，对照各档留守兵数"
+   }
+  ]
+ },
+ {
+  "id": "v0-83",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.83",
+   "zh": "V0.83"
+  },
+  "img": "v-0-83",
+  "title": {
+   "en": "Two armies, one day",
+   "zh": "合击有期"
+  },
+  "summary": {
+   "en": "The court will be reminded on the day two armies are to meet.",
+   "zh": "两军会师之日，届时提醒。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "A reminder on the day set for a joint attack, with the plan worked out again",
+    "zh": "合击之日到期提醒，并按当日军情重算"
+   },
+   {
+    "k": "n",
+    "en": "Send relief to several towns in one order",
+    "zh": "可跨城勾选，一并赈济"
+   },
+   {
+    "k": "i",
+    "en": "Ground, grass and shadows in the battle view",
+    "zh": "阵位增加黄土、草迹与阴影"
+   }
+  ]
+ },
+ {
+  "id": "v0-84",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.84",
+   "zh": "V0.84"
+  },
+  "img": "v-0-84",
+  "title": {
+   "en": "Merit and relief",
+   "zh": "论功与赈济"
+  },
+  "summary": {
+   "en": "Who turned the battle, and who shall be fed first.",
+   "zh": "战功归谁，赈粮先后，皆有所据。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "See what the plan, the guard and each ally contributed to a battle",
+    "zh": "战后可核军令、奇计、亲兵与援军各有何功"
+   },
+   {
+    "k": "n",
+    "en": "Compare opening the granary, sending grain first, or both",
+    "zh": "开仓、调粮或两者并行，可先比较后定"
+   },
+   {
+    "k": "i",
+    "en": "Harbours are marked with a single sail",
+    "zh": "港口改用单帆标记"
+   }
+  ]
+ },
+ {
+  "id": "v0-85",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.85",
+   "zh": "V0.85"
+  },
+  "img": "v-0-85",
+  "title": {
+   "en": "Council at the border",
+   "zh": "边城军议"
+  },
+  "summary": {
+   "en": "Three roads lie before the army. Let the council compare them.",
+   "zh": "前有三途，军议定之。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Compare road, river and mountain routes by days, food, losses and morale",
+    "zh": "“比路”按日数、军粮、折损与士气对照三种走法"
+   },
+   {
+    "k": "n",
+    "en": "A council list of every possible campaign from the border towns",
+    "zh": "“边城军议”列出各路出兵条件与留守"
+   },
+   {
+    "k": "f",
+    "en": "Long mountain marches misjudged the speed of a reduced army",
+    "zh": "修复长途山道按出发人数估算行速的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-86",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.86",
+   "zh": "V0.86"
+  },
+  "img": "v-0-86",
+  "title": {
+   "en": "Roads in three inks",
+   "zh": "三色行军图"
+  },
+  "summary": {
+   "en": "Roads in one ink, rivers in another, mountain paths in a third.",
+   "zh": "官道、水路、山道，各着一色。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Each kind of route has its own colour and day plates",
+    "zh": "官道、水路、山道分色绘制，日数牌标明路型"
+   },
+   {
+    "k": "n",
+    "en": "Check food at every stop on the way",
+    "zh": "途经各站，可核余粮与补领"
+   },
+   {
+    "k": "n",
+    "en": "A record of what your decisions gained and lost",
+    "zh": "施政簿新增“施政得失”"
+   }
+  ]
+ },
+ {
+  "id": "v0-87",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.87",
+   "zh": "V0.87"
+  },
+  "img": "v-0-87",
+  "title": {
+   "en": "Grain first, or soldiers first",
+   "zh": "先调粮，还是先募兵"
+  },
+  "summary": {
+   "en": "The treasury is one. Let the urgent come first.",
+   "zh": "府库唯一，先其所急。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "See which granary sends first and how much money will remain",
+    "zh": "可查哪一仓先出车，付完运费还余几何"
+   },
+   {
+    "k": "n",
+    "en": "A warning when recruiting would spend the money kept for relief",
+    "zh": "募兵若挤占急援之资，事先提醒"
+   },
+   {
+    "k": "i",
+    "en": "Small and large convoys have different plates",
+    "zh": "小批与常规粮车，车牌分明"
+   }
+  ]
+ },
+ {
+  "id": "v0-88",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.88",
+   "zh": "V0.88"
+  },
+  "img": "v-0-88",
+  "title": {
+   "en": "The whole campaign at a sitting",
+   "zh": "连看全役"
+  },
+  "summary": {
+   "en": "The battles of one campaign may be reviewed without a pause.",
+   "zh": "一役诸战，可连续回看。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Play every battle of a campaign one after another",
+    "zh": "同役战报可以连续播放"
+   },
+   {
+    "k": "n",
+    "en": "Compare the ways to use the ruler’s guard",
+    "zh": "亲兵接应可比较护锋与策应的代价"
+   },
+   {
+    "k": "n",
+    "en": "Fill a vacant garrison post in time for an enemy’s arrival",
+    "zh": "敌警之中，可为无尉之城及时择人"
+   }
+  ]
+ },
+ {
+  "id": "v0-89",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.89",
+   "zh": "V0.89"
+  },
+  "img": "v-0-89",
+  "title": {
+   "en": "Banners on the road",
+   "zh": "点旗问军"
+  },
+  "summary": {
+   "en": "Touch a banner on the map and its army will answer.",
+   "zh": "点图上之旗，其军应声。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Select an army by its banner on the map",
+    "zh": "行营中可直接点选地图上的行军旗"
+   },
+   {
+    "k": "n",
+    "en": "Let the guard wait for the right day to set out",
+    "zh": "亲兵可“择日候令”，算准时机再发"
+   },
+   {
+    "k": "n",
+    "en": "Compare last year’s accounts with the town today",
+    "zh": "营建年报可“查今况”，新旧对照"
+   }
+  ]
+ },
+ {
+  "id": "v0-90",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.90",
+   "zh": "V0.90"
+  },
+  "img": "v-0-90",
+  "title": {
+   "en": "In the front rank",
+   "zh": "随阵而观"
+  },
+  "summary": {
+   "en": "Follow any unit into the line and see what it gave.",
+   "zh": "随一部入阵，观其进退得失。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Jump from any unit in the report to its place in the battle",
+    "zh": "交锋回看可跳到各部阵位，查投入与余兵"
+   },
+   {
+    "k": "n",
+    "en": "Weigh the food for holding on against the food for going home",
+    "zh": "围城之际，可比较续围与回师的粮情"
+   },
+   {
+    "k": "n",
+    "en": "A petitioner’s family, teachers and possible successors in one place",
+    "zh": "家书可查呈奏人的亲缘、师承与接任人选"
+   }
+  ]
+ },
+ {
+  "id": "v0-91",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.91",
+   "zh": "V0.91"
+  },
+  "img": "v-0-91",
+  "title": {
+   "en": "A council before joining forces",
+   "zh": "会师军议"
+  },
+  "summary": {
+   "en": "Two armies that cannot help each other should not march.",
+   "zh": "前后不能相援，则缓其行。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Armies hold back when they could not support each other. Off by default",
+    "zh": "“会师军议”遇前后难援则暂缓出兵，默认关闭"
+   },
+   {
+    "k": "n",
+    "en": "Towns listed by the day they first need help",
+    "zh": "“本季救急”按最早需办之日排列诸城"
+   },
+   {
+    "k": "n",
+    "en": "Press T to hold the battle at contact or at its result",
+    "zh": "按 T 定格，对照接敌与战果"
+   }
+  ]
+ },
+ {
+  "id": "v0-92",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.92",
+   "zh": "V0.92"
+  },
+  "img": "v-0-92",
+  "title": {
+   "en": "Two granaries side by side",
+   "zh": "两城粮账"
+  },
+  "summary": {
+   "en": "Two towns, one cart of grain. The accounts are laid side by side.",
+   "zh": "两城待哺，一车之粮，账目并陈。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "Compare two towns in one table: first shortage, people’s grain and what is left",
+    "zh": "“两城对照”并列首缺日期、军民粮缺口与季末余粮"
+   },
+   {
+    "k": "n",
+    "en": "Switch between carts that pass each other on the same road",
+    "zh": "同路相向的粮车可以轮流查看"
+   },
+   {
+    "k": "i",
+    "en": "Soldiers march and strike with more natural steps",
+    "zh": "兵卒步态与突刺更加自然"
    }
   ]
  }

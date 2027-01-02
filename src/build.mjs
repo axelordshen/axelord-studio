@@ -82,7 +82,7 @@ ${body}
 <a class="brand" href="${home}">${mark()}<span>Axelord<i> Studio</i></span></a>
 <p>${s(site.foot)}</p>
 <ul>${games.map(g => `<li><a href="${home}${g.slug}/">${s(g.name)}</a></li>`).join('')}</ul>
-<p class="foot-end"><span>© 2026 ${site.name}</span> <span>${s(site.contact.place)}</span> <a href="mailto:${site.email}">${site.email}</a></p>
+<p class="foot-end"><span>© 2026–2027 ${site.name}</span> <span>${s(site.contact.place)}</span> <a href="mailto:${site.email}">${site.email}</a></p>
 </div>
 </footer>
 </body>
@@ -169,7 +169,7 @@ ${g.viewer.clips ? `<div class="picks clips" role="group" aria-label="${lang ===
   const scar = g.scarcity, scarcity = scar && `<section class="scarcity" data-full="${esc(s(scar.full))}" data-held="${esc(s(scar.held))}"><div><h2>${s(scar.title)}</h2><p>${s(scar.body)}</p><p class="sc-say" aria-live="polite"></p></div><div class="sc-rig">${scar.inputs.map((n, i) => `<label><span>${s(n)}</span><input type="range" min="10" max="100" value="${[92, 78, 54, 86][i]}"><output></output></label>`).join('')}<div class="sc-out"><span>${s(scar.output)}</span><i><b></b></i><output></output></div></div></section>`
   const people = g.people && `<section class="people"><div><h2>${s(g.people.title)}</h2><p>${s(g.people.body)}</p></div><ul>${g.people.items.map(([n, cap]) => `<li><figure>${img(`${g.slug}/${n}`, '', { sizes: '(max-width: 900px) 45vw, 22vw' })}<figcaption>${s(cap)}</figcaption></figure></li>`).join('')}</ul></section>`
   const n3 = g.preview, reel = q => `<figure><div class="clip-frame">${video(q.video, lang, { label: s(q.cap) })}<button type="button" class="vbtn" data-pause="${s(P.pause)}" data-play="${s(P.play)}" aria-label="${s(P.pause)}">${icon.pause}</button></div><figcaption>${s(q.cap)}</figcaption></figure>`
-  const preview = n3 && `<section class="clip preview"><div class="slices-head"><h2>${s(n3.title)}</h2><p>${s(n3.body)}</p></div>${reel(n3)}<div class="preview-shots">${n3.shots.map(([n, alt]) => `<figure>${zoom(n, s(alt), '(max-width: 900px) 100vw, 33vw')}</figure>`).join('')}</div><div class="slices-head preview-more"><h3>${s(n3.more.title)}</h3><p>${s(n3.more.body)}</p></div>${reel(n3.more)}</section>`
+  const preview = n3 && `<section class="clip preview"><div class="slices-head"><h2>${s(n3.title)}</h2><p>${s(n3.body)}</p></div>${reel(n3)}${n3.shots ? `<div class="preview-shots">${n3.shots.map(([n, alt]) => `<figure>${zoom(n, s(alt), '(max-width: 900px) 100vw, 33vw')}</figure>`).join('')}</div>` : ''}<div class="slices-head preview-more"><h3>${s(n3.more.title)}</h3><p>${s(n3.more.body)}</p></div>${reel(n3.more)}</section>`
   const clip = g.video && `<section class="clip"><figure><div class="clip-frame">${video(g.video.src, lang, { label: s(g.video.cap) })}<button type="button" class="vbtn" data-pause="${s(P.pause)}" data-play="${s(P.play)}" aria-label="${s(P.pause)}">${icon.pause}</button></div><figcaption>${s(g.video.cap)}</figcaption></figure></section>`
   const names = g.castTitle && `<section class="cast"><h2>${s(g.castTitle)}</h2><dl>${cast.map(q => `<div><dt>${s(q.name)}</dt><dd>${s(q.look)}</dd></div>`).join('')}</dl></section>`
   // points are grouped as new, improved, fixed and planned

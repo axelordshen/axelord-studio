@@ -1286,42 +1286,6 @@
   ]
  },
  {
-  "id": "edition-3d",
-  "date": "2026-12-31",
-  "label": null,
-  "img": "3d-street",
-  "title": {
-   "en": "A 3D edition is in preparation",
-   "zh": "3D 版进入筹备"
-  },
-  "summary": {
-   "en": "Headquarters has approved a second theatre: the same war, seen from street level.",
-   "zh": "统帅部批准开辟第二战场：同一场战争，从街道上看。"
-  },
-  "points": [
-   {
-    "k": "p",
-    "en": "A separate edition in full 3D. The camera can come down from straight above to the street",
-    "zh": "独立的全 3D 版本，镜头可以从正上方一路落到街面"
-   },
-   {
-    "k": "p",
-    "en": "The same rules and the same AI commander",
-    "zh": "沿用现有的规则和 AI 指挥官"
-   },
-   {
-    "k": "p",
-    "en": "Vehicles, buildings and trees at their real size, with real light and shadow",
-    "zh": "车辆、房屋和树木按真实大小呈现，光影随之而变"
-   },
-   {
-    "k": "p",
-    "en": "The top-down edition continues alongside it, and both can be installed together",
-    "zh": "俯视版继续更新，两个版本可以同时安装"
-   }
-  ]
- },
- {
   "id": "v0-9-5",
   "date": "2026-12-31",
   "label": {
@@ -1611,42 +1575,6 @@
     "k": "i",
     "en": "Deputies see the troops you command yourself, keep their units together and look to nearby objectives first",
     "zh": "副官会配合你亲自指挥的部队，队伍不再拆散，优先处理近处的据点"
-   }
-  ]
- },
- {
-  "id": "infantry-3d",
-  "date": "2027-01-01",
-  "label": null,
-  "img": "3d-infantry",
-  "title": {
-   "en": "3D edition: infantry trials",
-   "zh": "3D 版步兵试训"
-  },
-  "summary": {
-   "en": "The first squads of the 3D edition have reported to the training ground.",
-   "zh": "3D 版首批步兵进入训练场，开始合练。"
-  },
-  "points": [
-   {
-    "k": "p",
-    "en": "Soldiers find their own cover behind walls, sandbags and tanks, and look for a new place when the cover moves",
-    "zh": "士兵自己寻找掩体，墙、沙袋和坦克都能躲；坦克开走了，就另找地方"
-   },
-   {
-    "k": "p",
-    "en": "Soldiers lean out to fire, duck back and reload. Under heavy fire they stay down or shoot blind",
-    "zh": "探头射击、缩回、换弹；火力太猛时压低身子，或举枪盲射"
-   },
-   {
-    "k": "p",
-    "en": "Courage, patience and reaction differ from one soldier to the next",
-    "zh": "每个人的胆量、耐心和反应快慢各不相同"
-   },
-   {
-    "k": "p",
-    "en": "Part of the squad moves while the rest give covering fire",
-    "zh": "一部分人转移，其余的人掩护"
    }
   ]
  },
