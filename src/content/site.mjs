@@ -25,8 +25,8 @@ export const site = {
     all: t('All games', '全部游戏'), more: t('Show all entries', '显示全部记录'), read: t('Read this entry', '查看这一条'),
   },
   how: {
-    h: t('People decide, SI builds alongside', '人来拿主意，SI 协同开发'),
-    lead: t('The team decides what a game should feel like and has the last word on everything in it. SI helps us build, paint and test it faster.', '一款游戏该是什么感觉，由团队决定，每一处取舍也由团队拍板。SI 帮我们更快地搭建、绘制和测试。'),
+    h: t('People decide, AI builds alongside', '人来拿主意，AI 协同开发'),
+    lead: t('The team decides what a game should feel like and has the last word on everything in it. AI helps us build, paint and test it faster.', '一款游戏该是什么感觉，由团队决定，每一处取舍也由团队拍板。AI 帮我们更快地搭建、绘制和测试。'),
     steps: [
       { img: 'daoxin/hero', cap: t('A drawing', '一张设定图'), h: t('Decide what it is', '先想清楚'), p: t('Every game starts as a written design. The team sets the rules, the tone and the limits before any code exists.', '每款游戏都从一份设计文档开始。规则、气质和边界由团队定下，之后才写代码。') },
       { img: 'daoxin/turnaround', cap: t('A 3D model', '一个 3D 模型'), h: t('Let machines draft', '让机器打草稿'), p: t('Image and 3D models run on the studio’s own graphics cards. Many drafts are rejected. The ones that stay are cut, repainted and matched to the rest of the game.', '图像和 3D 模型在工作室自己的显卡上生成。许多草稿会被淘汰，留下来的再经过裁切、重绘，直到和整个游戏对得上。') },
