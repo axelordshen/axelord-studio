@@ -85,6 +85,7 @@ ${body}
 <p class="foot-end"><span>© 2026–2027 ${site.name}</span> <span>${s(site.contact.place)}</span> <a href="mailto:${site.email}">${site.email}</a></p>
 </div>
 </footer>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2e92917d294246f3a99e131231fc29ed"}'></script>
 </body>
 </html>
 `

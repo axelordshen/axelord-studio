@@ -22,6 +22,7 @@ Do not edit `index.html` or the pages in the game folders by hand. The build ove
 ## Less common jobs
 
 - **New Chinese headings:** the display font contains only the characters in use. Run `python src/fonts.py <folder with the source fonts>`, then build again. The file lists the fonts it needs.
+- **Visitor statistics:** every page loads Cloudflare Web Analytics, which shows nothing on the page and uses no cookies. The script tag is at the end of the page template in `src/build.mjs`.
 - **3D viewer:** `src/viewer.js` is bundled with esbuild and three.js into `assets/js/viewer.js`.
 
 ## Brand
