@@ -62,7 +62,7 @@ if (!calm.matches) {
 /* ---------- videos load and play only while they can be seen ---------- */
 const run = (v, on) => { if (on && !v.src) v.src = v.dataset.src; if (on && !v.dataset.held) v.play().catch(() => {}); else if (!v.paused) v.pause() }
 const vids = new IntersectionObserver(es => es.forEach(e => run(e.target, e.isIntersecting)), { rootMargin: '15%' })
-$$('.clip video').forEach(v => {
+$$('.clip video, .hist-clip video').forEach(v => {
   const b = v.parentNode.querySelector('.vbtn'), set = off => { b.classList.toggle('off', off); b.setAttribute('aria-label', off ? b.dataset.play : b.dataset.pause); if (off) v.dataset.held = 1; else delete v.dataset.held }
   if (calm.matches) set(true); vids.observe(v); b.addEventListener('click', () => { const off = !v.dataset.held; set(off); if (!v.src) v.src = v.dataset.src; off ? v.pause() : v.play() })
 })

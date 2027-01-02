@@ -1,0 +1,416 @@
+[
+ {
+  "id": "edition-3d",
+  "date": "2026-12-31",
+  "label": null,
+  "img": "3d-street",
+  "title": {
+   "en": "A 3D edition is in preparation",
+   "zh": "3D 版进入筹备"
+  },
+  "summary": {
+   "en": "Headquarters has approved a second theatre: the same war, seen from street level.",
+   "zh": "统帅部批准开辟第二战场：同一场战争，从街道上看。"
+  },
+  "points": [
+   {
+    "k": "p",
+    "en": "A separate edition in full 3D. The camera can come down from straight above to the street",
+    "zh": "独立的全 3D 版本，镜头可以从正上方一路落到街面"
+   },
+   {
+    "k": "p",
+    "en": "The same rules and the same AI commander",
+    "zh": "沿用现有的规则和 AI 指挥官"
+   },
+   {
+    "k": "p",
+    "en": "Vehicles, buildings and trees at their real size, with real light and shadow",
+    "zh": "车辆、房屋和树木按真实大小呈现，光影随之而变"
+   },
+   {
+    "k": "p",
+    "en": "The top-down edition continues alongside it, and both can be installed together",
+    "zh": "俯视版继续更新，两个版本可以同时安装"
+   }
+  ]
+ },
+ {
+  "id": "infantry-3d",
+  "date": "2027-01-01",
+  "label": null,
+  "img": "3d-infantry",
+  "title": {
+   "en": "3D edition: infantry trials",
+   "zh": "3D 版步兵试训"
+  },
+  "summary": {
+   "en": "The first squads of the 3D edition have reported to the training ground.",
+   "zh": "3D 版首批步兵进入训练场，开始合练。"
+  },
+  "points": [
+   {
+    "k": "p",
+    "en": "Soldiers find their own cover behind walls, sandbags and tanks, and look for a new place when the cover moves",
+    "zh": "士兵自己寻找掩体，墙、沙袋和坦克都能躲；坦克开走了，就另找地方"
+   },
+   {
+    "k": "p",
+    "en": "Soldiers lean out to fire, duck back and reload. Under heavy fire they stay down or shoot blind",
+    "zh": "探头射击、缩回、换弹；火力太猛时压低身子，或举枪盲射"
+   },
+   {
+    "k": "p",
+    "en": "Courage, patience and reaction differ from one soldier to the next",
+    "zh": "每个人的胆量、耐心和反应快慢各不相同"
+   },
+   {
+    "k": "p",
+    "en": "Part of the squad moves while the rest give covering fire",
+    "zh": "一部分人转移，其余的人掩护"
+   }
+  ]
+ },
+ {
+  "id": "v0-1-0",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.1.0",
+   "zh": "V0.1.0"
+  },
+  "img": "v-0-1-0",
+  "title": {
+   "en": "First deployment",
+   "zh": "首次部署"
+  },
+  "summary": {
+   "en": "The trials unit has taken the field. The first battle in full 3D can be played from start to finish.",
+   "zh": "试验部队开赴战场，第一场全 3D 战斗可以从头打到尾。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Eleven maps rebuilt in 3D, with real slopes, rivers, woods and buildings. 81 landmarks and every bridge stand on them",
+    "zh": "十一张地图全部进入 3D：山坡、河流、树林和楼房都是立体的，81 座地标和每一座桥都立了起来"
+   },
+   {
+    "k": "n",
+    "en": "Hold the middle mouse button to swing the camera round. Click it once to straighten up",
+    "zh": "按住鼠标中键转动镜头，点一下回正"
+   },
+   {
+    "k": "n",
+    "en": "Turrets turn, barrels lift and rotors spin. Slat armour and other add-ons show on the vehicle",
+    "zh": "炮塔会转，炮管会抬，旋翼会动；格栅和附加装甲都装在车上，看得见"
+   },
+   {
+    "k": "n",
+    "en": "Infantry from the training ground join the battle",
+    "zh": "训练场的步兵投入实战"
+   },
+   {
+    "k": "n",
+    "en": "Moscow has snow on the roofs and ice on the river",
+    "zh": "莫斯科有积雪，河面结着冰"
+   },
+   {
+    "k": "i",
+    "en": "Tall towers are rarer, and now worth fighting for as high ground",
+    "zh": "高楼减少，留下的成了必争的制高点"
+   }
+  ]
+ },
+ {
+  "id": "v0-2-0",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.2.0",
+   "zh": "V0.2.0"
+  },
+  "img": "v-0-2-0",
+  "title": {
+   "en": "Twenty ways to fight",
+   "zh": "二十套打法"
+  },
+  "summary": {
+   "en": "Each of the four sides now chooses one of five ways to fight.",
+   "zh": "四个国家重新整编，各有五套打法可选。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Five battle plans for each side, such as heavy armour, wheeled reaction, infantry assault, combined arms and massed artillery",
+    "zh": "每国五套侧重，包括重甲突击、轮式快反、步兵攻坚、均衡合成和炮火压制等"
+   },
+   {
+    "k": "n",
+    "en": "130 types of unit in the opening line-up, with ground forces first",
+    "zh": "首批 130 种单位参战，以地面部队为主"
+   },
+   {
+    "k": "n",
+    "en": "Boats on the water. Patrol craft and ferries keep their rounds and leave a wake",
+    "zh": "水面上有了船只，巡逻艇和渡轮往来航行，身后拖着尾浪"
+   },
+   {
+    "k": "n",
+    "en": "Whole squads stand in the database in 3D, and can be turned and enlarged",
+    "zh": "百科里的步兵班以 3D 列队，可以转动、拉近"
+   },
+   {
+    "k": "i",
+    "en": "Ground textures taken from photographs, with grass that stands up close to the camera",
+    "zh": "地面换用实拍材质，镜头近处能看见立起来的草"
+   },
+   {
+    "k": "f",
+    "en": "Vehicles could get stuck at riverbanks and bridgeheads",
+    "zh": "修复车辆在河边和桥头卡住的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-3-0",
+  "date": "2027-01-01",
+  "label": {
+   "en": "V0.3.0",
+   "zh": "V0.3.0"
+  },
+  "img": "v-0-3-0",
+  "title": {
+   "en": "The land comes alive",
+   "zh": "山河换新颜"
+  },
+  "summary": {
+   "en": "The ground crews have been out. Every tree, roof and field has been looked at again.",
+   "zh": "战场勘察完毕，一草一木重新布置。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Real tree models: pine, oak, maple, birch, poplar, palm and more, each easy to tell apart",
+    "zh": "树木全部换成真实模型，松、橡、枫、桦、白杨、椰枣，一眼就能认出品种"
+   },
+   {
+    "k": "n",
+    "en": "Fences, hedges, road signs, guard rails and fallen logs. Tanks can flatten them",
+    "zh": "新增栅栏、树篱、路牌、护栏和倒木，坦克可以压倒"
+   },
+   {
+    "k": "i",
+    "en": "Photographed materials for ploughed fields, stubble, desert, snow, asphalt and concrete",
+    "zh": "犁过的田、麦茬、沙漠、积雪、沥青和水泥，各用各的实拍材质"
+   },
+   {
+    "k": "i",
+    "en": "Roof tiles, bricks and plaster can be made out close up",
+    "zh": "走近了能看清瓦片、砖缝和抹灰"
+   },
+   {
+    "k": "i",
+    "en": "Street lamps, benches, containers, tractors and water towers replaced with new models",
+    "zh": "路灯、长椅、集装箱、拖拉机和水塔等换用新模型"
+   }
+  ]
+ },
+ {
+  "id": "v0-4-0",
+  "date": "2027-01-02",
+  "label": {
+   "en": "V0.4.0",
+   "zh": "V0.4.0"
+  },
+  "img": "v-0-4-0",
+  "clip": "redaxe-infantry",
+  "title": {
+   "en": "Infantry, move out",
+   "zh": "步兵出击"
+  },
+  "summary": {
+   "en": "New uniforms, new weapons and new orders. The infantry is ready.",
+   "zh": "新军服、新武器、新动作，步兵准备就绪。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Nine new infantry squads, among them SEAL Team Six, the Alpha Group, the Sea Dragons and medical teams who treat the wounded on foot",
+    "zh": "新增九种步兵，包括海豹六队、阿尔法、蛟龙突击队，以及徒步救人的医疗队"
+   },
+   {
+    "k": "n",
+    "en": "Soldiers run crouched, slide into cover, throw grenades, reload lying down and dress wounds",
+    "zh": "士兵会弯腰疾进、滑进掩体、投掷手雷、趴着换弹、跪地包扎"
+   },
+   {
+    "k": "n",
+    "en": "79 hand-held weapons. What the rules say a soldier carries is what you see",
+    "zh": "79 件手持武器，规则里写拿什么，手里就是什么"
+   },
+   {
+    "k": "n",
+    "en": "Deputies can run supplies, aircraft, or long-range fire and air defence for you",
+    "zh": "副官可以代管后勤、空军，以及远程火力与防空"
+   },
+   {
+    "k": "n",
+    "en": "Before a unit arrives, its outline stands on the ground in 3D",
+    "zh": "部署时，单位的立体投影直接站在地面上"
+   },
+   {
+    "k": "i",
+    "en": "Explosions, muzzle flashes, tracers, missile trails and smoke replaced with volumetric effects",
+    "zh": "爆炸、炮口焰、曳光、导弹尾烟和烟幕换成体积特效"
+   },
+   {
+    "k": "i",
+    "en": "Roads joined up on all eleven maps, and forward bases rebuilt with towers, walls and wire",
+    "zh": "十一张地图的道路全部贯通，前线基地重建，有了哨塔、围墙和铁丝网"
+   },
+   {
+    "k": "f",
+    "en": "Enlarging a unit in the database could close the game",
+    "zh": "修复百科放大查看时闪退的问题"
+   }
+  ]
+ },
+ {
+  "id": "v0-5-0",
+  "date": "2027-01-02",
+  "label": {
+   "en": "V0.5.0",
+   "zh": "V0.5.0"
+  },
+  "img": "v-0-5-0",
+  "clip": "redaxe-desert",
+  "title": {
+   "en": "The axe has a name",
+   "zh": "斧已有名"
+  },
+  "summary": {
+   "en": "The trials are over. From today this game is Red Axe.",
+   "zh": "试训结束，今日起，此战名为“赤斧”。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Conflict 2028 Alpha is now Red Axe, with a new title and icon",
+    "zh": "《冲突2028 Alpha》更名为《赤斧》，标题与图标全部换新"
+   },
+   {
+    "k": "n",
+    "en": "245 more types of unit join the line-up. Jets, airdrops and heavy helicopters are back",
+    "zh": "245 种单位归队，固定翼、空投和重型直升机重返战场"
+   },
+   {
+    "k": "n",
+    "en": "Five specialisms for each side return. Choose two, or start from one of 40 ready-made decks",
+    "zh": "每国五个专精回归，五选二组成卡组，四十套现成卡组可以直接使用"
+   },
+   {
+    "k": "n",
+    "en": "43 infantry squads take the names of real units",
+    "zh": "43 种步兵换用真实部队的名号"
+   }
+  ]
+ },
+ {
+  "id": "v0-6-0",
+  "date": "2027-01-02",
+  "label": {
+   "en": "V0.6.0",
+   "zh": "V0.6.0"
+  },
+  "img": "v-0-6-0",
+  "clip": "redaxe-valley",
+  "title": {
+   "en": "A new light on the war",
+   "zh": "战场换了天光"
+  },
+  "summary": {
+   "en": "The interface has been stripped to what matters, and every map has its own sky.",
+   "zh": "界面化繁为简，每张地图各有天色。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "A completely new interface: flat, dark and clear. In battle, red means the enemy",
+    "zh": "界面全套换新，简洁深色；对局里，红色只代表敌人"
+   },
+   {
+    "k": "n",
+    "en": "A new front page with a flag-raising scene for each of the four sides",
+    "zh": "首页重做，四国各有一幅插旗画面"
+   },
+   {
+    "k": "n",
+    "en": "Each map has its own light and colour, with mist on the river, dust behind vehicles and hills beyond the edge of the map",
+    "zh": "每张地图各有光线与色调：河上起薄雾，车后扬尘土，远处有群山"
+   },
+   {
+    "k": "n",
+    "en": "Rain over London, with wet roads, puddles and sound",
+    "zh": "伦敦下起了雨，路面湿滑，积水映着光，听得见雨声"
+   },
+   {
+    "k": "i",
+    "en": "Recorded sounds for tank engines, tracks, turrets and guns",
+    "zh": "坦克的引擎、履带、炮塔和开炮换成实录音效"
+   },
+   {
+    "k": "n",
+    "en": "Four levels of 3D picture quality",
+    "zh": "3D 画质分为四档"
+   }
+  ]
+ },
+ {
+  "id": "v0-6-1",
+  "date": "2027-01-02",
+  "label": {
+   "en": "V0.6.1",
+   "zh": "V0.6.1"
+  },
+  "img": "faces",
+  "title": {
+   "en": "Faces under the helmets",
+   "zh": "盔檐之下"
+  },
+  "summary": {
+   "en": "No two soldiers in the front rank look the same.",
+   "zh": "前排列兵，人人面目不同。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "Eight faces for each side, so the first eight soldiers in a squad all differ",
+    "zh": "每国八张不同的脸，一个班前八个人不重样"
+   },
+   {
+    "k": "n",
+    "en": "Sunglasses, balaclavas and dust on the face vary from one soldier to the next",
+    "zh": "墨镜、头套和脸上的灰土，因人而异"
+   },
+   {
+    "k": "n",
+    "en": "Collapsed buildings leave bricks and concrete around their walls",
+    "zh": "楼房倒塌后，墙根堆着碎砖与水泥块"
+   },
+   {
+    "k": "i",
+    "en": "Rivers seen from low down reflect the far bank",
+    "zh": "贴近水面看河，映出对岸的树与山"
+   },
+   {
+    "k": "i",
+    "en": "Bridges show gravel and cracks up close",
+    "zh": "桥面近看有石子与裂纹"
+   },
+   {
+    "k": "f",
+    "en": "Stray fences stood in the middle of some roads",
+    "zh": "清除部分道路中间多余的篱笆"
+   }
+  ]
+ }
+]

@@ -1645,7 +1645,6 @@
    "en": "Two towns, one cart of grain. The accounts are laid side by side.",
    "zh": "两城待哺，一车之粮，账目并陈。"
   },
-  "current": true,
   "points": [
    {
     "k": "n",
@@ -1661,6 +1660,109 @@
     "k": "i",
     "en": "Soldiers march and strike with more natural steps",
     "zh": "兵卒步态与突刺更加自然"
+   }
+  ]
+ },
+ {
+  "id": "v0-93",
+  "date": "2027-01-02",
+  "label": {
+   "en": "V0.93",
+   "zh": "V0.93"
+  },
+  "img": "v-0-93",
+  "title": {
+   "en": "The last day to send a cart",
+   "zh": "最晚何日发车"
+  },
+  "summary": {
+   "en": "Help that leaves too late is no help at all.",
+   "zh": "救急之粮，过期则无益。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Compare every granary that could send help: cost, guards and what both towns would have left",
+    "zh": "“选发仓”并列可发车的邻仓，对照运费、护卫与两城余缺"
+   },
+   {
+    "k": "n",
+    "en": "See the last day a cart can leave and still arrive in time",
+    "zh": "标明最晚发车日，过时则提醒"
+   },
+   {
+    "k": "n",
+    "en": "Prepare for a safe road or for a raid",
+    "zh": "可按无劫或遇劫两种情形备粮"
+   }
+  ]
+ },
+ {
+  "id": "v0-94",
+  "date": "2027-01-02",
+  "label": {
+   "en": "V0.94",
+   "zh": "V0.94"
+  },
+  "img": "v-0-94",
+  "title": {
+   "en": "Fine grain for the march",
+   "zh": "精粮专运"
+  },
+  "summary": {
+   "en": "An army that marches far must be fed well.",
+   "zh": "远征之师，食不可粗。"
+  },
+  "points": [
+   {
+    "k": "n",
+    "en": "Send fine grain from town to town by the cart, and follow it on the road",
+    "zh": "精粮可跨城专运，按百石装车，沿途可查"
+   },
+   {
+    "k": "n",
+    "en": "Go straight to the mill when the stores run short",
+    "zh": "仓中不足时，可直接前往碾坊"
+   },
+   {
+    "k": "i",
+    "en": "Receipts and stores count fine grain on its own",
+    "zh": "到仓与结算单列精粮"
+   }
+  ]
+ },
+ {
+  "id": "v0-95",
+  "date": "2027-01-02",
+  "label": {
+   "en": "V0.95",
+   "zh": "V0.95"
+  },
+  "img": "v-0-95",
+  "title": {
+   "en": "Grain before the drums",
+   "zh": "备征调粮"
+  },
+  "summary": {
+   "en": "Count the men, count the grain, then beat the drum.",
+   "zh": "先点兵，再点粮，而后击鼓。"
+  },
+  "current": true,
+  "points": [
+   {
+    "k": "n",
+    "en": "Plan the fine grain for a campaign by the number of men you mean to send",
+    "zh": "按拟出征兵额估算精粮缺口，逐仓比较"
+   },
+   {
+    "k": "n",
+    "en": "Scout each road before the council meets",
+    "zh": "军议之前，可逐路派侦"
+   },
+   {
+    "k": "i",
+    "en": "Mud, grass and low hills added around the battlefield",
+    "zh": "交锋战场新添泥地、草斑与外围缓坡"
    }
   ]
  }

@@ -11,7 +11,7 @@
 :root {
   --steel: #dfe4e5; --steel-2: #cbd3d5; --ink: #16242b; --ink-2: #3a4c54;
   /* temper colours: what steel turns as it is heated, one per game */
-  --t1: #c6963a; --t2: #a9603a; --t3: #7c4672; --t4: #44589f; --t5: #6c9fb6; --t6: #7ba38b; --t7: #7d7f3c;
+  --t1: #c6963a; --t2: #a9603a; --t3: #7c4672; --t4: #44589f; --t5: #6c9fb6; --t6: #7ba38b; --t7: #a5281f;
   --light: #ffe9b8;
   --bg: var(--steel); --fg: var(--ink); --mut: var(--ink-2); --ac: #7a3f1f; --panel: var(--steel-2);
   --display: Grenze, "Song Cut", "Grenze Fallback", "Songti SC", "Noto Serif SC", serif;
@@ -23,7 +23,7 @@
   --cut: .36397; /* tan 20deg */
 }
 .w-conflict { --bg: #12191b; --fg: #ece7db; --mut: #b9b5a8; --ac: #dfb661; --panel: #1d2729 }
-.w-alpha { --bg: #171a13; --fg: #efebdb; --mut: #bdbba6; --ac: #f0a047; --panel: #24281c }
+.w-redaxe { --bg: #15110f; --fg: #f1e9df; --mut: #bdb2a7; --ac: #ff6a4d; --panel: #251c19 }
 .w-g2 { --bg: #121b29; --fg: #e7eef4; --mut: #a6b6c5; --ac: #f3b944; --panel: #1b283a }
 .w-daoxin { --bg: #ece8db; --fg: #20282b; --mut: #50564f; --ac: #9a2d25; --panel: #dfdac9 }
 .w-cast { --bg: #eff3f5; --fg: #20283a; --mut: #4f5a72; --ac: #3f4bb8; --panel: #dfe6ea }
@@ -41,6 +41,7 @@ img, video, svg { display: block; max-width: 100% }
 img { height: auto }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0 }
 ul, ol { list-style: none }
+.keep { white-space: nowrap }
 h1, h2, h3 { font-family: var(--display); font-weight: 750; line-height: .98; letter-spacing: -.012em; text-wrap: balance }
 html:lang(zh) :is(h1, h2, h3) { line-height: 1.22; letter-spacing: 0; font-weight: 900 }
 h2 { font-size: clamp(2.3rem, 4.6vw, 4.2rem) }
@@ -81,7 +82,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .hero-media img { object-position: 74% 24% }
 canvas.depth { pointer-events: none }
 .hero-text { position: relative; padding: clamp(6.5rem, 17svh, 11rem) var(--pad) 0; max-width: min(56rem, 62vw) }
-.hero h1 { font-size: clamp(3rem, 6.6vw, 6.4rem); line-height: .9; letter-spacing: -.022em; font-weight: 800; max-width: 9.4em }
+.hero h1 { font-size: clamp(3rem, 6.6vw, 6.4rem); line-height: .9; letter-spacing: -.022em; font-weight: 800; max-width: 10.6em }
 html:lang(zh) .hero h1 { font-size: clamp(2.6rem, 5.6vw, 5.2rem); line-height: 1.14 }
 .hero-text p { margin-top: clamp(1.1rem, 2.4vw, 1.9rem); max-width: 33em; font-size: clamp(1.15rem, 1.45vw, 1.42rem); line-height: 1.45 }
 html:lang(zh) .hero-text p { font-size: clamp(1.02rem, 1.2vw, 1.2rem); line-height: 1.8 }
@@ -110,7 +111,7 @@ html:lang(en) .world.w-shouyue h2 { font-size: clamp(3.1rem, 7.2vw, 6.6rem) }
 .world.w-cast .world-media video { left: 38%; width: 62%; object-position: 45% 50% }
 .world.w-g2 .world-media img { object-position: 50% 22% }
 .world-media::before { content: ""; position: absolute; z-index: 1; inset: 0 0 auto; height: 8.5rem; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 78%, transparent), transparent) }
-.world:is(.w-conflict, .w-alpha) .world-media::before { height: 10rem; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 92%, transparent), color-mix(in srgb, var(--bg) 74%, transparent) 42%, transparent) }
+.world:is(.w-conflict, .w-redaxe) .world-media::before { height: 10rem; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 92%, transparent), color-mix(in srgb, var(--bg) 74%, transparent) 42%, transparent) }
 .world-note { position: absolute; right: var(--pad); bottom: 6rem; font-size: 1rem; color: var(--fg); background: var(--bg); padding: .15rem .6rem }
 .go { display: inline-flex; align-items: center; gap: .7rem; margin-top: 1.6rem; padding: .72rem 1.9rem .72rem 1.3rem; background: var(--fg); color: var(--bg); font: 700 1.125rem/1.2 var(--body); text-decoration: none; clip-path: polygon(0 0, 100% 0, calc(100% - 1.05rem) 100%, 0 100%); transition: padding .35s var(--out), background-color .25s }
 .go:hover { padding-right: 2.7rem; background: var(--ac) }
@@ -400,6 +401,8 @@ input[type=range]::-moz-range-thumb { width: 1.7rem; height: 1.7rem; border: 0; 
 .hist h3 { font-size: clamp(1.8rem, 2.6vw, 2.5rem); margin: .3rem 0 .7rem; line-height: 1.02 }
 html:lang(zh) .hist h3 { font-size: clamp(1.45rem, 2vw, 1.9rem); line-height: 1.35 }
 .hist > li > :not(figure) { grid-column: 1 }
+.hist-clip video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--panel) }
+.hist-clip .vbtn { right: .9rem; bottom: .9rem }
 .hist figure { grid-column: 2; grid-row: 1 / -1 }
 .hist figure img { width: 100%; max-height: 32rem; object-fit: cover; object-position: 50% 0 }
 .hist h4 { margin: 1.15rem 0 0; font: 700 1.0625rem/1.3 var(--body); color: var(--fg) }
@@ -465,12 +468,14 @@ html:lang(zh) .next-text b { font-size: clamp(2.6rem, 5.8vw, 5.6rem); line-heigh
   html:lang(zh) .hero h1 { font-size: clamp(2.3rem, 10vw, 4.2rem) }
   .hero-text p { max-width: 30em; font-size: 1.125rem; line-height: 1.42 }
   html:lang(zh) .hero-text p { font-size: 1rem; line-height: 1.7 }
+  .hero-text h1 { font-size: min(2.5rem, calc((100vw - 2 * var(--pad)) / 9.2)); line-height: 1.04 }
+  html:lang(zh) .hero-text h1 { line-height: 1.24 }
   .world h2 { font-size: clamp(3.1rem, 15vw, 6rem); text-wrap: balance }
   .world-text { bottom: 6.4rem }
   .world-media::after, .world:is(.w-assault, .w-shouyue) .world-media::after { background: linear-gradient(0deg, var(--bg) 24%, color-mix(in srgb, var(--bg) 84%, transparent) 48%, transparent 74%) }
   .world.w-daoxin .world-media::after, .world.w-cast .world-media::after { background: linear-gradient(180deg, var(--bg) 26%, color-mix(in srgb, var(--bg) 84%, transparent) 50%, transparent 72%) }
   .world.w-daoxin .world-text, .world.w-cast .world-text { top: 5.4rem }
-  .world:is(.w-conflict, .w-alpha) .world-media video { top: 0; height: 72%; object-position: 70% 50%; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent) }
+  .world:is(.w-conflict, .w-redaxe) .world-media video { top: 0; height: 72%; object-position: 70% 50%; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent) }
   .world.w-daoxin .world-media img { object-position: 50% 100% }
   .world.w-cast .world-media video { left: 0; width: 100%; top: 32%; height: 68%; object-position: 56% 50% }
   .world:is(.w-assault, .w-shouyue) .world-text { right: auto; left: var(--pad) }
@@ -517,4 +522,8 @@ html:lang(zh) .next-text b { font-size: clamp(2.6rem, 5.8vw, 5.6rem); line-heigh
 }
 @media (max-width: 420px) { .brand i { display: none } .facts > div { grid-template-columns: 7.4rem 1fr } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition-duration: .01ms !important; animation-duration: .01ms !important } }
+@media (min-width: 600px) and (max-aspect-ratio: 4/5) {
+  .hero-text { max-width: 43vw; padding-right: 0 }
+  html:lang(en) .hero .hero-text h1, html:lang(zh) .hero .hero-text h1 { font-size: min(2.6rem, 3.75vw) }
+}
 @media print { .top, .strip, .edges, .viewer, .next { display: none } }
